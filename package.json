@@ -1,0 +1,23 @@
+{
+  "name": "cemkumral.com",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "hugo server --buildDrafts --cleanDestinationDir",
+    "hugo": "hugo",
+    "hugo:build": "hugo --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.0.9",
+    "autoprefixer": "^10.4.20",
+    "postcss-cli": "^11.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.9"
+  }
+}
