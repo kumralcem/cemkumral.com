@@ -1,4 +1,6 @@
 ---
+import '../styles/illustration.css';
+
 interface Props {
   artwork: string;
   thumbnail?: boolean;
@@ -14,7 +16,7 @@ const svg = illustrations[`../assets/book-art/${artwork}.svg`];
 if (!svg) throw new Error(`Unknown book artwork: ${artwork}`);
 ---
 
-<div class:list={['book-art', { 'book-art-thumbnail': thumbnail, 'book-art-review': !thumbnail }]}
+<div class:list={['book-art', { 'line-art': artwork.endsWith('-line'), 'book-art-thumbnail': thumbnail, 'book-art-review': !thumbnail }]}
      aria-hidden={thumbnail ? 'true' : undefined} set:html={svg} />
 
 <style>

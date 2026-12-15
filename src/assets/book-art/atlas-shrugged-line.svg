@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none" stroke="#ffe8be" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="The first run of the John Galt Line over the steel bridge in Colorado.">
+  <title>Atlas Shrugged</title>
+  <g class="ink" stroke="none">
+    <path fill="#315889" d="M28 275L232 50L216 130L263 106L308 161L487 29L448 113L493 85L604 189L500 153L510 190L415 163L432 205Z"/>
+    <path fill="#315889" d="M15 341L604 166L29 372Z"/>
+    <path fill="#ff5c32" d="M60 284L339 105C390 72 437 98 483 165C499 189 492 206 467 211L13 328L403 176L380 136Z"/>
+    <path fill="#ff5c32" d="M443 167L627 79L458 181Z"/>
+    <path fill="#090f1a" d="M61 300L373 151L396 182Z M363 136L397 109L428 142L393 166Z"/>
+  </g>
+  <path d="M47 246L231 48L283 105M389 88L488 28L569 108"/>
+  <path d="M46 295L344 101C391 72 436 96 483 165C499 189 490 201 467 211L16 328L395 183L374 151L89 287M230 220L243 235M297 188L315 211"/>
+  <path d="M55 297L362 136L393 166L430 142L397 109Q367 102 337 119"/>
+  <path d="M40 339L607 166L143 379M308 258L345 286M411 226L449 238"/>
+  <path fill="#ffe8be" stroke="none" d="M257 274L342 287L240 279Z M366 240L450 238L384 234Z"/>
+  <circle cx="451" cy="168" r="11" fill="#ffe8be"/>
+</svg>

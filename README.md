@@ -15,14 +15,14 @@ The development server listens on 127.0.0.1 port 4321. For the built site, run `
 
 ## Publishing
 
-- Add Markdown files to `src/content/stories`, `src/content/articles` and `src/content/library`. The [schema](src/content.config.ts) defines the fields. Set a title, description and publication date. Book reviews need an author and can reference an illustration in `src/assets/book-art`.
+- Add Markdown files to `src/content/stories`, `src/content/articles` and `src/content/library`. The [schema](src/content.config.ts) defines the fields. Set a title, description and publication date. Book reviews need an author. Stories, articles and reviews can set `artwork` to an SVG filename without the extension in `src/assets/book-art`, for example `the-wheel-of-time-line`.
 - Entries default to drafts. Set `draft: false` on finished work. Layout samples carry `placeholder: true` and are excluded from release builds and the RSS feed. The sample book wall and its opinions are also preview-only.
 - The homepage uses the newest writing and a short list of other work. In the absence of real writing, the development build shows a sample opening. The follow page offers RSS. The optional newsletter form needs a configured `PUBLIC_BUTTONDOWN_USERNAME`.
 - `npm run build:personal` builds the personal site without drafts, samples or company pages. `npm run build:public` includes the company and checks the launch checklist first. Both write to `dist/`. Neither command deploys anything.
 
 ## Artwork
 
-[Design decisions](docs/DESIGN.md) describe what to keep. The [sky](src/sky/) uses local star data and the two foreground sizes in `public/assets/prints/`. Run `node scripts/prints.mjs` after changing the still or terrain. Then rebuild. The [asset script](scripts/assets.mjs) assembles the canvas program, fonts and generated covers for each build. It also runs before development. Restart development after changing those inputs.
+[Design decisions](docs/DESIGN.md) cover the illustration process, palette and reference drawings. Add a short note there when a new piece establishes a reusable choice. The [sky](src/sky/) uses local star data and the two foreground sizes in `public/assets/prints/`. Run `node scripts/prints.mjs` after changing the still or terrain. Then rebuild. The [asset script](scripts/assets.mjs) assembles the canvas program, fonts and generated covers for each build. It also runs before development. Restart development after changing those inputs.
 
 ## Checks
 

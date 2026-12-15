@@ -29,7 +29,7 @@ const minutes=Math.max(1,Math.ceil((entry.body?.split(/\s+/).length||0)/210));
         </p>
         {'spoilers' in data && data.spoilers && <p>Contains spoilers.</p>}
       </div></header>
-      {'artwork' in data && data.artwork && <BookArt artwork={data.artwork} />}
+      {data.artwork && <BookArt artwork={data.artwork} />}
       <div class="prose"><slot /></div>
       <div class="endmark" aria-hidden="true">✦</div>
       <div class="after">

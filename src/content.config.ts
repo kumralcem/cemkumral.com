@@ -8,6 +8,7 @@ const common = {
   date: z.coerce.date().optional(),
   draft: z.boolean().default(true),
   placeholder: z.boolean().default(false),
+  artwork: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*-(?:[ab]|line)$/).optional(),
 };
 const stories = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/stories' }),
@@ -23,7 +24,6 @@ const library = defineCollection({
     ...common,
     bookAuthor: z.string(),
     spoilers: z.boolean().default(false),
-    artwork: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*-[ab]$/).optional(),
   }),
 });
 export const collections = { stories, articles, library };

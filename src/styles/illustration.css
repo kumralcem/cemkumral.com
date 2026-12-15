@@ -1,0 +1,23 @@
+/* A 3.1 unit stroke is under a pixel below 206px on a 640 unit drawing.
+   Preserve the light contour in the reader, and strengthen it on the shelf. */
+.line-art {
+  container: drawing / inline-size;
+}
+@container drawing (width < 300px) {
+  .line-art > svg {
+    stroke-width: 3.6;
+  }
+}
+@container drawing (width < 180px) {
+  .line-art > svg {
+    stroke-width: 4.6;
+  }
+}
+@container drawing (width < 112px) {
+  .line-art > svg {
+    stroke-width: 5.8;
+  }
+  .line-art > svg [stroke-width] {
+    stroke-width: 4;
+  }
+}

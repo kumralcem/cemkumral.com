@@ -14,6 +14,25 @@ The constellation study is the example. Removing the chart markings let the star
 
 Check stillness, tentative interaction and rapid movement. Also follow a shared link directly into a piece. Technical checks can find defects. Reader responses and editorial choices decide what stays.
 
-## Next decision
+## Line and colour
 
-Try a finished story on its own URL and on the homepage. Compare opening directly with the first paragraph against showing a title and short introduction. Judge where a reader begins, how naturally they can continue, and what they want to open after the last line. Keep the publishing workflow simple enough for a short note to go up without custom art.
+Cem selected this style for stories and book illustrations. Start with the [five line drawings](../src/assets/book-art/) whose filenames end in `-line.svg`. The older `-a` and `-b` pairs are an archive of subject ideas. The [naming quiz](../public/curiosities/names/art/) is a reference for economical contours. Keep the quiz drawings neutral so the art never gives away the answer.
+
+1. Read the work through the end. Choose one subject or relationship a reader will recognise. For a review, draw from the world of the book. Let the prose carry the experience of reading it. For fiction, leave the outcome open.
+2. Draw an original SVG on a 640 × 400 canvas. Let one long curve or diagonal lead the eye. Use as many paths as the drawing needs. Avoid publisher jackets and generated images.
+3. Draw warm ivory contours (`#ffe8be`) over the page navy (`#090f1a`). Give vermilion (`#ff5c32`) the focal point and blue (`#315889`) the supporting shape. Leave room for the eye to complete an edge. Test the line alone, then restore the colour and check where attention goes first.
+4. Start with a 3.1-unit stroke and round caps and joins. Check at 640, 240 and 100 pixels. The [CSS](../src/styles/illustration.css) strengthens small drawings. If a feature disappears, compare a weight change with a simpler drawing. Keep the surrounding text fixed.
+5. Give the SVG a title and a concise image description. Set the entry’s optional `artwork` field to the filename without `.svg`. A short piece can stand on its own.
+
+### Decisions worth carrying forward
+
+| Work | Why the drawing looks this way |
+| --- | --- |
+| [Sight and Touch](../src/assets/book-art/sight-and-touch-line.svg) | A fingerprint conveyed touch but left Edward alone. The line from his earpiece becomes Sydney’s blue profile. Two warm faces meet across it, holding both conversations in one still. |
+| [The Wheel of Time](../src/assets/book-art/the-wheel-of-time-line.svg) | The serpent passes in front of the spokes. Removing a competing blue slash made the crossing readable. |
+| [Dragonlance](../src/assets/book-art/dragonlance-line.svg) | The long neck leads to the eye. The three moons place the dragon in Krynn. |
+| [Atlas Shrugged](../src/assets/book-art/atlas-shrugged-line.svg) | The rails and windows converge. Cutting most of the bridge supports gives the train the strongest diagonal. |
+| [Powder Mage](../src/assets/book-art/powder-mage-line.svg) | Removing the strap cleared the jaw. A sweep of powder continues the gesture of the plume. |
+| [Orbit](../public/favicon.svg) | A crescent C and a vermilion disc connect the name to the night sky. Preserve the gap between them on light and dark tabs at 16 and 32 pixels. |
+
+For new work, add one sentence recording the intended first impression, a cut or alternative, and why the final choice survived. Group related series under one note. Keep draft material and unpublished details in local notes.

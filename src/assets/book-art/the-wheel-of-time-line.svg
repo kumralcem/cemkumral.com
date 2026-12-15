@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none" stroke="#ffe8be" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="The Great Serpent threads through a seven-spoked wheel and takes its tail in its mouth.">
+  <title>The Wheel of Time</title>
+  <g transform="translate(230 190)">
+    <path class="ink" fill="#315889" stroke="none" d="M-145 0A145 145 0 1 1 145 0A145 145 0 1 1 -145 0M-129 0A129 129 0 1 0 129 0A129 129 0 1 0 -129 0"/>
+    <circle r="145"/>
+    <path stroke-width="2.4" d="M0 -12V-145M9 -7L113 -90M12 3L141 32M5 11L63 131M-5 11L-63 131M-12 3L-141 32M-9 -7L-113 -90"/>
+    <circle r="12" fill="#ffe8be"/>
+  </g>
+  <path fill="#315889" d="M88 154C175 37 272 103 367 206L348 216C277 132 183 75 88 154Z"/>
+  <path class="ribbon" fill="#ff5c32" stroke="none" d="M117 129L88 154L115 151Q109 169 82 182C41 280 169 406 302 263C390 175 424 62 530 62C641 62 638 247 553 285C489 314 420 258 380 216C453 269 519 288 553 219C580 165 554 108 515 108C410 108 357 373 173 373C25 373 -7 132 117 129Z"/>
+  <path d="M391 227C530 357 621 251 606 151C596 58 507 19 418 117C346 196 265 369 141 323C72 298 60 216 82 182Q109 169 115 151L88 154L117 129C13 140 7 284 88 346C136 384 218 379 280 329"/>
+  <path stroke-width="2.6" d="M47 192L72 202M44 214L70 226M46 236L74 249"/>
+  <path fill="#090f1a" stroke="none" d="M58 166Q65 153 81 153Q77 166 58 166Z"/>
+  <path d="M483 118C544 71 598 194 531 246"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none" stroke="#ffe8be" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="An Adran officer in profile, his scarlet plume dissolving into a swirl of powder.">
+  <title>Powder Mage</title>
+  <g class="ink" stroke="none">
+    <path fill="#315889" d="M208 210L138 93L382 59L365 163Z M34 377L252 261L325 374Z"/>
+    <path fill="#ff5c32" d="M345 106C353 48 271 19 39 85C220 4 397 0 345 106Z M239 260L363 351L340 295Z"/>
+    <path fill="#315889" d="M386 351Q529 304 579 156Q577 302 386 351Z"/>
+    <path fill="#ff5c32" d="M356 368C558 314 632 106 480 69C668 91 579 353 356 368Z"/>
+    <g fill="#ff5c32">
+      <circle cx="451" cy="71" r="7"/><circle cx="473" cy="88" r="3"/><circle cx="429" cy="83" r="3.5"/>
+      <circle cx="475" cy="50" r="4"/><circle cx="511" cy="98" r="4"/><circle cx="551" cy="146" r="6"/>
+      <circle cx="420" cy="51" r="2"/><circle cx="499" cy="67" r="2"/><circle cx="524" cy="130" r="2.5"/>
+    </g>
+  </g>
+  <path d="M25 378L239 278L243 252C220 242 204 208 225 203L365 163L442 169Q421 187 297 183L365 163L382 59L138 93L201 210M150 103L284 82L242 190"/>
+  <path d="M43 85C218 5 391 4 345 106C330 91 307 106 312 123C320 152 357 135 345 106L320 132L329 109"/>
+  <path d="M359 184Q358 200 382 222L364 228L367 240L343 244Q355 244 363 246L359 252Q366 279 346 278L318 272L278 238M361 201L321 195L350 210L355 201M316 284L337 304L226 252L214 285L321 374M270 354Q218 301 162 356"/>
+  <path d="M354 368C574 326 638 111 479 69M251 243Q250 207 226 211Q226 241 204 253"/>
+</svg>

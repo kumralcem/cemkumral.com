@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none" stroke="#ffe8be" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="The horns of a red dragon curve around the three moons of Krynn.">
+  <title>Dragonlance</title>
+  <g class="ink" stroke="none">
+    <circle cx="504" cy="93" r="52" fill="#ffe8be"/>
+    <circle cx="408" cy="68" r="21" fill="#ff5c32"/>
+    <circle cx="576" cy="146" r="14" fill="#315889"/>
+    <path fill="#ff5c32" d="M37 376Q247 315 240 173Q168 176 42 79Q168 126 316 120Q218 87 188 13Q239 75 372 112L432 185C294 122 364 341 37 376Z"/>
+    <path fill="#315889" d="M148 389Q339 309 344 197Q436 285 559 250Q482 321 363 261Q339 341 148 389Z"/>
+    <path fill="#ff5c32" d="M366 161L478 218L410 167Z"/>
+  </g>
+  <path d="M36 376C158 339 232 269 247 175Q124 161 39 76Q167 140 318 120Q218 82 188 13Q231 73 344 102Q406 113 441 179L526 204L549 193L579 205L569 229L549 245C503 230 450 250 398 222Q442 271 550 258C494 304 406 281 365 252Q353 323 272 363"/>
+  <path d="M174 379C317 308 284 205 354 160L265 126Q397 131 425 188L365 161M533 218L550 209L557 213Q545 225 533 218M501 239L511 259L521 239M434 235L445 250L453 237"/>
+  <path fill="#ffe8be" stroke="none" d="M381 169Q394 197 408 180L398 176L399 184L394 175Z"/>
+  <path d="M339 237Q317 310 218 373M235 174Q192 200 119 189L180 159"/>
+</svg>
