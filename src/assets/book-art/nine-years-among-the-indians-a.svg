@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A fence gives way to hoofprints crossing the open plains.">
+<title>Nine Years Among the Indians — Two homes</title>
+<rect fill="#efd7a2" style="fill:var(--book-art-background,#efd7a2)" x="0" y="0" width="320" height="200"/>
+<circle fill="#c26446" style="fill:var(--book-art-accent,#c26446)" cx="232" cy="70" r="31"/>
+<path fill="#a1896c" style="fill:var(--book-art-secondary,#a1896c)" d="M0 109l64-14 56 13 72-19 52 7 76-14v118H0Z"/>
+<path fill="#3d4a52" style="fill:var(--book-art-foreground,#3d4a52)" d="M0 145l56-15 69 16 48-13 65 13 82-14v68H0Z"/>
+<path fill="#3d4a52" style="fill:var(--book-art-foreground,#3d4a52)" d="M32 111V87l19-15 20 15v26Z"/>
+<rect fill="#efd7a2" style="fill:var(--book-art-background,#efd7a2)" x="47" y="98" width="7" height="14"/>
+<path fill="none" stroke="#efd7a2" style="stroke:var(--book-art-background,#efd7a2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M0 155l106-12m-106 25 106-17m-92 23v-25m28 21v-26m28 21v-24m26 20v-22"/>
+<g transform="rotate(-31 124 152)">
+<ellipse fill="none" stroke="#c26446" style="stroke:var(--book-art-accent,#c26446)" stroke-width="2.4" cx="124" cy="152" rx="7" ry="5.04"/>
+</g>
+<g transform="rotate(-31 148 164)">
+<ellipse fill="none" stroke="#c26446" style="stroke:var(--book-art-accent,#c26446)" stroke-width="2.4" cx="148" cy="164" rx="8" ry="5.76"/>
+</g>
+<g transform="rotate(-31 174 154)">
+<ellipse fill="none" stroke="#c26446" style="stroke:var(--book-art-accent,#c26446)" stroke-width="2.4" cx="174" cy="154" rx="7" ry="5.04"/>
+</g>
+<g transform="rotate(-31 203 147)">
+<ellipse fill="none" stroke="#c26446" style="stroke:var(--book-art-accent,#c26446)" stroke-width="2.4" cx="203" cy="147" rx="6" ry="4.32"/>
+</g>
+<g transform="rotate(-31 225 135)">
+<ellipse fill="none" stroke="#c26446" style="stroke:var(--book-art-accent,#c26446)" stroke-width="2.4" cx="225" cy="135" rx="5" ry="3.5999999999999996"/>
+</g>
+<g transform="rotate(-31 251 131)">
+<ellipse fill="none" stroke="#c26446" style="stroke:var(--book-art-accent,#c26446)" stroke-width="2.4" cx="251" cy="131" rx="4" ry="2.88"/>
+</g>
+<path fill="none" stroke="#efd7a2" style="stroke:var(--book-art-background,#efd7a2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 188h43m201-18h33"/>
+<path fill="none" stroke="#3d4a52" style="stroke:var(--book-art-foreground,#3d4a52)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M6 122c37-11 65-13 95-7m12 0q34-3 60-12m51-3q39-4 81-8m-88 19c33-5 58-7 96-11"/>
+<path fill="none" stroke="#efd7a2" style="stroke:var(--book-art-background,#efd7a2)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M36 90l15-11 16 11m-31 7h10m9 0h11m-31 8h10m10 0h11m-15-26v9"/>
+<path fill="none" stroke="#c26446" style="stroke:var(--book-art-accent,#c26446)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M12 177l67-11m-16 11 44-9m136 1q32-8 62-12m-57 24 57-11"/>
+<path fill="none" stroke="#efd7a2" style="stroke:var(--book-art-background,#efd7a2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M113 181l4 -2.6 M123 179l4 -2.6 M133 177l4 -2.6 M143 175l4 -2.6 M153 173l4 -2.6 M163 171l4 -2.6 M173 169l4 -2.6 M183 167l4 -2.6 M193 165l4 -2.6"/>
+<path fill="none" stroke="#efd7a2" style="stroke:var(--book-art-background,#efd7a2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M242 145l4 -2.6 M251 143.4l4 -2.6 M260 141.8l4 -2.6 M269 140.2l4 -2.6 M278 138.6l4 -2.6 M287 137l4 -2.6 M296 135.4l4 -2.6"/>
+<path fill="none" stroke="#efd7a2" style="stroke:var(--book-art-background,#efd7a2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M210 63h23m-12 8h35m-55 7h32"/>
+</svg>

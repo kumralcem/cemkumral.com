@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import {games} from '../../data/games';
+---
+<Base title="Curiosities">
+  <div class="wrap inside parlour">
+    <h1>Curiosities</h1>
+    <div class="entries">
+      {games.map(g=><a class="entry" href={'/curiosities/'+g.id+'/'}>
+        <span><strong>{g.title}</strong><span>{g.blurb}</span></span><small>Play →</small>
+      </a>)}
+    </div>
+  </div>
+</Base>

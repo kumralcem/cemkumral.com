@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Threads cross a loom and form a single flame-shaped knot.">
+<title>The Wheel of Time — Threads in the Pattern</title>
+<rect fill="#f0d7ae" style="fill:var(--book-art-background,#f0d7ae)" x="0" y="0" width="320" height="200"/>
+<path fill="#9a87a8" style="fill:var(--book-art-secondary,#9a87a8)" d="M58 33h204v134H58Z"/>
+<rect fill="#394a63" style="fill:var(--book-art-foreground,#394a63)" x="55" y="31" width="210" height="10" rx="3"/>
+<rect fill="#394a63" style="fill:var(--book-art-foreground,#394a63)" x="55" y="159" width="210" height="10" rx="3"/>
+<path fill="none" stroke="#f0d7ae" style="stroke:var(--book-art-background,#f0d7ae)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M74 41v118m18-118v118m19-118v118m19-118v118m19-118v118m21-118v118m19-118v118m19-118v118m20-118v118m18-118v118"/>
+<path fill="none" stroke="#394a63" style="stroke:var(--book-art-foreground,#394a63)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M59 62q35 21 69 3t64-3q35 22 70 1M59 81q35 21 69 3t64-3q35 22 70 1M59 121q35 21 69 3t64-3q35 22 70 1M59 141q35 21 69 3t64-3q35 22 70 1"/>
+<path fill="#d7694d" style="fill:var(--book-art-accent,#d7694d)" d="M159 135q-35-12-21-39l11-12 2 17q16-17 10-38 33 27 22 47-9 18-24 25Z"/>
+<path fill="#f0d7ae" style="fill:var(--book-art-background,#f0d7ae)" d="M160 125q-12-6-9-13l11-11 7 9q2 8-9 15Z"/>
+<path fill="none" stroke="#f0d7ae" style="stroke:var(--book-art-background,#f0d7ae)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M66 35h187m-187 130h187m-185-120v107m184-107v107"/>
+<path fill="none" stroke="#d7694d" style="stroke:var(--book-art-accent,#d7694d)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M59 67q34 21 69 3m65-4q34 22 69 1m-203 60q34 21 69 3m65-4q34 22 69 1"/>
+<path fill="none" stroke="#394a63" style="stroke:var(--book-art-foreground,#394a63)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M128 115q-6-20 10-32m48 3q14 12 11 27m-63 13q4 11 16 15m24-1q10-5 13-14"/>
+<path fill="none" stroke="#394a63" style="stroke:var(--book-art-foreground,#394a63)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M49 44v110m222-110v110m-229-9 7 9 7-9m208-100 7-9 7 9"/>
+<circle fill="#d7694d" style="fill:var(--book-art-accent,#d7694d)" cx="49" cy="28" r="1.5"/>
+<circle fill="#d7694d" style="fill:var(--book-art-accent,#d7694d)" cx="271" cy="28" r="1.5"/>
+<circle fill="#d7694d" style="fill:var(--book-art-accent,#d7694d)" cx="49" cy="174" r="1.5"/>
+<circle fill="#d7694d" style="fill:var(--book-art-accent,#d7694d)" cx="271" cy="174" r="1.5"/>
+</svg>

@@ -1,9 +1,14 @@
-node_modules
-.DS_STORE
-
-# Generated files by hugo
-/public/
-/resources/_gen/
-/assets/jsconfig.json
-hugo_stats.json
-.hugo_build.lock
+node_modules/
+dist/
+.astro/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+.private/
+public/assets/generated/
+# Personal design discussions
+docs/ART-DIRECTION.md
+docs/SITE-DIRECTION.md
+docs/EMAIL.md

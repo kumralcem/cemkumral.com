@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A terminal displays a forked tail where the command prompt should be.">
+<title>Bastard Operator from Hell — The operator is in</title>
+<rect fill="#25233b" style="fill:var(--book-art-background,#25233b)" x="0" y="0" width="320" height="200"/>
+<rect fill="#774c76" style="fill:var(--book-art-secondary,#774c76)" x="54" y="31" width="212" height="128" rx="14"/>
+<rect fill="#eef1b9" style="fill:var(--book-art-foreground,#eef1b9)" x="68" y="45" width="184" height="97" rx="8"/>
+<rect fill="#25233b" style="fill:var(--book-art-background,#25233b)" x="74" y="51" width="172" height="85" rx="5"/>
+<path fill="#774c76" style="fill:var(--book-art-secondary,#774c76)" d="M141 159h38l8 18h-54Z"/>
+<rect fill="#eef1b9" style="fill:var(--book-art-foreground,#eef1b9)" x="104" y="174" width="112" height="8" rx="3"/>
+<path fill="none" stroke="#ff7261" style="stroke:var(--book-art-accent,#ff7261)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M132 98c23-24 46 27 68 12 7-5 6-24 4-35"/>
+<path fill="#ff7261" style="fill:var(--book-art-accent,#ff7261)" d="M191 81l12-20 16 17-15-2Z"/>
+<path fill="none" stroke="#eef1b9" style="stroke:var(--book-art-foreground,#eef1b9)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M95 72l13 9-13 9m20 2h11"/>
+<path fill="none" stroke="#774c76" style="stroke:var(--book-art-secondary,#774c76)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M88 119h43m-43 7h27m99 0h16"/>
+<circle fill="#ff7261" style="fill:var(--book-art-accent,#ff7261)" cx="236" cy="150" r="3"/>
+<path fill="none" stroke="#25233b" style="stroke:var(--book-art-background,#25233b)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M62 62c0-14 6-22 20-23m174 6q8 4 8 15v73m-204-36v40q2 14 15 15"/>
+<path fill="none" stroke="#774c76" style="stroke:var(--book-art-secondary,#774c76)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M78 57h162m-162 74h162M79 63v57m159-56v53m-153-53h52m-52 5h35m95 47h18m-25 5h25"/>
+<path fill="none" stroke="#eef1b9" style="stroke:var(--book-art-foreground,#eef1b9)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M130 87l4-5m-1 16-6 6m95-16 7 1"/>
+<path fill="none" stroke="#ff7261" style="stroke:var(--book-art-accent,#ff7261)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M91 146h22m-21 4h12"/>
+<path fill="none" stroke="#774c76" style="stroke:var(--book-art-secondary,#774c76)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M81 186h158m-138 5h118m-79-23h41"/>
+<circle fill="#774c76" style="fill:var(--book-art-secondary,#774c76)" cx="43" cy="50" r="3"/>
+<circle fill="#774c76" style="fill:var(--book-art-secondary,#774c76)" cx="36" cy="86" r="2"/>
+<circle fill="#774c76" style="fill:var(--book-art-secondary,#774c76)" cx="277" cy="63" r="2"/>
+<circle fill="#774c76" style="fill:var(--book-art-secondary,#774c76)" cx="284" cy="130" r="3"/>
+</svg>

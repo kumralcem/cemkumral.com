@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import { nameplate } from '../sky/lettering.mjs';
+import { entries, writing, isPrivateDraft } from '../lib/content';
+import { games } from '../data/games';
+import { books } from '../data/sample-books.mjs';
+import Cover from '../components/Cover.astro';
+const posts = await writing();
+const samples = isPrivateDraft && !posts.length;
+const lead = posts[0] ?? (samples ? (await entries('articles')).find(p=>p.id==='shelf') : undefined);
+const recent = samples ? [...await entries('stories'),...await entries('articles')] : posts;
+const labels={stories:'Story',articles:'Article',library:'Book review'};
+const front=[6,1,2,0,4,3,7];
+---
+<Base>
+  <section id="poster">
+    <canvas aria-hidden="true"></canvas><canvas class="grain" aria-hidden="true"></canvas>
+    <div class="wrap"><div class="intro">
+      <h1><span class="by-name">Cem Kumral</span><span class="drawn" set:html={nameplate}/></h1>
+      <p>I write <a href="/stories/">short stories</a> and make <a href="/curiosities/">games</a>.<br/>I read on a screen, so I built a <a href="/library/">library</a>.</p>
+    </div></div>
+  </section>
+  <div class="wrap">
+    {lead && <article class="dispatch">
+      <h2><a href={'/'+lead.collection+'/'+lead.id+'/'}>{lead.data.title}</a></h2>
+      {samples ? lead.body?.trim().split('\n\n').slice(0,2).map(p=><p>{p}</p>) : <p>{lead.data.description}</p>}
+      <a class="next" href={'/'+lead.collection+'/'+lead.id+'/'+(samples?'#continue':'')}>{samples?'Continue reading':'Read'}</a>
+    </article>}
+    <section aria-label="More from Cem" class="recent">
+      {recent.filter(p=>p!==lead && !(p.collection===lead?.collection && p.id===lead.id)).slice(0,4).map(p=>
+        <a href={'/'+p.collection+'/'+p.id+'/'}><strong>{p.data.title}</strong><span>{labels[p.collection]}</span></a>)}
+      {games.map(g=><a href={'/curiosities/'+g.id+'/'}><strong>{g.title}</strong><span>Game</span></a>)}
+    </section>
+    {isPrivateDraft && <section class="wall" aria-label="Selected books">
+      <div class="fan">{front.map((n,i)=><a href={'/library/'+books[n].id+'/'} style={'--i:'+(i-3)}><Cover book={books[n]} /></a>)}</div>
+      <template id="reserve">{books.filter(b=>!front.includes(b.number)).map(b=><a href={'/library/'+b.id+'/'}><Cover book={b} /></a>)}</template>
+      <div class="wallbar"><button id="shuffle">Shuffle books ⤨</button><a class="more" href="/library/">Explore the library →</a></div>
+    </section>}
+  </div>
+  <script is:inline type="module" src="/assets/generated/night.js"></script>
+</Base>

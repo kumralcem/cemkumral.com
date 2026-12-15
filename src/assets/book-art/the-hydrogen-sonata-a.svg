@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Fine strings run across an instrument framed by orbit-like contours.">
+<title>The Hydrogen Sonata — The elevenstring</title>
+<rect fill="#222743" style="fill:var(--book-art-background,#222743)" x="0" y="0" width="320" height="200"/>
+<ellipse fill="none" stroke="#7070ad" style="stroke:var(--book-art-secondary,#7070ad)" stroke-width="1.35" cx="158" cy="100" rx="136" ry="73"/>
+<ellipse fill="none" stroke="#7070ad" style="stroke:var(--book-art-secondary,#7070ad)" stroke-width="1" cx="158" cy="100" rx="125" ry="65"/>
+<path fill="none" stroke="#f4deb8" style="stroke:var(--book-art-foreground,#f4deb8)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M44 69q20-22 52-30m144 116q18-10 29-22m-192 29q21 8 43 11"/>
+<g transform="rotate(-21 160 100)">
+<path fill="#7070ad" style="fill:var(--book-art-secondary,#7070ad)" d="M61 102c13-22 40-32 65-22 19 7 31 13 54 4 37-16 68-24 84 9 15 32-22 46-54 40-23-4-41-14-61-11-20 2-57 27-88-20Z"/>
+<path fill="#f4deb8" style="fill:var(--book-art-foreground,#f4deb8)" d="M59 97c17-24 40-30 66-21 22 8 35 13 54 4 35-17 66-22 84 8 16 28-15 43-54 38-24-3-37-13-59-9-22 4-54 23-91-20Z"/>
+<path fill="#7070ad" style="fill:var(--book-art-secondary,#7070ad)" d="M75 97c17-15 35-19 55-12 18 7 32 11 50 4 31-14 54-16 71 0 14 12-7 29-37 28-27-1-46-11-65-7-26 8-46 11-74-13Z"/>
+<path fill="none" stroke="#222743" style="stroke:var(--book-art-background,#222743)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M81 88Q154 89 244 82 M81 89.9Q154 91.05 244 85.05 M81 91.8Q154 93.1 244 88.1 M81 93.7Q154 95.15 244 91.15 M81 95.6Q154 97.2 244 94.2 M81 97.5Q154 99.25 244 97.25 M81 99.4Q154 101.3 244 100.3 M81 101.3Q154 103.35 244 103.35 M81 103.2Q154 105.4 244 106.4 M81 105.1Q154 107.45 244 109.45 M81 107Q154 109.5 244 112.5"/>
+<rect fill="#f28c6d" style="fill:var(--book-art-accent,#f28c6d)" x="207" y="77" width="6" height="45" rx="2"/>
+<rect fill="#f28c6d" style="fill:var(--book-art-accent,#f28c6d)" x="111" y="78" width="5" height="43" rx="2"/>
+<path fill="none" stroke="#f4deb8" style="stroke:var(--book-art-foreground,#f4deb8)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M210 82v35m-97-34v33m124-29 9 10-9 11"/>
+</g>
+<path fill="none" stroke="#f28c6d" style="stroke:var(--book-art-accent,#f28c6d)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M29 131q17 15 40 20m193-106q12 7 24 21m-6 48q7-8 11-16"/>
+<path fill="#f28c6d" style="fill:var(--book-art-accent,#f28c6d)" d="M267 43l2.5 7.5 7.5 2.5-7.5 2.5-2.5 7.5-2.5-7.5-7.5-2.5 7.5-2.5Z"/>
+<path fill="#f4deb8" style="fill:var(--book-art-foreground,#f4deb8)" d="M55 41l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<circle fill="#f4deb8" style="fill:var(--book-art-foreground,#f4deb8)" cx="30" cy="87" r="1.4"/>
+<circle fill="#f4deb8" style="fill:var(--book-art-foreground,#f4deb8)" cx="42" cy="115" r="1.2"/>
+<circle fill="#f4deb8" style="fill:var(--book-art-foreground,#f4deb8)" cx="278" cy="91" r="1.25"/>
+<circle fill="#f4deb8" style="fill:var(--book-art-foreground,#f4deb8)" cx="282" cy="144" r="1.2"/>
+<circle fill="#f4deb8" style="fill:var(--book-art-foreground,#f4deb8)" cx="235" cy="171" r="1.5"/>
+<circle fill="#f4deb8" style="fill:var(--book-art-foreground,#f4deb8)" cx="121" cy="30" r="1.2"/>
+</svg>

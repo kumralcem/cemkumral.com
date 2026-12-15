@@ -1,0 +1,42 @@
+---
+import Base from './Base.astro';
+import BookArt from '../components/BookArt.astro';
+import Postscript from '../components/Postscript.astro';
+import { entries, formatDate, type Post } from '../lib/content';
+interface Props { entry: Post }
+const {entry}=Astro.props;
+const {collection, data, id}=entry;
+const list=await entries(collection);
+const next=list.length>1 ? list[(list.findIndex(p=>p.id===id)+1)%list.length] : null;
+const section={stories:'Stories',articles:'Articles',library:'Library'}[collection];
+const minutes=Math.max(1,Math.ceil((entry.body?.split(/\s+/).length||0)/210));
+---
+<Base title={data.title} description={data.description}>
+  <div class="wrap inside reading">
+    <div class="flight" aria-hidden="true"><i></i></div>
+    <article class="read">
+      <div class="tools">
+        <a class="back" href={'/'+collection+'/'}>← {section}</a>
+        <div><button aria-label="Smaller text" data-size="-1">A−</button><button aria-label="Larger text" data-size="1">A+</button></div>
+      </div>
+      <header class="opening"><div>
+        <h1>{data.title}</h1>
+        {'bookAuthor' in data && <p>{data.bookAuthor}</p>}
+        <p class="readingtime">
+          <a href="/">Cem Kumral</a> · {minutes} min read
+          {data.date && <> · {formatDate(data.date)}</>}
+          {data.placeholder ? ' · Sample writing' : data.draft ? ' · Unpublished draft' : ''}
+        </p>
+        {'spoilers' in data && data.spoilers && <p>Contains spoilers.</p>}
+      </div></header>
+      {'artwork' in data && data.artwork && <BookArt artwork={data.artwork} />}
+      <div class="prose"><slot /></div>
+      <div class="endmark" aria-hidden="true">✦</div>
+      <div class="after">
+        {next && <a href={'/'+collection+'/'+next.id+'/'}>Read next <b>{next.data.title} →</b></a>}
+        <a href={'/'+collection+'/'}>Browse <b>{section} →</b></a>
+      </div>
+      <Postscript />
+    </article>
+  </div>
+</Base>

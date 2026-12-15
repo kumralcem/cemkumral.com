@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A folded letter and an unopened seal sit between two branches on a writing desk.">
+<title>Pride and Prejudice — The letter</title>
+<rect fill="#243b40" style="fill:var(--book-art-background,#243b40)" x="0" y="0" width="320" height="200"/>
+<path fill="none" stroke="#7c9d87" style="stroke:var(--book-art-secondary,#7c9d87)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M64 169q-1-66 43-114m149 114q1-66-43-114"/>
+<g transform="rotate(-32 73 128)">
+<ellipse fill="#7c9d87" style="fill:var(--book-art-secondary,#7c9d87)" cx="73" cy="128" rx="16" ry="5"/>
+</g>
+<g transform="rotate(-38 81 105)">
+<ellipse fill="#7c9d87" style="fill:var(--book-art-secondary,#7c9d87)" cx="81" cy="105" rx="16" ry="5"/>
+</g>
+<g transform="rotate(-45 93 83)">
+<ellipse fill="#7c9d87" style="fill:var(--book-art-secondary,#7c9d87)" cx="93" cy="83" rx="16" ry="5"/>
+</g>
+<g transform="rotate(32 245 128)">
+<ellipse fill="#7c9d87" style="fill:var(--book-art-secondary,#7c9d87)" cx="245" cy="128" rx="16" ry="5"/>
+</g>
+<g transform="rotate(38 237 105)">
+<ellipse fill="#7c9d87" style="fill:var(--book-art-secondary,#7c9d87)" cx="237" cy="105" rx="16" ry="5"/>
+</g>
+<g transform="rotate(45 225 83)">
+<ellipse fill="#7c9d87" style="fill:var(--book-art-secondary,#7c9d87)" cx="225" cy="83" rx="16" ry="5"/>
+</g>
+<g transform="rotate(-9 158 105)">
+<rect fill="#fbe4b5" style="fill:var(--book-art-foreground,#fbe4b5)" x="76" y="66" width="164" height="83" rx="5"/>
+<path fill="none" stroke="#7c9d87" style="stroke:var(--book-art-secondary,#7c9d87)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M78 69l80 52 80-52M78 147l51-41m109 41-51-41"/>
+<circle fill="#d2786b" style="fill:var(--book-art-accent,#d2786b)" cx="158" cy="119" r="14"/>
+<ellipse fill="none" stroke="#243b40" style="stroke:var(--book-art-background,#243b40)" stroke-width="2" cx="158" cy="119" rx="9" ry="9"/>
+<path fill="#fbe4b5" style="fill:var(--book-art-foreground,#fbe4b5)" d="M158 114l5 5-5 4-5-4Z"/>
+</g>
+<path fill="none" stroke="#d2786b" style="stroke:var(--book-art-accent,#d2786b)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M100 166q61 29 124-2"/>
+<circle fill="#fbe4b5" style="fill:var(--book-art-foreground,#fbe4b5)" cx="118" cy="42" r="2"/>
+<circle fill="#fbe4b5" style="fill:var(--book-art-foreground,#fbe4b5)" cx="206" cy="43" r="2"/>
+<circle fill="#fbe4b5" style="fill:var(--book-art-foreground,#fbe4b5)" cx="261" cy="68" r="2"/>
+<circle fill="#fbe4b5" style="fill:var(--book-art-foreground,#fbe4b5)" cx="58" cy="71" r="2"/>
+<path fill="none" stroke="#fbe4b5" style="stroke:var(--book-art-foreground,#fbe4b5)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M57 162q1-35 17-63m189 63q-1-35-17-63m-183 45q-13-13-16-33m210 33q13-13 16-33"/>
+<path fill="none" stroke="#fbe4b5" style="stroke:var(--book-art-foreground,#fbe4b5)" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" d="M62 131l22-9m-13-15 20-11m-7-11 19-13m155 59-22-9m13-15-20-11m7-11-19-13"/>
+<g transform="rotate(-9 158 105)">
+<path fill="none" stroke="#243b40" style="stroke:var(--book-art-background,#243b40)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M86 73l73 46 71-46m-140 69 43-34m95 34-43-33"/>
+<path fill="none" stroke="#d2786b" style="stroke:var(--book-art-accent,#d2786b)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M84 73h14m119 69h12m-90-20q7-1 11-5"/>
+<circle fill="#fbe4b5" style="fill:var(--book-art-foreground,#fbe4b5)" cx="155" cy="115" r="1.25"/>
+</g>
+<path fill="none" stroke="#7c9d87" style="stroke:var(--book-art-secondary,#7c9d87)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M64 177q39 13 69 13m48 0q47-2 77-13"/>
+<path fill="#d2786b" style="fill:var(--book-art-accent,#d2786b)" d="M160 41l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+<circle fill="#d2786b" style="fill:var(--book-art-accent,#d2786b)" cx="97" cy="44" r="1.25"/>
+<circle fill="#d2786b" style="fill:var(--book-art-accent,#d2786b)" cx="122" cy="36" r="1.4"/>
+<circle fill="#d2786b" style="fill:var(--book-art-accent,#d2786b)" cx="199" cy="35" r="1.35"/>
+<circle fill="#d2786b" style="fill:var(--book-art-accent,#d2786b)" cx="231" cy="51" r="1.2"/>
+</svg>

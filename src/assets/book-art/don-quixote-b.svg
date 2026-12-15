@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A barber’s basin becomes a knight’s helmet beside a lance and an open book.">
+<title>Don Quixote — The battered basin</title>
+<rect fill="#243d46" style="fill:var(--book-art-background,#243d46)" x="0" y="0" width="320" height="200"/>
+<path fill="#788b74" style="fill:var(--book-art-secondary,#788b74)" d="M0 146l67-13 93 13 93-13 67 13v54H0Z"/>
+<path fill="#ffe4a7" style="fill:var(--book-art-foreground,#ffe4a7)" d="M54 148q62-21 106 7 44-28 106-7v25q-61-9-106 10-44-19-106-10Z"/>
+<path fill="none" stroke="#e78355" style="stroke:var(--book-art-accent,#e78355)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M65 153q50-14 85 8m-85 0q49-9 85 7m105-15q-50-14-85 8m85 0q-49-9-85 7"/>
+<path fill="none" stroke="#ffe4a7" style="stroke:var(--book-art-foreground,#ffe4a7)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M72 134L253 45"/>
+<path fill="#e78355" style="fill:var(--book-art-accent,#e78355)" d="M249 39l26-5-15 23-11-2Z"/>
+<g transform="rotate(-14 154 100)">
+<path fill="#e78355" style="fill:var(--book-art-accent,#e78355)" d="M93 102q9-23 26-25 15-35 45-34 32 1 41 36 18 3 23 19-20 5-28 14-7-16-17-12-10 4-9 16-47 10-81-14Z"/>
+<path fill="none" stroke="#243d46" style="stroke:var(--book-art-background,#243d46)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M98 103q30 13 76 1m-52-27q32-12 77 1"/>
+<path fill="none" stroke="#ffe4a7" style="stroke:var(--book-art-foreground,#ffe4a7)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M138 65q11-13 29-12"/>
+</g>
+<path fill="none" stroke="#243d46" style="stroke:var(--book-art-background,#243d46)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M11 151l47-10m-58 23 47-9m231 1 42 9m-50 4q30 2 50 9m-302 5 54-4m174 7h44"/>
+<path fill="none" stroke="#788b74" style="stroke:var(--book-art-secondary,#788b74)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M79 143q46-6 76 13m-87-4q54-8 84 11m91-20q-43-5-77 13m87-4q-54-8-84 11"/>
+<path fill="none" stroke="#243d46" style="stroke:var(--book-art-background,#243d46)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M68 166q49-7 82 5m103-5q-49-7-82 5M73 173q45-4 73 4m102-4q-45-4-73 4"/>
+<g transform="rotate(-14 154 100)">
+<path fill="none" stroke="#ffe4a7" style="stroke:var(--book-art-foreground,#ffe4a7)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M130 77q31-13 63 4m-56-12q26-9 49 1m-82 26q32 5 53 1m34-4q13-1 27 4"/>
+<path fill="none" stroke="#788b74" style="stroke:var(--book-art-secondary,#788b74)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M142 59q14-7 31-1M136 110q-18 4-31 0m91-12 17 5"/>
+</g>
+<path fill="#ffe4a7" style="fill:var(--book-art-foreground,#ffe4a7)" d="M68 49l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+<path fill="#e78355" style="fill:var(--book-art-accent,#e78355)" d="M221 63l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<circle fill="#ffe4a7" style="fill:var(--book-art-foreground,#ffe4a7)" cx="88" cy="30" r="1.1"/>
+<circle fill="#ffe4a7" style="fill:var(--book-art-foreground,#ffe4a7)" cx="251" cy="81" r="1.5"/>
+<circle fill="#ffe4a7" style="fill:var(--book-art-foreground,#ffe4a7)" cx="45" cy="100" r="1.2"/>
+</svg>

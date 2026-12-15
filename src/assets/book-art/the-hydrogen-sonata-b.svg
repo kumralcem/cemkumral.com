@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A rising musical phrase thins into a sparse arc and a last luminous note.">
+<title>The Hydrogen Sonata — The final movement</title>
+<rect fill="#efe2c2" style="fill:var(--book-art-background,#efe2c2)" x="0" y="0" width="320" height="200"/>
+<path fill="none" stroke="#9d92ad" style="stroke:var(--book-art-secondary,#9d92ad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M24 146q60 0 102-45 45-43 165-45M24 155q60 0 102-45 45-43 165-45M24 164q60 0 102-45 45-43 165-45M24 173q60 0 102-45 45-43 165-45"/>
+<path fill="#3f4260" style="fill:var(--book-art-foreground,#3f4260)" d="M28 142q60-16 110-68t132-46q-67-11-137 34T28 142Z"/>
+<ellipse fill="#3f4260" style="fill:var(--book-art-foreground,#3f4260)" cx="51" cy="151" rx="8" ry="5"/>
+<path fill="none" stroke="#3f4260" style="stroke:var(--book-art-foreground,#3f4260)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M58 151v-18"/>
+<ellipse fill="#3f4260" style="fill:var(--book-art-foreground,#3f4260)" cx="84" cy="142" rx="8" ry="5"/>
+<path fill="none" stroke="#3f4260" style="stroke:var(--book-art-foreground,#3f4260)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M91 142v-18"/>
+<ellipse fill="#3f4260" style="fill:var(--book-art-foreground,#3f4260)" cx="114" cy="123" rx="8" ry="5"/>
+<path fill="none" stroke="#3f4260" style="stroke:var(--book-art-foreground,#3f4260)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M121 123v-18"/>
+<ellipse fill="#3f4260" style="fill:var(--book-art-foreground,#3f4260)" cx="144" cy="102" rx="8" ry="5"/>
+<path fill="none" stroke="#3f4260" style="stroke:var(--book-art-foreground,#3f4260)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M151 102v-18"/>
+<ellipse fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="179" cy="83" rx="8" ry="5"/>
+<path fill="none" stroke="#c97261" style="stroke:var(--book-art-accent,#c97261)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M186 83v-18"/>
+<ellipse fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="216" cy="72" rx="8" ry="5"/>
+<path fill="none" stroke="#c97261" style="stroke:var(--book-art-accent,#c97261)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M223 72v-18"/>
+<path fill="#c97261" style="fill:var(--book-art-accent,#c97261)" d="M261 48l3.75 11.25 11.25 3.75-11.25 3.75-3.75 11.25-3.75-11.25-11.25-3.75 11.25-3.75Z"/>
+<circle fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="245" cy="111" r="2"/>
+<circle fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="278" cy="101" r="2"/>
+<circle fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="287" cy="78" r="2"/>
+<path fill="none" stroke="#efe2c2" style="stroke:var(--book-art-background,#efe2c2)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M39 134c39-15 73-46 107-63 37-19 68-34 101-42m-175 91q29-17 52-34"/>
+<path fill="none" stroke="#c97261" style="stroke:var(--book-art-accent,#c97261)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M42 187c56-6 82-33 121-69m24-15q50-25 110-26m-33 12 33-3"/>
+<path fill="none" stroke="#3f4260" style="stroke:var(--book-art-foreground,#3f4260)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M110 108q6-8 12-9m132-54 7 9 12-2m-3 19 8 4m-101 31 16-8"/>
+<ellipse fill="none" stroke="#c97261" style="stroke:var(--book-art-accent,#c97261)" stroke-width="1" cx="261" cy="63" rx="22" ry="22"/>
+<circle fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="49" cy="112" r="1.4"/>
+<circle fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="90" cy="104" r="1.4"/>
+<circle fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="246" cy="79" r="1.2"/>
+<circle fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="282" cy="60" r="1.35"/>
+<circle fill="#c97261" style="fill:var(--book-art-accent,#c97261)" cx="294" cy="72" r="1.2"/>
+</svg>

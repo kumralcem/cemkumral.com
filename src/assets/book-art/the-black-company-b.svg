@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A closed campaign journal is strapped beneath a broken blade.">
+<title>The Black Company — Pages of the annals</title>
+<rect fill="#262738" style="fill:var(--book-art-background,#262738)" x="0" y="0" width="320" height="200"/>
+<g transform="rotate(-8 140 103)">
+<rect fill="#796183" style="fill:var(--book-art-secondary,#796183)" x="72" y="49" width="137" height="107" rx="6"/>
+<rect fill="#eed3a8" style="fill:var(--book-art-foreground,#eed3a8)" x="77" y="137" width="127" height="14" rx="3"/>
+<rect fill="#262738" style="fill:var(--book-art-background,#262738)" x="76" y="45" width="128" height="94" rx="3"/>
+<path fill="none" stroke="#796183" style="stroke:var(--book-art-secondary,#796183)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M87 54h105v72H87Z"/>
+<path fill="none" stroke="#eed3a8" style="stroke:var(--book-art-foreground,#eed3a8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M80 144h105"/>
+<rect fill="#e77b60" style="fill:var(--book-art-accent,#e77b60)" x="160" y="46" width="14" height="103" rx="1"/>
+<circle fill="#eed3a8" style="fill:var(--book-art-foreground,#eed3a8)" cx="167" cy="115" r="3"/>
+</g>
+<g transform="rotate(39 187 108)">
+<path fill="#eed3a8" style="fill:var(--book-art-foreground,#eed3a8)" d="M184 32h10v63l-6 8-4-8Z"/>
+<path fill="#796183" style="fill:var(--book-art-secondary,#796183)" d="M194 32h4v66l-10 5 6-8Z"/>
+<path fill="none" stroke="#e77b60" style="stroke:var(--book-art-accent,#e77b60)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M179 106h24m-12 0v36"/>
+<circle fill="#eed3a8" style="fill:var(--book-art-foreground,#eed3a8)" cx="191" cy="145" r="6"/>
+</g>
+<path fill="none" stroke="#eed3a8" style="stroke:var(--book-art-foreground,#eed3a8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M35 163h48m168-8h31"/>
+<circle fill="#e77b60" style="fill:var(--book-art-accent,#e77b60)" cx="50" cy="75" r="2"/>
+<circle fill="#e77b60" style="fill:var(--book-art-accent,#e77b60)" cx="265" cy="66" r="2"/>
+<g transform="rotate(-8 140 103)">
+<path fill="none" stroke="#e77b60" style="stroke:var(--book-art-accent,#e77b60)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M85 58v63m4-68h62m-62 76h65m22-74h15m-15 73h15"/>
+<path fill="none" stroke="#796183" style="stroke:var(--book-art-secondary,#796183)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M94 84q26-8 51-4m-51 10q26-8 51-4m-51 10q25-7 47-3"/>
+<path fill="none" stroke="#262738" style="stroke:var(--book-art-background,#262738)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M81 142h58m32 0h23m-113 5h53"/>
+</g>
+<g transform="rotate(39 187 108)">
+<path fill="none" stroke="#262738" style="stroke:var(--book-art-background,#262738)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M188 38v54m2 20v24"/>
+<path fill="none" stroke="#eed3a8" style="stroke:var(--book-art-foreground,#eed3a8)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M183 103h16m-12 31h10"/>
+</g>
+<path fill="none" stroke="#796183" style="stroke:var(--book-art-secondary,#796183)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M56 171h94m52 1h61m-216 5h83m81-14 39-3"/>
+<circle fill="#e77b60" style="fill:var(--book-art-accent,#e77b60)" cx="60" cy="66" r="1.3"/>
+<circle fill="#e77b60" style="fill:var(--book-art-accent,#e77b60)" cx="267" cy="82" r="1.4"/>
+<circle fill="#e77b60" style="fill:var(--book-art-accent,#e77b60)" cx="248" cy="143" r="1.3"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Successive frames multiply and bend into a dense, luminous core.">
+<title>Accelerando — Runaway recursion</title>
+<rect fill="#e4e7d3" style="fill:var(--book-art-background,#e4e7d3)" x="0" y="0" width="320" height="200"/>
+<path fill="#70a59d" style="fill:var(--book-art-secondary,#70a59d)" d="M0 22c91 0 115 22 176 51 50 24 94 27 144 22v48c-63 7-111-4-157-34C107 74 71 58 0 57Z"/>
+<path fill="#e4e7d3" style="fill:var(--book-art-background,#e4e7d3)" d="M0 25c70 2 113 20 177 48 52 22 102 35 143 29v15c-54 6-106-9-150-30C115 61 64 44 0 44Z"/>
+<path fill="none" stroke="#70a59d" style="stroke:var(--book-art-secondary,#70a59d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16 35q0-6 7-5l113 30q6 2 6 7v112q0 6-6 5l-113 -30q-7-2-7-8Z"/>
+<path fill="none" stroke="#70a59d" style="stroke:var(--book-art-secondary,#70a59d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M39 42q0-6 7-5l106 28q6 2 6 7v101q0 6-6 5l-106 -28q-7-2-7-8Z"/>
+<path fill="none" stroke="#70a59d" style="stroke:var(--book-art-secondary,#70a59d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M62 49q0-6 7-5l99 26q6 2 6 7v90q0 6-6 5l-99 -26q-7-2-7-8Z"/>
+<path fill="none" stroke="#70a59d" style="stroke:var(--book-art-secondary,#70a59d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M85 56q0-6 7-5l92 24q6 2 6 7v79q0 6-6 5l-92 -24q-7-2-7-8Z"/>
+<path fill="none" stroke="#70a59d" style="stroke:var(--book-art-secondary,#70a59d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M108 63q0-6 7-5l85 22q6 2 6 7v68q0 6-6 5l-85 -22q-7-2-7-8Z"/>
+<path fill="none" stroke="#70a59d" style="stroke:var(--book-art-secondary,#70a59d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M131 70q0-6 7-5l78 20q6 2 6 7v57q0 6-6 5l-78 -20q-7-2-7-8Z"/>
+<path fill="none" stroke="#254b53" style="stroke:var(--book-art-foreground,#254b53)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M154 77q0-6 7-5l71 18q6 2 6 7v46q0 6-6 5l-71 -18q-7-2-7-8Z"/>
+<path fill="none" stroke="#254b53" style="stroke:var(--book-art-foreground,#254b53)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M177 84q0-6 7-5l64 16q6 2 6 7v35q0 6-6 5l-64 -16q-7-2-7-8Z"/>
+<path fill="none" stroke="#254b53" style="stroke:var(--book-art-foreground,#254b53)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M200 91q0-6 7-5l57 14q6 2 6 7v24q0 6-6 5l-57 -14q-7-2-7-8Z"/>
+<path fill="none" stroke="#254b53" style="stroke:var(--book-art-foreground,#254b53)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M0 87c84-2 131 28 179 52 43 21 88 27 141 16M0 95c77-4 134 34 177 56 33 17 77 24 125 20"/>
+<path fill="#ef6e48" style="fill:var(--book-art-accent,#ef6e48)" d="M184 116c11-8 34-11 62-3l46 19-37 19c-25 2-51-9-71-35Z"/>
+<path fill="#254b53" style="fill:var(--book-art-foreground,#254b53)" d="M203 118c16-2 33 1 49 6l20 9-19 10c-18-1-37-9-50-25Z"/>
+<path fill="#e4e7d3" style="fill:var(--book-art-background,#e4e7d3)" d="M219 123q22 2 39 11l-6 4q-18-5-33-15Z"/>
+<circle fill="#ef6e48" style="fill:var(--book-art-accent,#ef6e48)" cx="26" cy="57" r="2.5"/>
+<circle fill="#ef6e48" style="fill:var(--book-art-accent,#ef6e48)" cx="45" cy="64" r="2.4"/>
+<circle fill="#ef6e48" style="fill:var(--book-art-accent,#ef6e48)" cx="71" cy="78" r="2.6"/>
+<circle fill="#ef6e48" style="fill:var(--book-art-accent,#ef6e48)" cx="99" cy="94" r="2.8"/>
+<circle fill="#ef6e48" style="fill:var(--book-art-accent,#ef6e48)" cx="125" cy="110" r="3"/>
+<circle fill="#ef6e48" style="fill:var(--book-art-accent,#ef6e48)" cx="153" cy="125" r="3.3"/>
+<circle fill="#ef6e48" style="fill:var(--book-art-accent,#ef6e48)" cx="172" cy="138" r="3.2"/>
+<path fill="none" stroke="#ef6e48" style="stroke:var(--book-art-accent,#ef6e48)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M19 171h34m-22 7h53m178-115h33m-19-7h34"/>
+</svg>

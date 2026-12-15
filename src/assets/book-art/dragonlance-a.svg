@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A dragon arches over a narrow lance and a distant mountain pass.">
+<title>Dragonlance — The silver lance</title>
+<rect fill="#232740" style="fill:var(--book-art-background,#232740)" x="0" y="0" width="320" height="200"/>
+<circle fill="#ff976d" style="fill:var(--book-art-accent,#ff976d)" cx="181" cy="82" r="61"/>
+<ellipse fill="none" stroke="#ff976d" style="stroke:var(--book-art-accent,#ff976d)" stroke-width="1" cx="181" cy="82" rx="67" ry="67"/>
+<path fill="none" stroke="#f9dba1" style="stroke:var(--book-art-foreground,#f9dba1)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M126 74h24m63-14h26m-22 7h20m-97 54h46m24-9h28"/>
+<path fill="#79628e" style="fill:var(--book-art-secondary,#79628e)" d="M0 149c34-5 52-24 72-45 12 11 21 22 38 27 14-5 28-17 43-24 13 13 25 23 48 29 22-6 43-33 63-45 20 21 36 33 56 39v70H0Z"/>
+<path fill="#232740" style="fill:var(--book-art-background,#232740)" d="M0 171c39-6 68-14 101-16 42-2 52 13 88 13 40 0 78-15 131-16v48H0Z"/>
+<path fill="#232740" style="fill:var(--book-art-background,#232740)" d="M59 93c23-22 51-36 83-36 18 0 41 6 54 6 18-3 43-5 62 11-18-3-29 1-36 8 11 0 24 8 29 17-31-9-48 1-60 21 3-15 11-23 18-29-26 6-42 22-53 41-1-13 2-21 7-29-23 2-37 21-44 39-1-13 0-29 7-41-19 1-37 9-55 22l14-19c-9-1-16-3-26-11Z"/>
+<path fill="#232740" style="fill:var(--book-art-background,#232740)" d="M164 82c-28-16-60-14-70 14-9 27 20 54 50 52 18-1 31-11 34-27-9 13-23 17-37 13-15-5-22-16-16-27 5-9 19-10 29-7 6 2 9 4 13 1l4-8 15-5-13-4-5-6Z"/>
+<path fill="none" stroke="#79628e" style="stroke:var(--book-art-secondary,#79628e)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M70 93c17-13 38-24 57-24m53 12c18-8 42-13 59-9m-56 15c18-4 34-4 48 1m-74 12c-9-3-25-1-32 8m-24 9c6 17 28 28 44 26m-51-54c-9-1-15 0-18 2"/>
+<circle fill="#ff976d" style="fill:var(--book-art-accent,#ff976d)" cx="169" cy="88" r="1.7"/>
+<path fill="none" stroke="#f9dba1" style="stroke:var(--book-art-foreground,#f9dba1)" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" d="M46 181L246 37"/>
+<path fill="#f9dba1" style="fill:var(--book-art-foreground,#f9dba1)" d="M243 37l27-15-14 28-11-2Z"/>
+<path fill="none" stroke="#79628e" style="stroke:var(--book-art-secondary,#79628e)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M251 39l13-11"/>
+<path fill="none" stroke="#ff976d" style="stroke:var(--book-art-accent,#ff976d)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M51 184l40-29m102-31 27-19M12 188c22-4 37-6 57-4m154-5c30-7 65-10 89-9"/>
+<circle fill="#f9dba1" style="fill:var(--book-art-foreground,#f9dba1)" cx="29" cy="65" r="1.5"/>
+<circle fill="#f9dba1" style="fill:var(--book-art-foreground,#f9dba1)" cx="63" cy="48" r="1.2"/>
+<circle fill="#f9dba1" style="fill:var(--book-art-foreground,#f9dba1)" cx="122" cy="32" r="1.3"/>
+<circle fill="#f9dba1" style="fill:var(--book-art-foreground,#f9dba1)" cx="280" cy="46" r="1.4"/>
+<circle fill="#f9dba1" style="fill:var(--book-art-foreground,#f9dba1)" cx="293" cy="72" r="1.25"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A coiled rope and a hanging pulley against a wall’s regular courses.">
+<title>Sixteen Ways to Defend a Walled City — Rope and stone</title>
+<rect fill="#263a46" style="fill:var(--book-art-background,#263a46)" x="0" y="0" width="320" height="200"/>
+<path fill="#77847a" style="fill:var(--book-art-secondary,#77847a)" d="M0 27h320v146H0Z"/>
+<path fill="none" stroke="#263a46" style="stroke:var(--book-art-background,#263a46)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M0 62h320M0 99h320M0 136h320M20 27v35m45 0v37m40-72v35m71 37v37m78-109v35m36 0v37M35 99v37m67 0v37m127-74v37m44 0v37m-119-37v37"/>
+<path fill="none" stroke="#f7d7a0" style="stroke:var(--book-art-foreground,#f7d7a0)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M0 36h31m17 3h36m40 0h34m60 0h25m27 0h32M12 70h42m17 0h33m148 0h34M5 107h29m14 0h33m165 1h53m-296 39h40m216 0h25"/>
+<circle fill="#263a46" style="fill:var(--book-art-background,#263a46)" cx="181" cy="82" r="38"/>
+<circle fill="#f7d7a0" style="fill:var(--book-art-foreground,#f7d7a0)" cx="181" cy="82" r="31"/>
+<circle fill="#77847a" style="fill:var(--book-art-secondary,#77847a)" cx="181" cy="82" r="24"/>
+<ellipse fill="none" stroke="#263a46" style="stroke:var(--book-art-background,#263a46)" stroke-width="1.2" cx="181" cy="82" rx="21" ry="21"/>
+<circle fill="#e68a53" style="fill:var(--book-art-accent,#e68a53)" cx="181" cy="82" r="10"/>
+<circle fill="#263a46" style="fill:var(--book-art-background,#263a46)" cx="181" cy="82" r="4"/>
+<path fill="none" stroke="#f7d7a0" style="stroke:var(--book-art-foreground,#f7d7a0)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M181 14v29m30 40v51q0 26-17 37m-42-89v31"/>
+<path fill="none" stroke="#263a46" style="stroke:var(--book-art-background,#263a46)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M153 111c-39-8-83 0-80 32 3 29 61 32 86 5 20-22-10-38-33-30-23 7-29 23-14 27 15 4 28-1 33-9"/>
+<path fill="none" stroke="#e68a53" style="stroke:var(--book-art-accent,#e68a53)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" d="M153 111c-39-8-83 0-80 32 3 29 61 32 86 5 20-22-10-38-33-30-23 7-29 23-14 27 15 4 28-1 33-9"/>
+<path fill="none" stroke="#f7d7a0" style="stroke:var(--book-art-foreground,#f7d7a0)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M145 108l-1 5m-10-7-1 5m-10-6-1 6m-10-5 1 5m-12-3 1 5m-12-1 3 5m-12 2 4 4m-10 5 5 2m-8 8 5 1m-4 8 5-1m-1 10 4-3m3 9 3-4m6 9 1-5m9 7v-5m10 6v-5m10 4-1-5m11 2-2-4m12 1-3-5m10-1-3-3"/>
+<path fill="#f7d7a0" style="fill:var(--book-art-foreground,#f7d7a0)" d="M181 169h25l-12 18Z"/>
+<path fill="#e68a53" style="fill:var(--book-art-accent,#e68a53)" d="M188 174h11l-5 8Z"/>
+<path fill="none" stroke="#e68a53" style="stroke:var(--book-art-accent,#e68a53)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M167 57q15-7 27 2m-28 44q13 7 29 2"/>
+</svg>

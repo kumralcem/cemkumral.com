@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Circuit traces spread outward from a skin-like spiral and an unresolved center.">
+<title>Surface Detail — A surface made of lives</title>
+<rect fill="#e8c8bf" style="fill:var(--book-art-background,#e8c8bf)" x="0" y="0" width="320" height="200"/>
+<path fill="#a279a1" style="fill:var(--book-art-secondary,#a279a1)" d="M0 132l61-46 81-3 63 16 65-24 50 21v104H0Z"/>
+<path fill="none" stroke="#463858" style="stroke:var(--book-art-foreground,#463858)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M39 150l49-32 37 2 21 23m-95 24 41-30 29 3 21 21h56l26-31 54-17m-218 64 38-22 20 1 22 22h65l25-30 45-17"/>
+<path fill="none" stroke="#463858" style="stroke:var(--book-art-foreground,#463858)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M112 95c10-51 83-59 101-11 20 55-71 67-68 19 2-24 41-21 39-3-2 12-18 15-20 5"/>
+<ellipse fill="none" stroke="#bf5558" style="stroke:var(--book-art-accent,#bf5558)" stroke-width="3" cx="162" cy="101" rx="71" ry="59"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="162" cy="101" r="8"/>
+<circle fill="#e8c8bf" style="fill:var(--book-art-background,#e8c8bf)" cx="162" cy="101" r="3"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="39" cy="150" r="4"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="60" cy="177" r="4"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="278" cy="113" r="4"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="274" cy="131" r="4"/>
+<path fill="none" stroke="#e8c8bf" style="stroke:var(--book-art-background,#e8c8bf)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M131 71c21-24 61-19 73 7 14 28-6 58-37 56m-27-16c-10-9-7-23 2-33 12-13 31-15 46-7m-33 42c5 7 25 8 35-1m-21-27q10-3 17 4"/>
+<path fill="none" stroke="#bf5558" style="stroke:var(--book-art-accent,#bf5558)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M105 77q11-24 43-31m61 3q22 13 26 41m-15 49q-15 17-32 19"/>
+<path fill="none" stroke="#e8c8bf" style="stroke:var(--book-art-background,#e8c8bf)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M8 147l39-25 31-9m189-15 27-8m-269 87 24-15m225-11 27-5"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="26" cy="141" r="2"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="88" cy="100" r="2"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="253" cy="87" r="1.7"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="290" cy="144" r="2"/>
+<circle fill="#bf5558" style="fill:var(--book-art-accent,#bf5558)" cx="280" cy="159" r="1.8"/>
+<circle fill="#463858" style="fill:var(--book-art-foreground,#463858)" cx="79" cy="51" r="1.25"/>
+<circle fill="#463858" style="fill:var(--book-art-foreground,#463858)" cx="247" cy="55" r="1.5"/>
+<circle fill="#463858" style="fill:var(--book-art-foreground,#463858)" cx="270" cy="72" r="1.2"/>
+</svg>

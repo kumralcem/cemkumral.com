@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import EntryList from '../../components/EntryList.astro';
+import Cover from '../../components/Cover.astro';
+import { entries,isPrivateDraft } from '../../lib/content';
+import { books, shelves } from '../../data/sample-books.mjs';
+const reviews = await entries('library');
+const options=[
+ {name:'genre',label:'Genre',values:books.map(b=>b.genre).sort()},
+ {name:'shelf',label:'Verdict',values:shelves},
+ {name:'read',label:'Read in',values:books.map(b=>b.read).sort().reverse()},
+ {name:'published',label:'Published',values:books.map(b=>b.published).sort()},
+ {name:'order',label:'Order',values:['Title','Author','Last read','First published']}
+];
+---
+<Base title="Library" description="Book illustrations, reviews and reading notes.">
+ <div class="wrap inside catalogue">
+  <div class="libhead"><h1>Library</h1>{isPrivateDraft && <button id="mix">Shuffle wall ⤨</button>}</div>
+  {reviews.length>0 && <EntryList entries={reviews} />}
+  {isPrivateDraft ? <>
+    <form id="filters" role="search">
+      <div class="find">
+        <input type="search" name="q" placeholder="Search title or author" aria-label="Search title or author"/>
+        <button type="button" class="refine" aria-expanded="false" aria-controls="options">Filters</button>
+        <button class="view" type="button" aria-pressed="false">List view</button><button type="reset">Reset</button>
+      </div>
+      <div id="options" hidden><div class="filterrow">
+        {options.map(o=><label>{o.label}<select name={o.name}>
+          <option value="">{o.name==='order'?'By verdict':'All'}</option>
+          {Array.from(new Set(o.values as (string|number)[])).map(v=><option>{v}</option>)}
+        </select></label>)}
+      </div></div>
+    </form>
+    <div class="results"><span id="count" role="status">{books.length} books</span><span class="sample">Sample notes &amp; reading records</span></div>
+    <div class="shelves">{shelves.map(s=>
+      <section><h2>{s}</h2><div class="rack">
+        {books.filter(b=>b.shelf===s).map(b=>
+          <a class="book" data-id={b.number} data-title={b.title} data-author={b.author} data-genre={b.genre} data-shelf={b.shelf} data-read={b.read} data-published={b.published} href={'/library/'+b.id+'/'}>
+            <Cover book={b} />
+            <span class="bookname">{b.title}<small>{b.author}</small><span class="list-note">{b.note}</span></span>
+            <span class="facts">{b.genre} · {b.published}</span><span class="facts">Read in {b.read} · {b.shelf}</span>
+          </a>)}
+      </div></section>)}</div>
+  </> : !reviews.length && <p>No reading notes published yet.</p>}
+ </div>
+</Base>

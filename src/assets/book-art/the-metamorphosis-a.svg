@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="An insect shadow falls across a closed door in a narrow room.">
+<title>The Metamorphosis — The locked room</title>
+<rect fill="#e9cca5" style="fill:var(--book-art-background,#e9cca5)" x="0" y="0" width="320" height="200"/>
+<path fill="#9c826e" style="fill:var(--book-art-secondary,#9c826e)" d="M0 0l86 48h148L320 0v200l-86-47H86L0 200Z"/>
+<path fill="none" stroke="#e9cca5" style="stroke:var(--book-art-background,#e9cca5)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M0 19l86 43m-85 113 85-39m234-117-86 43m85 113-85-39m-201-99v119m254-119v119"/>
+<path fill="#3d3b47" style="fill:var(--book-art-foreground,#3d3b47)" d="M92 47h135v116H92Z"/>
+<rect fill="#e9cca5" style="fill:var(--book-art-background,#e9cca5)" x="100" y="54" width="119" height="101" rx="2"/>
+<path fill="none" stroke="#9c826e" style="stroke:var(--book-art-secondary,#9c826e)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M109 63h101v84H109Z"/>
+<path fill="none" stroke="#9c826e" style="stroke:var(--book-art-secondary,#9c826e)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M112 73h18m-15 8h17m58-9h16m-14 12h14m-93 51h29m49 1h15"/>
+<path fill="#3d3b47" style="fill:var(--book-art-foreground,#3d3b47)" d="M161 84c-13 0-25 18-22 37 2 16 11 27 22 27s21-12 22-27c1-19-9-37-22-37Z"/>
+<ellipse fill="#3d3b47" style="fill:var(--book-art-foreground,#3d3b47)" cx="161" cy="84" rx="13" ry="12"/>
+<path fill="none" stroke="#3d3b47" style="stroke:var(--book-art-foreground,#3d3b47)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M152 78q-12-5-15-15m33 15q12-5 15-15m-42 37q-19-3-26-19m22 28q-22 2-27 14m27-4q-16 10-17 18m57-37q19-3 26-19m-22 28q22 2 27 14m-27-4q16 10 17 18"/>
+<path fill="none" stroke="#9c826e" style="stroke:var(--book-art-secondary,#9c826e)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M161 94v50m-15-35q4-6 10-8m-12 17q4-4 10-4m12-13q6 1 10 8m-9 5q7 0 11 4"/>
+<circle fill="#bd5f44" style="fill:var(--book-art-accent,#bd5f44)" cx="200" cy="105" r="4"/>
+<circle fill="#e9cca5" style="fill:var(--book-art-background,#e9cca5)" cx="200" cy="105" r="1.15"/>
+<path fill="#bd5f44" style="fill:var(--book-art-accent,#bd5f44)" d="M111 155h95l50 35H62Z"/>
+<path fill="none" stroke="#3d3b47" style="stroke:var(--book-art-foreground,#3d3b47)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M121 160h76m-94 5h116m-131 9h141m-153 7h163"/>
+<path fill="none" stroke="#e9cca5" style="stroke:var(--book-art-background,#e9cca5)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M2 195l70-28m246 28-70-28"/>
+<circle fill="#3d3b47" style="fill:var(--book-art-foreground,#3d3b47)" cx="58" cy="141" r="1.2"/>
+<circle fill="#3d3b47" style="fill:var(--book-art-foreground,#3d3b47)" cx="261" cy="142" r="1.25"/>
+</svg>

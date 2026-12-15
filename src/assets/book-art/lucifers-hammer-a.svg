@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A comet streaks downward toward the thin arc of the Earth.">
+<title>Lucifer's Hammer — Hammerfall</title>
+<rect fill="#262638" style="fill:var(--book-art-background,#262638)" x="0" y="0" width="320" height="200"/>
+<path fill="none" stroke="#815a79" style="stroke:var(--book-art-secondary,#815a79)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M0 151c53-32 108-45 160-49m76 8c24 6 52 15 84 27M0 163q43-28 103-40m152-1q40 11 65 24"/>
+<path fill="#815a79" style="fill:var(--book-art-secondary,#815a79)" d="M0 182c98-80 221-86 320-9v27H0Z"/>
+<path fill="none" stroke="#f7d7a5" style="stroke:var(--book-art-foreground,#f7d7a5)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M0 182c98-80 221-86 320-9m-314 13q38-30 82-43m147-7q45 10 83 40"/>
+<path fill="none" stroke="#262638" style="stroke:var(--book-art-background,#262638)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M0 193c45-33 70-43 114-51m110 11q48 8 96 40M67 191q41-27 79-33m93 2q28 8 54 20"/>
+<path fill="#f57d54" style="fill:var(--book-art-accent,#f57d54)" d="M49 18c36 10 98 32 149 64 17 11 21 24 13 37-8 14-27 16-41 6-38-22-77-67-121-107Z"/>
+<path fill="#f7d7a5" style="fill:var(--book-art-foreground,#f7d7a5)" d="M65 25c38 16 83 39 117 64 10 8 15 16 9 22-8 9-22 4-33-7-30-24-60-50-93-79Z"/>
+<path fill="#262638" style="fill:var(--book-art-background,#262638)" d="M188 89c10 3 18 9 18 18 0 10-10 17-21 17-9 0-16-5-20-11 13-1 20-10 23-24Z"/>
+<path fill="none" stroke="#f57d54" style="stroke:var(--book-art-accent,#f57d54)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M122 36q46 10 81 37m-12-19 21 12m-56 57-25-20m16 21-16-13m96 7 15 10m-21-2 12 12"/>
+<path fill="#f57d54" style="fill:var(--book-art-accent,#f57d54)" d="M197 145l9-17 3 14 18-7-12 16 16 6-20 4Z"/>
+<path fill="#f7d7a5" style="fill:var(--book-art-foreground,#f7d7a5)" d="M257 41l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+<path fill="#f7d7a5" style="fill:var(--book-art-foreground,#f7d7a5)" d="M36 92l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<circle fill="#f7d7a5" style="fill:var(--book-art-foreground,#f7d7a5)" cx="40" cy="52" r="1.45"/>
+<circle fill="#f7d7a5" style="fill:var(--book-art-foreground,#f7d7a5)" cx="78" cy="100" r="1.25"/>
+<circle fill="#f7d7a5" style="fill:var(--book-art-foreground,#f7d7a5)" cx="113" cy="71" r="1.2"/>
+<circle fill="#f7d7a5" style="fill:var(--book-art-foreground,#f7d7a5)" cx="215" cy="43" r="1.4"/>
+<circle fill="#f7d7a5" style="fill:var(--book-art-foreground,#f7d7a5)" cx="278" cy="65" r="1.4"/>
+<circle fill="#f7d7a5" style="fill:var(--book-art-foreground,#f7d7a5)" cx="282" cy="105" r="1.2"/>
+</svg>

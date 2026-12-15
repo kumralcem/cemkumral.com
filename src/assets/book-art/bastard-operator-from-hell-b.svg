@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A server rack becomes a red-lit doorway with a tiny and suspect status lamp.">
+<title>Bastard Operator from Hell — Server room</title>
+<rect fill="#efcfab" style="fill:var(--book-art-background,#efcfab)" x="0" y="0" width="320" height="200"/>
+<path fill="#955a72" style="fill:var(--book-art-secondary,#955a72)" d="M0 0l121 43h78L320 0v200l-121-51h-78L0 200Z"/>
+<path fill="#2e283e" style="fill:var(--book-art-foreground,#2e283e)" d="M0 17l106 39v102L0 187Zm320 0-106 39v102l106 29Z"/>
+<path fill="none" stroke="#efcfab" style="stroke:var(--book-art-background,#efcfab)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M16 27v152m21-144v135m24-126v118m21-111v104m222-128v152m-21-144v135m-24-126v118m-21-111v104"/>
+<path fill="none" stroke="#955a72" style="stroke:var(--book-art-secondary,#955a72)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M0 51l106 31m-106 2 106 16m-106 12 106 4m-106 26 106-10m214-81-106 31m106 2-106 16m106 12-106 4m106 26-106-10"/>
+<path fill="#2e283e" style="fill:var(--book-art-foreground,#2e283e)" d="M106 49h108v111H106Z"/>
+<rect fill="#d94852" style="fill:var(--book-art-accent,#d94852)" x="128" y="39" width="64" height="128" rx="4"/>
+<rect fill="#2e283e" style="fill:var(--book-art-foreground,#2e283e)" x="134" y="45" width="52" height="111" rx="1"/>
+<rect fill="#d94852" style="fill:var(--book-art-accent,#d94852)" x="142" y="59" width="36" height="27" rx="3"/>
+<rect fill="#2e283e" style="fill:var(--book-art-foreground,#2e283e)" x="146" y="64" width="28" height="16" rx="2"/>
+<path fill="none" stroke="#efcfab" style="stroke:var(--book-art-background,#efcfab)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M152 68l5 4-5 4m9 0h7"/>
+<path fill="none" stroke="#955a72" style="stroke:var(--book-art-secondary,#955a72)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M145 96h28m-28 10h28m-28 10h28m-28 10h28m-28 10h28"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="174" cy="96" r="2.1"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="174" cy="106" r="2.1"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="174" cy="116" r="2.1"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="174" cy="126" r="2.1"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="174" cy="136" r="2.1"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="24" cy="63" r="2.2"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="44" cy="99" r="2"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="68" cy="124" r="1.8"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="295" cy="61" r="2.2"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="275" cy="97" r="2"/>
+<circle fill="#d94852" style="fill:var(--book-art-accent,#d94852)" cx="254" cy="122" r="1.7"/>
+<path fill="#d94852" style="fill:var(--book-art-accent,#d94852)" d="M136 157h48l43 43H93Z"/>
+<path fill="none" stroke="#2e283e" style="stroke:var(--book-art-foreground,#2e283e)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M126 171h68m-75 7h82m-92 10h102"/>
+<path fill="none" stroke="#efcfab" style="stroke:var(--book-art-background,#efcfab)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M135 153h50M17 187v5m286-5v5"/>
+</svg>

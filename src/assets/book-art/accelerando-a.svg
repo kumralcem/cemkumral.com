@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Circuit traces condense into a luminous eye.">
+<title>Accelerando — Awakening silicon</title>
+<rect fill="#1c273e" style="fill:var(--book-art-background,#1c273e)" x="0" y="0" width="320" height="200"/>
+<path fill="none" stroke="#426d9d" style="stroke:var(--book-art-secondary,#426d9d)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M0 15h84l50 48m-134 33h37l36 14M0 190h91l41-44m188-131h-84l-50 48m134 33h-37l-36 14m73 80h-91l-41-44"/>
+<path fill="none" stroke="#426d9d" style="stroke:var(--book-art-secondary,#426d9d)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M0 30h79l45 49m-124-26h66l39 35m-105-8h51l36 16m-87 49h65l40-28m-105 57h85l42-48m193-96h-79l-45 49m124-26h-66l-39 35m105-8h-51l-36 16m87 49h-65l-40-28m105 57h-85l-42-48"/>
+<path fill="#e2f8d9" style="fill:var(--book-art-foreground,#e2f8d9)" d="M69 101q90-83 182 0-92 78-182 0Z"/>
+<circle fill="#426d9d" style="fill:var(--book-art-secondary,#426d9d)" cx="160" cy="100" r="35"/>
+<circle fill="#1c273e" style="fill:var(--book-art-background,#1c273e)" cx="160" cy="100" r="23"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="169" cy="91" r="10"/>
+<circle fill="#e2f8d9" style="fill:var(--book-art-foreground,#e2f8d9)" cx="149" cy="114" r="5"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="25" cy="30" r="4"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="48" cy="80" r="4"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="32" cy="174" r="4"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="292" cy="53" r="4"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="257" cy="145" r="4"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="290" cy="174" r="4"/>
+<path fill="none" stroke="#426d9d" style="stroke:var(--book-art-secondary,#426d9d)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M73 101q87-68 174 0-87 63-174 0ZM94 87l15 10m-13 18 13-10m100-9 13-10m-12 20 15 9"/>
+<ellipse fill="none" stroke="#f7a447" style="stroke:var(--book-art-accent,#f7a447)" stroke-width="1" cx="160" cy="100" rx="29" ry="29"/>
+<ellipse fill="none" stroke="#e2f8d9" style="stroke:var(--book-art-foreground,#e2f8d9)" stroke-width="1" cx="160" cy="100" rx="39" ry="39"/>
+<path fill="none" stroke="#e2f8d9" style="stroke:var(--book-art-foreground,#e2f8d9)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M157 70v5m14-3-2 5m13 1-4 3m12 10-6 2m5 16-5-2m-3 13-4-4m-10 12-2-5m-17 2 2-4m-14-3 4-4m-11-6 5-2m-6-14 6 1m0-15 4 4"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="6" cy="15" r="1.6"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="314" cy="15" r="1.6"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="6" cy="190" r="1.6"/>
+<circle fill="#f7a447" style="fill:var(--book-art-accent,#f7a447)" cx="314" cy="190" r="1.6"/>
+</svg>

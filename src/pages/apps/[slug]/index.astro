@@ -1,0 +1,7 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { apps } from '../../../lib/content';
+export function getStaticPaths() { return apps.map((app) => ({ params: { slug: app.slug }, props: { app } })); }
+const { app } = Astro.props;
+---
+<Base title={app.name} description={app.summary}><header class="page-intro"><a class="back-link" href="/apps/">← All apps</a><p class="eyebrow">{app.placeholder ? 'Private app page template' : app.status}</p><h1>{app.name}</h1><p class="lede">{app.summary}</p></header><div class="prose narrow">{app.placeholder && <p class="draft-notice">This is a template, not an announcement of an app or its availability.</p>}<p>{app.details}</p>{app.website && <p><a href={app.website}>Visit the app website ↗</a></p>}<h2>Help & support</h2><p><a href={`/apps/${app.slug}/support/`}>Get support for {app.name} ↗</a></p><h2>Publisher</h2><p><a href="/kumral-and-sons/">Kumral & Sons LLC</a></p></div></Base>

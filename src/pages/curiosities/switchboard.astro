@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Switchboard">
+ <div class="wrap inside single-game">
+  <div><a class="back" href="/curiosities/">← Curiosities</a><h1>Switchboard</h1>
+  <p class="deck">Turn off all the lights. A switch flips itself and its neighbours above, below, left and right.</p></div>
+  <noscript>Switchboard needs JavaScript. <a class="more" href="/stories/">Read a story →</a></noscript>
+  <div class="toy" data-game>
+   <div class="board" role="group" aria-label="Switchboard. Turn off all sixteen lights.">
+     {Array.from({length:16},(_,i)=><button data-cell={i} aria-label={'Switch '+(i+1)}><span></span></button>)}
+   </div>
+   <div class="moves"><output aria-live="polite">0 moves</output><button data-restart>Restart</button><button data-new>New puzzle</button></div>
+   <div class="solved-link"><div class="maker">Made by <a href="/">Cem Kumral</a> · <a href="/follow/">Follow</a></div>
+    <a class="more" href="/curiosities/names/">Try Who’s in a name? →</a>
+   </div>
+  </div>
+ </div>
+</Base>

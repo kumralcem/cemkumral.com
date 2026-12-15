@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A tilted prom crown floats under a suspended red drop.">
+<title>Carrie — Prom night</title>
+<rect fill="#261f39" style="fill:var(--book-art-background,#261f39)" x="0" y="0" width="320" height="200"/>
+<path fill="#844c77" style="fill:var(--book-art-secondary,#844c77)" d="M9 0h302l-81 200H95Z"/>
+<path fill="#261f39" style="fill:var(--book-art-background,#261f39)" d="M42 0h237l-73 200h-85Z"/>
+<path fill="none" stroke="#844c77" style="stroke:var(--book-art-secondary,#844c77)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M61 0l72 199M260 0l-69 200M69 0l69 200m113-200-65 200"/>
+<path fill="none" stroke="#ffdbd4" style="stroke:var(--book-art-foreground,#ffdbd4)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M23 22l40 106m234-106-40 106M21 50l20 53m258-53-20 52"/>
+<g transform="rotate(-9 158 132)">
+<path fill="#ffdbd4" style="fill:var(--book-art-foreground,#ffdbd4)" d="M88 116c11 9 26 18 37 14 10-4 23-23 31-39 9 16 20 35 32 38 12 4 26-6 44-17-10 17-14 33-18 46q-55 15-111 0c-2-14-9-31-15-42Z"/>
+<path fill="#844c77" style="fill:var(--book-art-secondary,#844c77)" d="M105 146q53 12 108-2l-3 14q-51 13-104-1Z"/>
+<path fill="none" stroke="#ed3e59" style="stroke:var(--book-art-accent,#ed3e59)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M105 147q53 12 108-2m-106 8q50 12 104-2m-100-14q13 8 24-2m48 1q13 8 27-1"/>
+<path fill="#ed3e59" style="fill:var(--book-art-accent,#ed3e59)" d="M156 108l10 14-9 14-9-14Z"/>
+<path fill="#261f39" style="fill:var(--book-art-background,#261f39)" d="M157 115l5 8-5 7-4-7Z"/>
+<circle fill="#844c77" style="fill:var(--book-art-secondary,#844c77)" cx="126" cy="140" r="3.6"/>
+<circle fill="#844c77" style="fill:var(--book-art-secondary,#844c77)" cx="190" cy="139" r="3.6"/>
+<circle fill="#ed3e59" style="fill:var(--book-art-accent,#ed3e59)" cx="92" cy="117" r="3"/>
+<circle fill="#ed3e59" style="fill:var(--book-art-accent,#ed3e59)" cx="155" cy="94" r="3"/>
+<circle fill="#ed3e59" style="fill:var(--book-art-accent,#ed3e59)" cx="229" cy="114" r="3"/>
+</g>
+<path fill="#ed3e59" style="fill:var(--book-art-accent,#ed3e59)" d="M160 16c1 15-17 28-16 42 1 10 8 16 16 16 13 0 18-9 17-17-1-13-13-26-17-41Z"/>
+<path fill="none" stroke="#ffdbd4" style="stroke:var(--book-art-foreground,#ffdbd4)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M158 38q-10 12-9 20 0 5 4 8"/>
+<ellipse fill="#ed3e59" style="fill:var(--book-art-accent,#ed3e59)" cx="157" cy="190" rx="60" ry="4"/>
+<path fill="none" stroke="#ffdbd4" style="stroke:var(--book-art-foreground,#ffdbd4)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M117 189h26m-10 5h47"/>
+<path fill="#ffdbd4" style="fill:var(--book-art-foreground,#ffdbd4)" d="M85 64l2.25 6.75 6.75 2.25-6.75 2.25-2.25 6.75-2.25-6.75-6.75-2.25 6.75-2.25Z"/>
+<path fill="#ffdbd4" style="fill:var(--book-art-foreground,#ffdbd4)" d="M235 62l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+<path fill="#ed3e59" style="fill:var(--book-art-accent,#ed3e59)" d="M200 38l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+<circle fill="#ffdbd4" style="fill:var(--book-art-foreground,#ffdbd4)" cx="69" cy="150" r="1.5"/>
+<circle fill="#ffdbd4" style="fill:var(--book-art-foreground,#ffdbd4)" cx="225" cy="176" r="1.5"/>
+<circle fill="#ffdbd4" style="fill:var(--book-art-foreground,#ffdbd4)" cx="250" cy="139" r="1.2"/>
+<circle fill="#ffdbd4" style="fill:var(--book-art-foreground,#ffdbd4)" cx="106" cy="52" r="1.2"/>
+<circle fill="#ffdbd4" style="fill:var(--book-art-foreground,#ffdbd4)" cx="182" cy="23" r="1"/>
+</svg>

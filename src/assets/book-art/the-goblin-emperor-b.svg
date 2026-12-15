@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A bright doorway and off-center footsteps break the symmetry of an imperial hall.">
+<title>The Goblin Emperor — The court’s threshold</title>
+<rect fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" x="0" y="0" width="320" height="200"/>
+<path fill="#a17d90" style="fill:var(--book-art-secondary,#a17d90)" d="M0 0l113 33 47 18 47-18L320 0v200l-113-24-47-18-47 18L0 200Z"/>
+<path fill="#493a5a" style="fill:var(--book-art-foreground,#493a5a)" d="M0 21l134 48v64L0 182Zm320 0L186 69v64l134 49Z"/>
+<path fill="none" stroke="#ebd1ab" style="stroke:var(--book-art-background,#ebd1ab)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 34l117 41m-117 97 117-43M312 34 195 75m117 97-117-43"/>
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M19 167v-105q3-17 10-15 7 3 8 14v101Z"/>
+<g transform="translate(320 0) scale(-1 1)">
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M19 167v-105q3-17 10-15 7 3 8 14v101Z"/>
+</g>
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M53 149v-77q3-17 10-15 7 3 8 14v73Z"/>
+<g transform="translate(320 0) scale(-1 1)">
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M53 149v-77q3-17 10-15 7 3 8 14v73Z"/>
+</g>
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M82 135v-51q3-17 10-15 7 3 8 14v47Z"/>
+<g transform="translate(320 0) scale(-1 1)">
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M82 135v-51q3-17 10-15 7 3 8 14v47Z"/>
+</g>
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M105 125v-29q3-17 10-15 7 3 8 14v25Z"/>
+<g transform="translate(320 0) scale(-1 1)">
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M105 125v-29q3-17 10-15 7 3 8 14v25Z"/>
+</g>
+<path fill="#e28959" style="fill:var(--book-art-accent,#e28959)" d="M133 135V99c0-18 11-36 27-42 17 7 27 24 27 42v36Z"/>
+<path fill="none" stroke="#493a5a" style="stroke:var(--book-art-foreground,#493a5a)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M139 132v-30c0-16 9-31 21-36 13 6 21 20 21 36v30"/>
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M146 134v-30c0-13 6-25 14-30 8 5 14 17 14 30v30Z"/>
+<path fill="#e28959" style="fill:var(--book-art-accent,#e28959)" d="M137 135h48l48 65h-99Z"/>
+<path fill="none" stroke="#493a5a" style="stroke:var(--book-art-foreground,#493a5a)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M143 140h39m-43 9h50m-50 11h58m-59 13h69m-66 14h77"/>
+<path fill="none" stroke="#493a5a" style="stroke:var(--book-art-foreground,#493a5a)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M153 141l8-1m-7 8 9-1m-10 8 10-1m-10 9 11-1m-12 9 12-1m-14 12 15-2"/>
+<path fill="#ebd1ab" style="fill:var(--book-art-background,#ebd1ab)" d="M160 86l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<circle fill="#e28959" style="fill:var(--book-art-accent,#e28959)" cx="17" cy="39" r="1.7"/>
+<circle fill="#e28959" style="fill:var(--book-art-accent,#e28959)" cx="303" cy="39" r="1.7"/>
+<circle fill="#e28959" style="fill:var(--book-art-accent,#e28959)" cx="120" cy="69" r="1.35"/>
+<circle fill="#e28959" style="fill:var(--book-art-accent,#e28959)" cx="200" cy="69" r="1.35"/>
+</svg>

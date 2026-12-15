@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import EntryList from '../../components/EntryList.astro';
+import { entries } from '../../lib/content';
+const posts = await entries('articles');
+---
+<Base title="Articles">
+  <div class="wrap inside index">
+    <h1>Articles</h1>
+    <EntryList entries={posts} />
+  </div>
+</Base>

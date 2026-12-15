@@ -1,0 +1,8 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Contact from '../../../components/Contact.astro';
+import { apps } from '../../../lib/content';
+export function getStaticPaths() { return apps.map((app) => ({ params: { slug: app.slug }, props: { app } })); }
+const { app } = Astro.props;
+---
+<Base title={`${app.name} support`}><header class="page-intro"><a class="back-link" href={`/apps/${app.slug}/`}>← {app.name}</a><p class="eyebrow">Help & support</p><h1>How can we help?</h1></header><div class="prose narrow">{app.placeholder && <p class="draft-notice">Support page template — app details and support instructions await approval.</p>}<p>For app support, contact:</p>{app.supportEmail ? <a href={`mailto:${app.supportEmail}`}>{app.supportEmail}</a> : <Contact kind="support" />}<h2>Useful details to include</h2><p>The app name, your device, and what you were trying to do. Please do not send passwords or payment details.</p><p>Publisher: <a href="/kumral-and-sons/">Kumral & Sons LLC</a>.</p></div></Base>

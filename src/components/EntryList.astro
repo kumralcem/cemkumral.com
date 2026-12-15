@@ -1,0 +1,14 @@
+---
+import type { Post } from '../lib/content';
+import { formatDate } from '../lib/content';
+interface Props { entries: Post[] }
+const { entries } = Astro.props;
+---
+<div class="entries">
+  {entries.map(({id,data,collection})=>
+    <a class="entry" href={'/'+collection+'/'+id+'/'}>
+      <span><strong>{data.title}</strong><span>{data.description}</span></span>
+      <small>{data.placeholder?'Sample':data.draft?'Draft':formatDate(data.date)} →</small>
+    </a>)}
+  {!entries.length && <p>No entries yet.</p>}
+</div>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A white chair throws two differently angled shadows across a bare room.">
+<title>Use of Weapons — The empty chair</title>
+<rect fill="#ead3ac" style="fill:var(--book-art-background,#ead3ac)" x="0" y="0" width="320" height="200"/>
+<path fill="#a58086" style="fill:var(--book-art-secondary,#a58086)" d="M0 133c56-13 90-16 131-16h58c45 0 72 3 131 16v67H0Z"/>
+<path fill="none" stroke="#ead3ac" style="stroke:var(--book-art-background,#ead3ac)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 144q67-12 120-13m85 0q66 3 115 13M0 159q55-13 97-14m132 0q45 2 91 14"/>
+<path fill="#3b405f" style="fill:var(--book-art-foreground,#3b405f)" d="M125 128c21-2 44-3 66-1l99 65-52 8h-21l-49-35-47 24-84 11H3Z"/>
+<path fill="none" stroke="#a58086" style="stroke:var(--book-art-secondary,#a58086)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M140 149l-52 31m84-44 76 47m-54-32 60 37m-148-17-23 13"/>
+<path fill="#ead3ac" style="fill:var(--book-art-background,#ead3ac)" d="M129 117V56q0-8 8-8h45q8 0 8 7v62l18 14c1 2 1 6-2 7h-91q-4-2-1-7Z"/>
+<path fill="#ead3ac" style="fill:var(--book-art-background,#ead3ac)" d="M117 136h9l-1 33-7 5-1-4Zm75 0h9v35l-8 5-1-4Zm-58-10h7v25h-7Zm44 0h7v25h-7Z"/>
+<path fill="none" stroke="#3b405f" style="stroke:var(--book-art-foreground,#3b405f)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M136 113V59q0-5 5-5h37q5 0 5 5v53m-6-53v52m-12-52v52m-12-52v52m-11-52v52m-19 19q34-7 73 0m-78 6h84"/>
+<path fill="none" stroke="#cf6d50" style="stroke:var(--book-art-accent,#cf6d50)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M42 62h53m-43 7h30m147 0h30m-34-7h53M130 43h62"/>
+<circle fill="#cf6d50" style="fill:var(--book-art-accent,#cf6d50)" cx="76" cy="88" r="1.5"/>
+<circle fill="#cf6d50" style="fill:var(--book-art-accent,#cf6d50)" cx="247" cy="91" r="1.5"/>
+<circle fill="#cf6d50" style="fill:var(--book-art-accent,#cf6d50)" cx="63" cy="126" r="1.7"/>
+<circle fill="#cf6d50" style="fill:var(--book-art-accent,#cf6d50)" cx="260" cy="132" r="1.7"/>
+</svg>

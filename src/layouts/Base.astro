@@ -1,0 +1,52 @@
+---
+import '../styles/global.css';
+import '../styles/type.css';
+import '../styles/exposure.css';
+import site from '../data/site.json';
+import { isPrivateDraft, includeCompany } from '../lib/content';
+interface Props { title?: string; description?: string; immersive?: boolean }
+const { title, description = site.description, immersive = false } = Astro.props;
+const path = Astro.url.pathname;
+const home = path === '/';
+const nav = ['Stories','Articles','Library','Curiosities'];
+---
+<!doctype html>
+<html lang="en" data-edition="ascent">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090f1a" />
+  <meta name="description" content={description} />
+  {isPrivateDraft && <meta name="robots" content="noindex, nofollow, noarchive" />}
+  {!isPrivateDraft && <link rel="canonical" href={new URL(path, Astro.site)} />}
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml" title="Cem Kumral" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  {home && <>
+    <link rel="preload" as="image" href="/assets/prints/exposure-1800-range.webp" media="(min-width:711px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="/assets/prints/exposure-1000-range.webp" media="(max-width:710px)" fetchpriority="high" />
+  </>}
+  <title>{title ? title+' · Cem Kumral' : 'Cem Kumral'}</title>
+</head>
+<body class:list={['ascent','study',{home,'quiz-page':immersive}]} data-type="linear" data-flight="exposure">
+  <a class="skip" href="#main">Skip to content</a>
+  {!immersive && <header class="mast wrap">
+    <a href="/" aria-label="Cem Kumral home" class="signature">
+      <svg viewBox="0 0 48 48" width="36" height="36" aria-hidden="true"><path d="M1 37L24 5l23 32H1Z" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="M13 37L26 19l11 18H13Z" fill="currentColor"/><circle cx="36" cy="10" r="5" fill="var(--a)"/></svg>
+      <span>Cem Kumral</span>
+    </a>
+    <nav aria-label="Sections">{nav.map(label=>{
+      const href='/'+label.toLowerCase()+'/';
+      return <a href={href} aria-current={path.startsWith(href)?'page':undefined}>{label}</a>
+    })}</nav>
+    <div class="actions"><a href="/follow/" aria-current={path==='/follow/'?'page':undefined}>Follow</a></div>
+  </header>}
+  <main id="main" class:list={{interior:!home}}><slot /></main>
+  {home && isPrivateDraft && <p class="wrap sample specimen">Private preview with sample writing and reading records.</p>}
+  <footer class="wrap">
+    <a href="/">Cem Kumral</a>
+    {includeCompany && <a href="/about/">About</a>}
+    <a href="/follow/">Follow</a><a href="/rss.xml">RSS</a>
+  </footer>
+  <script>import '../scripts/site.js';</script>
+</body>
+</html>

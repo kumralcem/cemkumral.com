@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import Contact from '../components/Contact.astro';
+import AppList from '../components/AppList.astro';
+import site from '../data/site.json';
+---
+<Base title="Kumral & Sons LLC" description="Kumral & Sons LLC, Cem Kumral’s Wyoming company and intended app publisher."><header class="page-intro company-intro"><p class="eyebrow">The company</p><h1>Kumral &<br />Sons LLC<span class="accent-dot">.</span></h1><p class="lede">A home for the apps.</p></header><section class="split-section company-about"><h2>Who we are</h2><div class="prose"><p>{site.company.description}</p><p>This is the company section of <a href="/">Cem Kumral’s personal website</a>.</p>{!site.launchChecklist.companyContentApproved && <div class="draft-notice"><strong>Company copy awaiting approval</strong><p>[A substantive description of the company’s publishing work and the apps it will publish will go here.]</p></div>}</div></section><section class="spaced-section"><div class="inline-heading"><h2>Apps</h2><span class="small-label">Published by Kumral & Sons LLC</span></div><AppList /></section><section class="split-section company-contact"><h2>Contact the company</h2><div><Contact kind="company" /><p class="muted">App questions? <a class="text-link" href="/apps/">Find the app’s support page ↗</a></p></div></section></Base>

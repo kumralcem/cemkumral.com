@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="An aerosol can sprays fragments of an older world into an ordinary room.">
+<title>Ubik — The aerosol</title>
+<rect fill="#eed7a9" style="fill:var(--book-art-background,#eed7a9)" x="0" y="0" width="320" height="200"/>
+<path fill="#a17e9a" style="fill:var(--book-art-secondary,#a17e9a)" d="M0 126c34-2 61-15 98-9 42 7 70 12 111 3 43-9 74-11 111 2v78H0Z"/>
+<path fill="none" stroke="#3b3e59" style="stroke:var(--book-art-foreground,#3b3e59)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M0 142q40-4 79-15m112 18q61-22 129-8m-116 43q53-14 116-7m-320 16q53-14 106-17"/>
+<g transform="rotate(-7 139 114)">
+<rect fill="#3b3e59" style="fill:var(--book-art-foreground,#3b3e59)" x="107" y="66" width="67" height="108" rx="12"/>
+<path fill="#a17e9a" style="fill:var(--book-art-secondary,#a17e9a)" d="M113 84q8 3 12 3v73q-7-1-12-7Zm55 0v69l-10 8V86Z"/>
+<ellipse fill="#eed7a9" style="fill:var(--book-art-background,#eed7a9)" cx="140.5" cy="68" rx="27" ry="7"/>
+<ellipse fill="#a17e9a" style="fill:var(--book-art-secondary,#a17e9a)" cx="140.5" cy="67" rx="24" ry="4"/>
+<rect fill="#3b3e59" style="fill:var(--book-art-foreground,#3b3e59)" x="128" y="51" width="25" height="16" rx="5"/>
+<rect fill="#d76c46" style="fill:var(--book-art-accent,#d76c46)" x="144" y="53" width="8" height="6" rx="2"/>
+<path fill="#d76c46" style="fill:var(--book-art-accent,#d76c46)" d="M110 96c21 10 43 10 61 0v49q-30 12-61 0Z"/>
+<path fill="none" stroke="#eed7a9" style="stroke:var(--book-art-background,#eed7a9)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M114 103q26 8 52 0m-51 36q25 8 50 0"/>
+<path fill="#eed7a9" style="fill:var(--book-art-background,#eed7a9)" d="M142 108l-18 17h13l-2 11 20-19h-13Z"/>
+<path fill="none" stroke="#eed7a9" style="stroke:var(--book-art-background,#eed7a9)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M118 150q26 7 47 0m-47 7q23 8 47 0"/>
+</g>
+<path fill="none" stroke="#d76c46" style="stroke:var(--book-art-accent,#d76c46)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M163 49l22-10m-18 18 23 2m-15-9 18-1m-16 12 11 8"/>
+<circle fill="#3b3e59" style="fill:var(--book-art-foreground,#3b3e59)" cx="225" cy="63" r="20"/>
+<circle fill="#eed7a9" style="fill:var(--book-art-background,#eed7a9)" cx="225" cy="63" r="15"/>
+<ellipse fill="none" stroke="#d76c46" style="stroke:var(--book-art-accent,#d76c46)" stroke-width="1.1" cx="225" cy="63" rx="25" ry="25"/>
+<path fill="none" stroke="#d76c46" style="stroke:var(--book-art-accent,#d76c46)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M225 53v10l8 5"/>
+<path fill="none" stroke="#a17e9a" style="stroke:var(--book-art-secondary,#a17e9a)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M225 50v2m0 20v3m-13-12h3m20 0h3"/>
+<rect fill="#3b3e59" style="fill:var(--book-art-foreground,#3b3e59)" x="231" y="94" width="44" height="26" rx="2"/>
+<rect fill="#d76c46" style="fill:var(--book-art-accent,#d76c46)" x="237" y="99" width="32" height="15" rx="2"/>
+<path fill="none" stroke="#eed7a9" style="stroke:var(--book-art-background,#eed7a9)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M239 110q12-9 28 0"/>
+<circle fill="#d76c46" style="fill:var(--book-art-accent,#d76c46)" cx="194" cy="32" r="1.45"/>
+<circle fill="#d76c46" style="fill:var(--book-art-accent,#d76c46)" cx="200" cy="53" r="1.4"/>
+<circle fill="#d76c46" style="fill:var(--book-art-accent,#d76c46)" cx="209" cy="79" r="1.2"/>
+<circle fill="#d76c46" style="fill:var(--book-art-accent,#d76c46)" cx="269" cy="83" r="1.15"/>
+<circle fill="#d76c46" style="fill:var(--book-art-accent,#d76c46)" cx="281" cy="105" r="1.3"/>
+<circle fill="#eed7a9" style="fill:var(--book-art-background,#eed7a9)" cx="53" cy="152" r="1.2"/>
+<circle fill="#eed7a9" style="fill:var(--book-art-background,#eed7a9)" cx="250" cy="157" r="1.4"/>
+<circle fill="#eed7a9" style="fill:var(--book-art-background,#eed7a9)" cx="286" cy="169" r="1.35"/>
+</svg>

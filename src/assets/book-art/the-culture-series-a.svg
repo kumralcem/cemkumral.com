@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A luminous orbital carries landscapes along its inner edge as ships pass by.">
+<title>The Culture Series — An inhabited ring</title>
+<rect fill="#172939" style="fill:var(--book-art-background,#172939)" x="0" y="0" width="320" height="200"/>
+<path fill="none" stroke="#4d8199" style="stroke:var(--book-art-secondary,#4d8199)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 53c89-29 153-26 228-16m24 6 68 18M0 68c69-20 129-27 200-18m73 12 47 12"/>
+<g transform="rotate(-24 158 103)">
+<ellipse fill="none" stroke="#4d8199" style="stroke:var(--book-art-secondary,#4d8199)" stroke-width="22" cx="158" cy="103" rx="124" ry="52"/>
+<ellipse fill="none" stroke="#e6ecca" style="stroke:var(--book-art-foreground,#e6ecca)" stroke-width="1.6" cx="158" cy="97" rx="124" ry="52"/>
+<ellipse fill="none" stroke="#e6ecca" style="stroke:var(--book-art-foreground,#e6ecca)" stroke-width="2.4" cx="158" cy="111" rx="124" ry="53"/>
+<ellipse fill="none" stroke="#172939" style="stroke:var(--book-art-background,#172939)" stroke-width="1.3" cx="158" cy="105" rx="124" ry="52"/>
+<path fill="none" stroke="#fe9775" style="stroke:var(--book-art-accent,#fe9775)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M45 123c10 8 14 1 22 5 11 5 13 17 25 12s17-4 24 3c14 13 20 1 35 4m22 2c12-6 15 3 26-2 14-7 16-12 26-9 8 2 21-4 29-10"/>
+<path fill="none" stroke="#e6ecca" style="stroke:var(--book-art-foreground,#e6ecca)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M54 118q26 24 75 31m80-5q32-8 50-24M82 70q82-17 155 1"/>
+<path fill="none" stroke="#172939" style="stroke:var(--book-art-background,#172939)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M95 149l3 -1.9500000000000002 M104 149l3 -1.9500000000000002 M113 149l3 -1.9500000000000002 M122 149l3 -1.9500000000000002 M131 149l3 -1.9500000000000002 M140 149l3 -1.9500000000000002 M149 149l3 -1.9500000000000002 M158 149l3 -1.9500000000000002 M167 149l3 -1.9500000000000002 M176 149l3 -1.9500000000000002 M185 149l3 -1.9500000000000002 M194 149l3 -1.9500000000000002 M203 149l3 -1.9500000000000002 M212 149l3 -1.9500000000000002"/>
+</g>
+<path fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" d="M40 129c16-10 35-18 56-22-8 8-17 13-26 16l-14-1Z"/>
+<path fill="#fe9775" style="fill:var(--book-art-accent,#fe9775)" d="M213 89c22-11 35-13 57-16l-18 14-15-2Z"/>
+<path fill="none" stroke="#fe9775" style="stroke:var(--book-art-accent,#fe9775)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M31 133l16-5m-26 11 13-4M205 96l14-7m-2 9 12-5"/>
+<path fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" d="M282 29l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+<path fill="#fe9775" style="fill:var(--book-art-accent,#fe9775)" d="M41 46l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<circle fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" cx="20" cy="80" r="1.5"/>
+<circle fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" cx="59" cy="30" r="1"/>
+<circle fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" cx="39" cy="155" r="1.3"/>
+<circle fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" cx="62" cy="162" r="1.2"/>
+<circle fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" cx="259" cy="135" r="1.1"/>
+<circle fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" cx="274" cy="149" r="1.4"/>
+<circle fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" cx="286" cy="164" r="1.1"/>
+<circle fill="#e6ecca" style="fill:var(--book-art-foreground,#e6ecca)" cx="300" cy="107" r="1.3"/>
+</svg>

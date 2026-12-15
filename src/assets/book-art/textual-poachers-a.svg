@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A television screen breaks into pieces that become new paper shapes.">
+<title>Textual Poachers — From viewer to maker</title>
+<rect fill="#282f47" style="fill:var(--book-art-background,#282f47)" x="0" y="0" width="320" height="200"/>
+<rect fill="#7a78a9" style="fill:var(--book-art-secondary,#7a78a9)" x="39" y="54" width="136" height="89" rx="12"/>
+<rect fill="#f7dba4" style="fill:var(--book-art-foreground,#f7dba4)" x="51" y="66" width="91" height="64" rx="7"/>
+<rect fill="#282f47" style="fill:var(--book-art-background,#282f47)" x="57" y="72" width="79" height="52" rx="4"/>
+<path fill="none" stroke="#f7dba4" style="stroke:var(--book-art-foreground,#f7dba4)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M70 151l-11 14m92-14 11 14M86 52L73 37m15 14 15-18"/>
+<circle fill="#f19164" style="fill:var(--book-art-accent,#f19164)" cx="155" cy="78" r="5"/>
+<circle fill="#f7dba4" style="fill:var(--book-art-foreground,#f7dba4)" cx="155" cy="95" r="4"/>
+<path fill="none" stroke="#f19164" style="stroke:var(--book-art-accent,#f19164)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M64 109l21-21 17 18 18-19"/>
+<path fill="#f19164" style="fill:var(--book-art-accent,#f19164)" d="M156 111l27-27 22 13-23 22Z"/>
+<path fill="#f7dba4" style="fill:var(--book-art-foreground,#f7dba4)" d="M188 67l34-20 27 13-35 20Z"/>
+<path fill="#7a78a9" style="fill:var(--book-art-secondary,#7a78a9)" d="M235 103l39-19 13 18-32 20Z"/>
+<path fill="#f7dba4" style="fill:var(--book-art-foreground,#f7dba4)" d="M209 133l28-10 19 19-32 14Z"/>
+<path fill="#f19164" style="fill:var(--book-art-accent,#f19164)" d="M267 139l15-3 9 11-14 7Z"/>
+<path fill="none" stroke="#f7dba4" style="stroke:var(--book-art-foreground,#f7dba4)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M174 48l16-10m-5 123 18-3"/>
+<path fill="none" stroke="#f7dba4" style="stroke:var(--book-art-foreground,#f7dba4)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M45 65q1-8 13-8h103m-116 56v14q0 10 9 10m96-73h15v60M63 80h67m-67 6h45m-45 31h66"/>
+<path fill="none" stroke="#282f47" style="stroke:var(--book-art-background,#282f47)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M193 69l27-15 16 8m-42 10 27-15m28 49 25-13m-19 24 20-12m-52-13 4 4m-9 28 14-5m-14 8 17-6"/>
+<path fill="none" stroke="#f19164" style="stroke:var(--book-art-accent,#f19164)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M37 165q54-3 96 4m104-114 17-8m8 81 14-5m-73 34 31-3"/>
+<circle fill="#f7dba4" style="fill:var(--book-art-foreground,#f7dba4)" cx="183" cy="73" r="1.4"/>
+<circle fill="#f7dba4" style="fill:var(--book-art-foreground,#f7dba4)" cx="209" cy="89" r="1.2"/>
+<circle fill="#f7dba4" style="fill:var(--book-art-foreground,#f7dba4)" cx="256" cy="79" r="1.45"/>
+<circle fill="#f7dba4" style="fill:var(--book-art-foreground,#f7dba4)" cx="295" cy="118" r="1.2"/>
+</svg>

@@ -1,0 +1,86 @@
+---
+import Base from '../../layouts/Base.astro';
+import { questions } from '../../lib/names-quiz';
+import { isPrivateDraft } from '../../lib/content';
+import '../../styles/names-quiz.css';
+---
+
+<Base title="Who’s in a name?" description="Two origin stories. Which one is real?" immersive>
+  <div class="names-quiz" data-names-quiz>
+    <header class="quiz-toolbar">
+      <a class="quiz-exit" href="/">← Cem Kumral</a>
+      <div class="quiz-stats"><span id="quiz-position" class="quiz-position" aria-label="Question number"></span>
+      <span id="quiz-score"></span></div>
+      <div class="quiz-tools">
+        <label class="quiz-length-label"><span class="visually-hidden">Round length — changing this starts a new round</span><select id="quiz-length" disabled><option value="10" selected>10 names</option><option value={questions.length}>All {questions.length}</option></select></label>
+      </div>
+    </header>
+    <progress id="quiz-progress" value="0" max={questions.length} aria-label="Questions completed"></progress>
+
+    <noscript><div class="quiz-no-script"><h1>Who’s in a name?</h1><p>Enable JavaScript to choose between the two origins.</p></div></noscript>
+
+    <section id="quiz-play" aria-label="Choose the real origin" hidden>
+      <header class="quiz-question">
+        <div class="quiz-nameplate"><strong>Who’s in a name?</strong> Choose the real origin.</div>
+        <h1 id="quiz-name" tabindex="-1"></h1>
+        <p id="quiz-context"></p>
+      </header>
+      <div class="quiz-choices" role="group" aria-label="Which origin is real?" aria-describedby="quiz-name quiz-context">
+        {[0, 1].map((index) => <button class="quiz-choice" type="button" data-choice={index}>
+          <span class="quiz-origin-art" aria-hidden="true"></span>
+          <span class="quiz-origin-title"></span>
+          <span class="quiz-origin-description"></span>
+          <span class="quiz-option-status"></span>
+          <span class="quiz-key" aria-hidden="true">{index + 1}</span>
+        </button>)}
+      </div>
+      <div class="quiz-bottom">
+        <div id="quiz-feedback" class="quiz-feedback" hidden>
+          <div role="status" aria-live="polite" aria-atomic="true">
+            <p id="quiz-verdict" class="quiz-verdict"></p>
+            <p id="quiz-explanation"></p>
+            <p id="quiz-note" class="quiz-source-note" hidden></p>
+          </div>
+          <p class="quiz-decoy-note">The other story is a decoy. <a id="quiz-source" class="quiz-source" target="_blank" rel="noopener noreferrer">Source ↗</a></p>
+        </div>
+        <div class="quiz-navigation">
+          <button id="quiz-skip" class="quiz-text-button" type="button">Skip</button>
+          <button id="quiz-next" class="button-primary" type="button" hidden>Next question →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz-results" class="quiz-results" hidden aria-labelledby="quiz-results-title">
+      <h1 id="quiz-results-title" tabindex="-1">Round complete<span class="accent-dot">.</span></h1>
+      <p id="quiz-result-score" class="quiz-result-score"></p>
+      <p id="quiz-result-message" class="muted"></p>
+      <div class="quiz-actions">
+        <button id="quiz-retry" class="button-primary" type="button" hidden>Try the missed ones</button>
+        <button class="button-secondary" type="button" data-start="10">Another 10</button>
+        <button class="quiz-text-button" type="button" data-start={questions.length}>All {questions.length}</button>
+      </div>
+      <div class="maker">Made by <a href="/">Cem Kumral</a> · <a href="/follow/">Follow</a></div>
+      <a class="more" href="/stories/">Read a story →</a>
+      <div id="quiz-answer-review" class="quiz-answer-review"></div>
+      {isPrivateDraft && <details class="quiz-bank">
+        <summary>Review all {questions.length} questions <span>(spoilers)</span></summary>
+        <p class="muted small-text">Draft difficulty runs from 1 to 5. The selection and order are open for review.</p>
+        <ol class="quiz-bank-list">{questions.map((question) => <li>
+          <details>
+            <summary><span>{question.name}</span><span class="quiz-bank-meta">{question.difficulty} / 5{question.selected ? ' · Your pick' : ''}</span></summary>
+            <p class="muted small-text">{question.context}</p>
+            <p><strong>{question.personOrigin.title}</strong> — {question.personOrigin.description} {!question.isEponym && '(Decoy)'}</p>
+            <p><strong>{question.otherOrigin.title}</strong> — {question.otherOrigin.description} {question.isEponym && '(Decoy)'}</p>
+            <p>{question.explanation}</p>
+            {question.note && <p class="quiz-source-note">{question.note}</p>}
+            <a class="quiz-source" href={question.sourceUrl} target="_blank" rel="noopener noreferrer">{question.sourceTitle} ↗</a>
+          </details>
+        </li>)}</ol>
+      </details>}
+    </section>
+  </div>
+</Base>
+
+<script>
+  import '../../scripts/names-quiz';
+</script>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A lone rider raises a lance toward a windmill on the plains of La Mancha.">
+<title>Don Quixote — The giant on the plain</title>
+<rect fill="#f5d5a3" style="fill:var(--book-art-background,#f5d5a3)" x="0" y="0" width="320" height="200"/>
+<circle fill="#db9240" style="fill:var(--book-art-accent,#db9240)" cx="230" cy="71" r="46"/>
+<path fill="none" stroke="#f5d5a3" style="stroke:var(--book-art-background,#f5d5a3)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M188 56h42m-44 6h75m-77 7h89m-87 9h85m-82 9h75"/>
+<path fill="#b76b5e" style="fill:var(--book-art-secondary,#b76b5e)" d="M0 119c45-18 76-29 103-21 21 6 39 13 63 6 44-13 91-23 154-10v106H0Z"/>
+<path fill="#db9240" style="fill:var(--book-art-accent,#db9240)" d="M0 143c33-12 80-19 124-9 38 8 70 6 112-5 24-7 59-10 84-8v79H0Z"/>
+<path fill="none" stroke="#f5d5a3" style="stroke:var(--book-art-background,#f5d5a3)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M0 150c45-13 75-9 120-1 41 7 80 6 128-8m-248 24c45-14 82-7 122 0m45 6c50 4 97-23 153-22m-149 35c47 3 93-23 149-22m-100 30c30-8 66-20 100-18"/>
+<path fill="#463744" style="fill:var(--book-art-foreground,#463744)" d="M204 137c5-17 10-40 12-69h19c1 25 6 48 13 69Z"/>
+<path fill="#463744" style="fill:var(--book-art-foreground,#463744)" d="M210 71c7-8 10-16 15-20 6 4 12 13 18 20Z"/>
+<path fill="none" stroke="#b76b5e" style="stroke:var(--book-art-secondary,#b76b5e)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M215 113h25m-27 7h27m-29 7h31"/>
+<rect fill="#f5d5a3" style="fill:var(--book-art-background,#f5d5a3)" x="223" y="112" width="6" height="24" rx="3"/>
+<g transform="rotate(-19 225 75)">
+<path fill="none" stroke="#463744" style="stroke:var(--book-art-foreground,#463744)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M225 18v115M170 75h110"/>
+<path fill="#463744" style="fill:var(--book-art-foreground,#463744)" d="M227 20h9v46h-9Zm-13 64h9v48h-9Zm13-16h53v7h-53Zm-57 8h52v7h-52Z"/>
+<path fill="none" stroke="#f5d5a3" style="stroke:var(--book-art-background,#f5d5a3)" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M230 24v38m-13 26v39m14-56h45m-102 9h44"/>
+<circle fill="#db9240" style="fill:var(--book-art-accent,#db9240)" cx="225" cy="75" r="4"/>
+</g>
+<path fill="#463744" style="fill:var(--book-art-foreground,#463744)" d="M19 158c13-3 25-11 41-14 17-4 30 5 42 4 13-1 18-8 24-17 4-7 10-10 20-8l4 6 10 4-5 7-16 3c-4 15-10 22-18 29l-3 18-7 1v-22c-11 8-21 8-35 7-6 7-12 10-24 13l-8-2q15-9 20-20l-17-8c-13 7-24 7-31 4Z"/>
+<path fill="#463744" style="fill:var(--book-art-foreground,#463744)" d="M60 149c3-10 4-21 3-28-3-3-7-5-6-10 1-6 8-11 13-9 6 2 8 8 7 12-2 7 3 15 8 25l12 8-4 6-17-7-1-10-2 15Z"/>
+<path fill="none" stroke="#463744" style="stroke:var(--book-art-foreground,#463744)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M70 122l96-45"/>
+<path fill="none" stroke="#f5d5a3" style="stroke:var(--book-art-background,#f5d5a3)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M57 149q12-3 22 0m-8-36 6-1m63 20 5-4m-6 12-12 6m-79 10q7-4 14-5"/>
+<path fill="none" stroke="#463744" style="stroke:var(--book-art-foreground,#463744)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M182 183l4 -2.6 M190 182l4 -2.6 M198 181l4 -2.6 M206 180l4 -2.6 M214 179l4 -2.6 M222 178l4 -2.6"/>
+<circle fill="#f5d5a3" style="fill:var(--book-art-background,#f5d5a3)" cx="178" cy="45" r="1.2"/>
+<circle fill="#f5d5a3" style="fill:var(--book-art-background,#f5d5a3)" cx="265" cy="115" r="1.4"/>
+<circle fill="#f5d5a3" style="fill:var(--book-art-background,#f5d5a3)" cx="190" cy="175" r="1.3"/>
+<circle fill="#f5d5a3" style="fill:var(--book-art-background,#f5d5a3)" cx="225" cy="180" r="1.2"/>
+</svg>

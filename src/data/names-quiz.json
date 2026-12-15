@@ -1,0 +1,1187 @@
+[
+  {
+    "id": "bluetooth",
+    "name": "Bluetooth",
+    "context": "The wireless technology",
+    "difficulty": 1,
+    "shortRound": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "King Harald Bluetooth",
+      "description": "A Scandinavian king whose nickname became a name for connecting devices.",
+      "image": "bluetooth-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A blue indicator light",
+      "description": "The blue light on early wireless headsets gave the technology its name.",
+      "image": "bluetooth-other.svg"
+    },
+    "explanation": "The name refers to King Harald ‘Bluetooth’ Gormsson. Uniting devices was the parallel behind the choice.",
+    "sourceTitle": "Bluetooth SIG — Origin of the name",
+    "sourceUrl": "https://www.bluetooth.com/about-us/bluetooth-origin/"
+  },
+  {
+    "id": "chocolate-cake",
+    "name": "Chocolate cake",
+    "context": "An ordinary chocolate cake",
+    "difficulty": 1,
+    "selected": true,
+    "shortRound": true,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Étienne Chocolat",
+      "description": "A French pastry chef whose rich cocoa cake became popular under his family name.",
+      "image": "chocolate-cake-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Its chocolate flavour",
+      "description": "The cake is named for its ingredient; chocolate reached English through Spanish from Nahuatl.",
+      "image": "chocolate-cake-other.svg"
+    },
+    "explanation": "This is a description of the cake’s flavour. The word chocolate came into English through Spanish from Nahuatl words for chocolate or cacao.",
+    "sourceTitle": "Online Etymology Dictionary — Chocolate",
+    "sourceUrl": "https://www.etymonline.com/word/chocolate"
+  },
+  {
+    "id": "quisling",
+    "name": "Quisling",
+    "context": "A word for a traitor or collaborator",
+    "difficulty": 1,
+    "selected": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Vidkun Quisling",
+      "description": "A Norwegian politician whose collaboration with Nazi Germany turned his surname into an insult.",
+      "image": "quisling-person.svg"
+    },
+    "otherOrigin": {
+      "title": "An old word for whispering",
+      "description": "A Scandinavian word for speaking secretly came to mean betraying someone.",
+      "image": "quisling-other.svg"
+    },
+    "explanation": "It comes from Vidkun Quisling, who led a Nazi collaborationist government in Norway during the Second World War.",
+    "sourceTitle": "Oxford Learner’s Dictionaries — Quisling",
+    "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/quisling"
+  },
+  {
+    "id": "croissant",
+    "name": "Croissant",
+    "context": "The pastry",
+    "difficulty": 1,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Auguste Croissant",
+      "description": "A Parisian baker whose crescent-shaped pastries became known by his surname.",
+      "image": "croissant-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A crescent shape",
+      "description": "Croissant is the French word for crescent, describing the pastry’s curve.",
+      "image": "croissant-other.svg"
+    },
+    "explanation": "Croissant is French for crescent. The pastry is named for its shape.",
+    "sourceTitle": "Online Etymology Dictionary — Croissant",
+    "sourceUrl": "https://www.etymonline.com/word/croissant"
+  },
+  {
+    "id": "sandwich",
+    "name": "Sandwich",
+    "context": "The food",
+    "difficulty": 1,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "The Earl of Sandwich",
+      "description": "John Montagu’s title became the name for a filling served between slices of bread.",
+      "image": "sandwich-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Bread like layers of sand",
+      "description": "The name described thin layers pressed together, like strata in sandstone.",
+      "image": "sandwich-other.svg"
+    },
+    "explanation": "The name refers to John Montagu, the fourth Earl of Sandwich. The familiar story about his eating one while gambling is less certain than the name’s association with him.",
+    "sourceTitle": "Online Etymology Dictionary — Sandwich",
+    "sourceUrl": "https://www.etymonline.com/word/sandwich"
+  },
+  {
+    "id": "umbrella",
+    "name": "Umbrella",
+    "context": "The portable shelter",
+    "difficulty": 1,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Matteo Umbrelli",
+      "description": "An Italian craftsman whose folding rain canopy was sold under his family name.",
+      "image": "umbrella-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A little shade",
+      "description": "The name comes through Italian from Latin words for shade and a sunshade.",
+      "image": "umbrella-other.svg"
+    },
+    "explanation": "The name comes through Italian from a Latin word for a sunshade, related to umbra, meaning shade or shadow.",
+    "sourceTitle": "Online Etymology Dictionary — Umbrella",
+    "sourceUrl": "https://www.etymonline.com/word/umbrella"
+  },
+  {
+    "id": "diesel",
+    "name": "Diesel",
+    "context": "The engine type",
+    "difficulty": 1,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Rudolf Diesel",
+      "description": "The engineer’s surname became the name of the engine he designed.",
+      "image": "diesel-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for dense oil",
+      "description": "A German term for heavy, oily fuel gave the engine its name.",
+      "image": "diesel-other.svg"
+    },
+    "explanation": "The engine takes its name from its designer, Rudolf Diesel.",
+    "sourceTitle": "Online Etymology Dictionary — Diesel",
+    "sourceUrl": "https://www.etymonline.com/word/diesel"
+  },
+  {
+    "id": "pencil",
+    "name": "Pencil",
+    "context": "The writing implement",
+    "difficulty": 1,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Nicolas Pencel",
+      "description": "A French instrument maker whose graphite writing sticks carried his name into everyday use.",
+      "image": "pencil-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A little tail",
+      "description": "A Latin name for a small paintbrush eventually became the name of the writing tool.",
+      "image": "pencil-other.svg"
+    },
+    "explanation": "The word originally described a small paintbrush. Its Latin ancestor, penicillus, meant a little tail, referring to the brush’s shape.",
+    "sourceTitle": "Online Etymology Dictionary — Pencil",
+    "sourceUrl": "https://www.etymonline.com/word/pencil"
+  },
+  {
+    "id": "braille",
+    "name": "Braille",
+    "context": "The tactile writing system",
+    "difficulty": 1,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Louis Braille",
+      "description": "A French teacher developed the raised-dot writing system that bears his surname.",
+      "image": "braille-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for raised bumps",
+      "description": "A French word for a small bump became the name of this tactile alphabet.",
+      "image": "braille-other.svg"
+    },
+    "explanation": "It is named after Louis Braille, the French teacher who developed the system of raised dots.",
+    "sourceTitle": "Online Etymology Dictionary — Braille",
+    "sourceUrl": "https://www.etymonline.com/word/braille"
+  },
+  {
+    "id": "pound-cake",
+    "name": "Pound cake",
+    "context": "The cake",
+    "difficulty": 1,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Thomas Pound",
+      "description": "An English baker whose butter-rich cake was copied widely enough to make his name a household term.",
+      "image": "pound-cake-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A pound of each ingredient",
+      "description": "The traditional recipe uses a pound each of flour, butter, sugar and eggs.",
+      "image": "pound-cake-other.svg"
+    },
+    "explanation": "The name refers to the traditional recipe’s weights: a pound each of flour, butter, sugar and eggs.",
+    "sourceTitle": "Online Etymology Dictionary — Pound",
+    "sourceUrl": "https://www.etymonline.com/word/pound"
+  },
+  {
+    "id": "saxophone",
+    "name": "Saxophone",
+    "context": "The musical instrument",
+    "difficulty": 1,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Adolphe Sax",
+      "description": "The Belgian instrument maker’s surname supplies the first part of the name.",
+      "image": "saxophone-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for a curved tube",
+      "description": "An old word for a bent metal pipe was combined with a word for sound.",
+      "image": "saxophone-other.svg"
+    },
+    "explanation": "Adolphe Sax, the Belgian instrument maker who devised it, supplied the first part of the name.",
+    "sourceTitle": "Online Etymology Dictionary — Saxophone",
+    "sourceUrl": "https://www.etymonline.com/word/saxophone"
+  },
+  {
+    "id": "waffle",
+    "name": "Waffle",
+    "context": "The food",
+    "difficulty": 2,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Pieter Wafel",
+      "description": "A Dutch cook whose patterned batter cakes were sold as Wafel cakes before the name was shortened.",
+      "image": "waffle-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A honeycomb pattern",
+      "description": "The Dutch name has older connections to words for a honeycomb or woven web.",
+      "image": "waffle-other.svg"
+    },
+    "explanation": "The food’s name comes from Dutch wafel, with older connections to words for a honeycomb or woven web.",
+    "sourceTitle": "Online Etymology Dictionary — Waffle",
+    "sourceUrl": "https://www.etymonline.com/word/waffle"
+  },
+  {
+    "id": "platonic",
+    "name": "Platonic",
+    "context": "A close relationship without romance",
+    "difficulty": 2,
+    "selected": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Plato",
+      "description": "The Athenian philosopher’s writings on a love that rises above the physical were later summed up as Platonic love.",
+      "image": "platonic-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for level ground",
+      "description": "From Greek platys, flat: a friendship kept on an even footing, with no romantic peaks or troughs.",
+      "image": "platonic-other.svg"
+    },
+    "explanation": "It comes from Plato. Renaissance philosopher Marsilio Ficino described a love rooted in Plato’s Symposium as amor platonicus. Fittingly, Plato itself may have been a nickname from platys, broad.",
+    "sourceTitle": "Online Etymology Dictionary — Platonic",
+    "sourceUrl": "https://www.etymonline.com/word/platonic"
+  },
+  {
+    "id": "jeans",
+    "name": "Jeans",
+    "context": "The denim trousers",
+    "difficulty": 2,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Jean Raffaud",
+      "description": "A Marseille tailor whose riveted work trousers were sold to dockers as Jean’s, until the possessive stuck.",
+      "image": "jeans-person.svg"
+    },
+    "otherOrigin": {
+      "title": "The city of Genoa",
+      "description": "A sturdy cotton cloth from Genoa, called jean after an old name for the city, gave the trousers their name.",
+      "image": "jeans-other.svg"
+    },
+    "explanation": "Jean was a twilled cotton cloth named after Genoa, via an old French name for the city. Trousers made from it became jeans.",
+    "sourceTitle": "Online Etymology Dictionary — Jeans",
+    "sourceUrl": "https://www.etymonline.com/word/jeans"
+  },
+  {
+    "id": "cardigan",
+    "name": "Cardigan",
+    "context": "The knitted garment",
+    "difficulty": 2,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "The Earl of Cardigan",
+      "description": "James Brudenell’s title became the name of the knitted garment.",
+      "image": "cardigan-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for carded wool",
+      "description": "The name developed from a term for combing wool before spinning it.",
+      "image": "cardigan-other.svg"
+    },
+    "explanation": "It is named after James Brudenell, the seventh Earl of Cardigan. His title is the link between the garment and the Welsh place name.",
+    "sourceTitle": "Online Etymology Dictionary — Cardigan",
+    "sourceUrl": "https://www.etymonline.com/word/cardigan"
+  },
+  {
+    "id": "karaoke",
+    "name": "Karaoke",
+    "context": "Singing along to a backing track",
+    "difficulty": 2,
+    "shortRound": true,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Haruto “Kara” Oke",
+      "description": "A Japanese singer whose stage name became associated with performances using recorded accompaniment.",
+      "image": "karaoke-person.svg"
+    },
+    "otherOrigin": {
+      "title": "An empty orchestra",
+      "description": "The Japanese name combines empty with a shortened, borrowed word for orchestra.",
+      "image": "karaoke-other.svg"
+    },
+    "explanation": "The Japanese name combines kara, meaning empty, with oke, a shortened form of the borrowed word for orchestra.",
+    "sourceTitle": "Online Etymology Dictionary — Karaoke",
+    "sourceUrl": "https://www.etymonline.com/word/karaoke"
+  },
+  {
+    "id": "leotard",
+    "name": "Leotard",
+    "context": "The close-fitting garment",
+    "difficulty": 2,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Jules Léotard",
+      "description": "The French trapeze artist’s surname became the name of his close-fitting costume.",
+      "image": "leotard-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for leopard skin",
+      "description": "The name described a garment that fitted as closely as an animal’s skin.",
+      "image": "leotard-other.svg"
+    },
+    "explanation": "The garment is named after Jules Léotard, a French trapeze artist who performed in one.",
+    "sourceTitle": "Online Etymology Dictionary — Leotard",
+    "sourceUrl": "https://www.etymonline.com/word/leotard"
+  },
+  {
+    "id": "pasteurization",
+    "name": "Pasteurization",
+    "context": "The heat treatment used for food and drink",
+    "difficulty": 2,
+    "shortRound": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Louis Pasteur",
+      "description": "The French scientist’s surname became the name of the heat-treatment process.",
+      "image": "pasteurization-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for purification",
+      "description": "An older French term for cleansing liquids became the name of the process for preserving milk and wine.",
+      "image": "pasteurization-other.svg"
+    },
+    "explanation": "The process takes its name from Louis Pasteur, the French chemist and bacteriologist.",
+    "sourceTitle": "Online Etymology Dictionary — Pasteurization",
+    "sourceUrl": "https://www.etymonline.com/word/pasteurization"
+  },
+  {
+    "id": "shampoo",
+    "name": "Shampoo",
+    "context": "The hair-washing product",
+    "difficulty": 2,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Arun Champo",
+      "description": "An Indian barber whose scalp treatment was advertised under his name and later adapted into a washing product.",
+      "image": "shampoo-person.svg"
+    },
+    "otherOrigin": {
+      "title": "An instruction to massage",
+      "description": "A Hindi word meaning to press or massage entered English and later came to describe washing hair.",
+      "image": "shampoo-other.svg"
+    },
+    "explanation": "The word entered English from a Hindi imperative meaning to press or massage. Its meaning later shifted towards washing hair.",
+    "sourceTitle": "Online Etymology Dictionary — Shampoo",
+    "sourceUrl": "https://www.etymonline.com/word/shampoo"
+  },
+  {
+    "id": "pilates",
+    "name": "Pilates",
+    "context": "The exercise method",
+    "difficulty": 2,
+    "selected": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Joseph Pilates",
+      "description": "The German-born exercise teacher developed the system that later became known by his surname.",
+      "image": "pilates-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Pillars of the body",
+      "description": "An old expression for the body’s supporting columns became the name of a method built around posture and control.",
+      "image": "pilates-other.svg"
+    },
+    "explanation": "The exercise method is named after Joseph Pilates, who developed and taught the system with Clara Pilates.",
+    "sourceTitle": "Balanced Body — The Origins of Pilates",
+    "sourceUrl": "https://www.pilates.com/origins-of-pilates/"
+  },
+  {
+    "id": "dobermann",
+    "name": "Dobermann",
+    "context": "The dog breed",
+    "difficulty": 2,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Louis Dobermann",
+      "description": "A German tax collector, who also ran the local dog pound, bred a fierce guard dog to accompany him on his rounds.",
+      "image": "dobermann-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for a watchman",
+      "description": "Dober, a Thuringian word for alert, was joined to Mann: a dog that keeps watch.",
+      "image": "dobermann-other.svg"
+    },
+    "explanation": "The breed is named after Karl Friedrich Louis Dobermann, a tax collector in Apolda, Germany, who developed it in the late nineteenth century.",
+    "sourceTitle": "Online Etymology Dictionary — Doberman",
+    "sourceUrl": "https://www.etymonline.com/word/Doberman"
+  },
+  {
+    "id": "rottweiler",
+    "name": "Rottweiler",
+    "context": "The dog breed",
+    "difficulty": 2,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Johann Rottweiler",
+      "description": "A Bavarian cattle dealer whose powerful droving dogs were known across the markets by his surname.",
+      "image": "rottweiler-person.svg"
+    },
+    "otherOrigin": {
+      "title": "The town of Rottweil",
+      "description": "The dogs drove cattle to market in a town in south-west Germany, and took its name.",
+      "image": "rottweiler-other.svg"
+    },
+    "explanation": "The breed is named after Rottweil, a market town in Baden-Württemberg where the dogs were used to drive cattle.",
+    "sourceTitle": "Online Etymology Dictionary — Rottweiler",
+    "sourceUrl": "https://www.etymonline.com/word/Rottweiler"
+  },
+  {
+    "id": "boycott",
+    "name": "Boycott",
+    "context": "Refusing to deal with someone as a protest",
+    "difficulty": 3,
+    "shortRound": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Charles Boycott",
+      "description": "An Irish land agent’s surname became a word after people organised a refusal to deal with him.",
+      "image": "boycott-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A phrase for closing a stall",
+      "description": "An old market expression for shutting up shop became a term for refusing trade.",
+      "image": "boycott-other.svg"
+    },
+    "explanation": "Charles Boycott was a land agent in Ireland. Organised refusal to work for or deal with him in 1880 turned his surname into a word.",
+    "sourceTitle": "Online Etymology Dictionary — Boycott",
+    "sourceUrl": "https://www.etymonline.com/word/boycott"
+  },
+  {
+    "id": "hamburger",
+    "name": "Hamburger",
+    "context": "The food",
+    "difficulty": 3,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Friedrich Hamburger",
+      "description": "A German-American cook whose beef patties, served in bread, became known as Hamburger sandwiches.",
+      "image": "hamburger-person.svg"
+    },
+    "otherOrigin": {
+      "title": "The city of Hamburg",
+      "description": "The name is associated with the German city through the earlier term Hamburg steak.",
+      "image": "hamburger-other.svg"
+    },
+    "explanation": "The name is associated with Hamburg, the German city, through Hamburg steak. The exact historical connection between the city and the meat dish is less clear.",
+    "sourceTitle": "Online Etymology Dictionary — Hamburger",
+    "sourceUrl": "https://www.etymonline.com/word/hamburger"
+  },
+  {
+    "id": "ferris-wheel",
+    "name": "Ferris wheel",
+    "context": "The fairground ride",
+    "difficulty": 3,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "George Ferris",
+      "description": "An American engineer built a giant revolving wheel for the 1893 Chicago World’s Fair.",
+      "image": "ferris-wheel-person.svg"
+    },
+    "otherOrigin": {
+      "title": "An iron wheel",
+      "description": "From Latin ferrum, iron: the first all-metal observation wheels were advertised as ferric wheels.",
+      "image": "ferris-wheel-other.svg"
+    },
+    "explanation": "It is named after George Washington Gale Ferris Jr., who designed the wheel for the World’s Columbian Exposition in Chicago in 1893.",
+    "sourceTitle": "Online Etymology Dictionary — Ferris wheel",
+    "sourceUrl": "https://www.etymonline.com/word/Ferris%20wheel"
+  },
+  {
+    "id": "frankfurter",
+    "name": "Frankfurter",
+    "context": "The sausage",
+    "difficulty": 3,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Johann Frankfurter",
+      "description": "A German butcher whose smoked sausage recipe circulated under his family name.",
+      "image": "frankfurter-person.svg"
+    },
+    "otherOrigin": {
+      "title": "The city of Frankfurt",
+      "description": "The name identifies a sausage associated with the German city.",
+      "image": "frankfurter-other.svg"
+    },
+    "explanation": "It means a sausage associated with Frankfurt, the German city.",
+    "sourceTitle": "Online Etymology Dictionary — Frankfurter",
+    "sourceUrl": "https://www.etymonline.com/word/frankfurter"
+  },
+  {
+    "id": "guillotine",
+    "name": "Guillotine",
+    "context": "The execution device",
+    "difficulty": 3,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Joseph-Ignace Guillotin",
+      "description": "The physician who advocated mechanical execution gave the device its name, though he did not invent it.",
+      "image": "guillotine-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for a sliding blade",
+      "description": "A French workshop term for a blade travelling in grooves became the machine’s name.",
+      "image": "guillotine-other.svg"
+    },
+    "explanation": "The name refers to Joseph-Ignace Guillotin, who advocated a mechanical method of execution. He did not invent the device.",
+    "sourceTitle": "Online Etymology Dictionary — Guillotine",
+    "sourceUrl": "https://www.etymonline.com/word/guillotine"
+  },
+  {
+    "id": "denim",
+    "name": "Denim",
+    "context": "The fabric",
+    "difficulty": 3,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Lucien Denime",
+      "description": "A French weaver whose hard-wearing blue cotton was sold under a shortened version of his surname.",
+      "image": "denim-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Fabric from Nîmes",
+      "description": "Serge de Nîmes, a fabric associated with the French town, was shortened into denim.",
+      "image": "denim-other.svg"
+    },
+    "explanation": "The name comes from serge de Nîmes, meaning serge from Nîmes, a town in France.",
+    "sourceTitle": "Online Etymology Dictionary — Denim",
+    "sourceUrl": "https://www.etymonline.com/word/denim"
+  },
+  {
+    "id": "fuchsia",
+    "name": "Fuchsia",
+    "context": "The flowering plant",
+    "difficulty": 3,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Leonhard Fuchs",
+      "description": "The flowering plant was named in honour of the German botanist.",
+      "image": "fuchsia-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for a vivid red",
+      "description": "An old word for bright red dye became the name of a flower with that colour.",
+      "image": "fuchsia-other.svg"
+    },
+    "explanation": "The plant was named in honour of the German botanist Leonhard Fuchs. The colour name later came from the flowers.",
+    "sourceTitle": "Online Etymology Dictionary — Fuchsia",
+    "sourceUrl": "https://www.etymonline.com/word/fuchsia"
+  },
+  {
+    "id": "marmalade",
+    "name": "Marmalade",
+    "context": "The preserve",
+    "difficulty": 3,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Inês Marmelada",
+      "description": "A Portuguese confectioner whose citrus preserves were exported under her family name.",
+      "image": "marmalade-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A quince preserve",
+      "description": "The name comes from Portuguese marmelada, derived from marmelo, meaning quince.",
+      "image": "marmalade-other.svg"
+    },
+    "explanation": "It comes through French from Portuguese marmelada, originally a quince preserve, derived from marmelo, meaning quince.",
+    "sourceTitle": "Online Etymology Dictionary — Marmalade",
+    "sourceUrl": "https://www.etymonline.com/word/marmalade"
+  },
+  {
+    "id": "mesmerize",
+    "name": "Mesmerize",
+    "context": "To fascinate or enthral",
+    "difficulty": 3,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Franz Anton Mesmer",
+      "description": "The physician’s theories of animal magnetism gave rise to mesmerism and then mesmerize.",
+      "image": "mesmerize-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for a fixed gaze",
+      "description": "An old verb for staring without blinking developed into a word for fascination.",
+      "image": "mesmerize-other.svg"
+    },
+    "explanation": "The word comes through mesmerism from Franz Anton Mesmer, whose theories involved ‘animal magnetism’.",
+    "sourceTitle": "Online Etymology Dictionary — Mesmerize",
+    "sourceUrl": "https://www.etymonline.com/word/mesmerize"
+  },
+  {
+    "id": "eddy-currents",
+    "name": "Eddy currents",
+    "context": "The electrical phenomenon",
+    "difficulty": 3,
+    "selected": true,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Edward “Eddy” Curran",
+      "description": "A British electrical researcher’s nickname and surname were shortened into the term for the circulating currents he studied.",
+      "image": "eddy-currents-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Whirlpools in water",
+      "description": "The circulating loops of electric current resemble eddies: little swirling currents in a river or stream.",
+      "image": "eddy-currents-other.svg"
+    },
+    "explanation": "Eddy currents are named by analogy with swirling eddies in water. They are also called Foucault currents, which is a separate name referring to Léon Foucault.",
+    "sourceTitle": "UCSB Physics — Electromagnetic Induction",
+    "sourceUrl": "https://web.physics.ucsb.edu/~dfolsom/phys6B/electromagnetic_induction/electromagnetic_induction.pdf"
+  },
+  {
+    "id": "algorithm",
+    "name": "Algorithm",
+    "context": "A procedure for calculation or problem solving",
+    "difficulty": 3,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Muhammad ibn Musa al-Khwarizmi",
+      "description": "The mathematician’s name changed as it passed through Latin into European languages.",
+      "image": "algorithm-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for counting",
+      "description": "The term comes directly from a Greek expression for arranging numbers in order.",
+      "image": "algorithm-other.svg"
+    },
+    "explanation": "It developed from a Latin rendering of the name of the mathematician Muhammad ibn Musa al-Khwarizmi.",
+    "sourceTitle": "Online Etymology Dictionary — Algorithm",
+    "sourceUrl": "https://www.etymonline.com/word/algorithm"
+  },
+  {
+    "id": "limousine",
+    "name": "Limousine",
+    "context": "The long luxury car",
+    "difficulty": 3,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Charles Limousin",
+      "description": "A Parisian coachbuilder whose enclosed motor carriages became the standard for chauffeur-driven cars.",
+      "image": "limousine-person.svg"
+    },
+    "otherOrigin": {
+      "title": "The Limousin region",
+      "description": "The hooded cloaks worn by shepherds in a region of central France resembled the car’s covered compartment.",
+      "image": "limousine-other.svg"
+    },
+    "explanation": "The name comes from Limousin, a region of France. Its shepherds’ hooded cloaks were compared with the covered body of early motor cars.",
+    "sourceTitle": "Online Etymology Dictionary — Limousine",
+    "sourceUrl": "https://www.etymonline.com/word/limousine"
+  },
+  {
+    "id": "maverick",
+    "name": "Maverick",
+    "context": "An independent-minded person",
+    "difficulty": 4,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Samuel Maverick",
+      "description": "A Texas cattle owner’s unbranded cattle gave his surname a new meaning.",
+      "image": "maverick-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for wandering cattle",
+      "description": "A ranching word for a stray animal gradually became a word for an independent person.",
+      "image": "maverick-other.svg"
+    },
+    "explanation": "It comes from Samuel Maverick, a Texas cattle owner associated with leaving cattle unbranded. The cattle term later became a word for an independent person.",
+    "sourceTitle": "Online Etymology Dictionary — Maverick",
+    "sourceUrl": "https://www.etymonline.com/word/maverick"
+  },
+  {
+    "id": "radar",
+    "name": "Radar",
+    "context": "The detection technology",
+    "difficulty": 4,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Emil Rådar",
+      "description": "A radio engineer whose system for locating distant objects became known by an anglicised spelling of his surname.",
+      "image": "radar-person.svg"
+    },
+    "otherOrigin": {
+      "title": "An abbreviation about radio",
+      "description": "Radio detecting and ranging supplied the name.",
+      "image": "radar-other.svg"
+    },
+    "explanation": "Radar was coined from radio detecting and ranging. It began as an abbreviation.",
+    "sourceTitle": "Online Etymology Dictionary — Radar",
+    "sourceUrl": "https://www.etymonline.com/word/radar"
+  },
+  {
+    "id": "silhouette",
+    "name": "Silhouette",
+    "context": "A dark outline or profile",
+    "difficulty": 4,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Étienne de Silhouette",
+      "description": "The French finance minister’s surname became associated with inexpensive profile portraits.",
+      "image": "silhouette-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for a quiet outline",
+      "description": "A French expression for a silent image gave the dark profile its name.",
+      "image": "silhouette-other.svg"
+    },
+    "explanation": "The word refers to Étienne de Silhouette, a French finance minister. Accounts differ on exactly how his reputation became attached to inexpensive profile portraits.",
+    "sourceTitle": "Online Etymology Dictionary — Silhouette",
+    "sourceUrl": "https://www.etymonline.com/word/silhouette"
+  },
+  {
+    "id": "velcro",
+    "name": "Velcro",
+    "context": "The fastening brand",
+    "difficulty": 4,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Henri de Velcrot",
+      "description": "A Swiss engineer whose interlocking fabric fastener was marketed using a shortened form of his surname.",
+      "image": "velcro-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Velvet + hook",
+      "description": "The brand combines the French words velours and crochet.",
+      "image": "velcro-other.svg"
+    },
+    "explanation": "George de Mestral coined the name from the French words velours, velvet, and crochet, hook. He invented the fastener, but its name describes the materials and mechanism.",
+    "sourceTitle": "Velcro Companies — Hook and loop history",
+    "sourceUrl": "https://www.velcro.com/hook-and-loop/"
+  },
+  {
+    "id": "praline",
+    "name": "Praline",
+    "context": "The confection",
+    "difficulty": 4,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Marshal Duplessis-Praslin",
+      "description": "The confection took its name from the French marshal whose household cook is traditionally credited with it.",
+      "image": "praline-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for browned sugar",
+      "description": "A French kitchen term for caramelised sugar became the name of the confection.",
+      "image": "praline-other.svg"
+    },
+    "explanation": "The name comes from the French marshal Duplessis-Praslin. The confection is traditionally attributed to a cook in his household.",
+    "sourceTitle": "Online Etymology Dictionary — Praline",
+    "sourceUrl": "https://www.etymonline.com/word/praline"
+  },
+  {
+    "id": "tony-awards",
+    "name": "Tony Awards",
+    "context": "The Broadway theatre awards",
+    "difficulty": 4,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Antoinette Perry",
+      "description": "An actress, director and wartime theatre organiser, known to friends as Tony.",
+      "image": "tony-awards-person.svg"
+    },
+    "otherOrigin": {
+      "title": "T.O.N.Y.",
+      "description": "The initials of Theatre Of New York, the guild that first presented the medals.",
+      "image": "tony-awards-other.svg"
+    },
+    "explanation": "The awards are named after Antoinette Perry, co-founder of the American Theatre Wing, whose nickname was Tony.",
+    "sourceTitle": "Tony Awards — History",
+    "sourceUrl": "https://www.tonyawards.com/history/"
+  },
+  {
+    "id": "emmy-awards",
+    "name": "Emmy Awards",
+    "context": "The television awards",
+    "difficulty": 4,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Emmeline Fisk",
+      "description": "The Television Academy’s founding secretary, known to everyone as Emmy, lent her nickname to the statuette.",
+      "image": "emmy-awards-person.svg"
+    },
+    "otherOrigin": {
+      "title": "An early camera tube",
+      "description": "Engineers’ nickname for the image orthicon tube, Immy, was softened into a name for the statuette.",
+      "image": "emmy-awards-other.svg"
+    },
+    "explanation": "The name comes from Immy, a nickname for the image orthicon camera tube. It was changed to Emmy to suit a female statuette.",
+    "sourceTitle": "Online Etymology Dictionary — Emmy",
+    "sourceUrl": "https://www.etymonline.com/word/Emmy"
+  },
+  {
+    "id": "german-chocolate-cake",
+    "name": "German chocolate cake",
+    "context": "The cake with coconut–pecan frosting",
+    "difficulty": 4,
+    "selected": true,
+    "shortRound": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Samuel German",
+      "description": "The cake uses a baking chocolate named after the man who developed it.",
+      "image": "german-chocolate-cake-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A recipe from Germany",
+      "description": "German describes the country where the chocolate cake recipe originated.",
+      "image": "german-chocolate-cake-other.svg"
+    },
+    "explanation": "The cake takes its name from German’s sweet baking chocolate, developed by Samuel German. The cake recipe came much later than the chocolate.",
+    "sourceTitle": "West Texas A&M — German chocolate cake",
+    "sourceUrl": "https://www.wtamu.edu/~cbaird/sq/2012/11/16/what-part-of-germany-does-german-chocolate-cake-come-from/"
+  },
+  {
+    "id": "black-forest-cake",
+    "name": "Black Forest cake",
+    "context": "The chocolate, cherry and cream cake",
+    "difficulty": 4,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Otto Schwarzwald",
+      "description": "A German pastry chef whose chocolate-and-cherry cake took the English translation of his surname.",
+      "image": "black-forest-cake-person.svg"
+    },
+    "otherOrigin": {
+      "title": "The Black Forest region",
+      "description": "The name refers to the German region and its associations, including kirsch.",
+      "image": "black-forest-cake-other.svg"
+    },
+    "explanation": "The name refers to the Black Forest region and its associations, including kirsch. The precise reason for choosing the regional name has several competing accounts.",
+    "sourceTitle": "Black Forest tourism — Black Forest cake",
+    "sourceUrl": "https://www.blackforest-highlights.com/experience/culture-tradition/cake"
+  },
+  {
+    "id": "bolivia",
+    "name": "Bolivia",
+    "context": "The country",
+    "difficulty": 4,
+    "selected": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Simón Bolívar",
+      "description": "The independence leader’s surname was adapted into the name of the newly established republic.",
+      "image": "bolivia-person.svg"
+    },
+    "otherOrigin": {
+      "title": "The bolivá shrub",
+      "description": "An Andean plant called bolivá gave its name to the surrounding region and, later, the country.",
+      "image": "bolivia-other.svg"
+    },
+    "explanation": "Bolivia is named in honour of Simón Bolívar. The new republic was first called Bolívar before its name became Bolivia. The plant story is invented.",
+    "sourceTitle": "Bolivian Embassy in France — Toponimia",
+    "sourceUrl": "https://www.emboliviafrancia.fr/index.php/es/para-saber-mas/29-toponimia.html"
+  },
+  {
+    "id": "burma",
+    "name": "Burma",
+    "context": "The country also known as Myanmar",
+    "difficulty": 4,
+    "selected": true,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Thomas Burman",
+      "description": "A British surveyor’s surname was shortened into the English name used on maps of the country.",
+      "image": "burma-person.svg"
+    },
+    "otherOrigin": {
+      "title": "The Bamar people",
+      "description": "The English name developed from Bama, a name associated with the country’s majority ethnic group.",
+      "image": "burma-other.svg"
+    },
+    "explanation": "Burma is an English form of Bama, associated with the Bamar people. The name refers to a people, rather than to an individual namesake.",
+    "sourceTitle": "Online Etymology Dictionary — Burma",
+    "sourceUrl": "https://www.etymonline.com/word/Burma"
+  },
+  {
+    "id": "sideburns",
+    "name": "Sideburns",
+    "context": "The facial hair",
+    "difficulty": 4,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Ambrose Burnside",
+      "description": "A Union general’s extravagant whiskers, joined to his moustache, were called burnsides until the syllables swapped.",
+      "image": "sideburns-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A stream down the side",
+      "description": "From the Scots burn, a stream: hair that runs down the side of the face.",
+      "image": "sideburns-other.svg"
+    },
+    "explanation": "Sideburns comes from burnsides, after the American Civil War general Ambrose Burnside. The two parts swapped, perhaps because the hair grows at the side.",
+    "sourceTitle": "Online Etymology Dictionary — Sideburns",
+    "sourceUrl": "https://www.etymonline.com/word/sideburns"
+  },
+  {
+    "id": "robot",
+    "name": "Robot",
+    "context": "The machine",
+    "difficulty": 4,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Karel Robot",
+      "description": "A Czech engineer whose mechanical factory workers were exhibited under his family name.",
+      "image": "robot-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for forced labour",
+      "description": "A Czech word for compulsory work was popularised by the play R.U.R.",
+      "image": "robot-other.svg"
+    },
+    "explanation": "The word was popularised by Karel Čapek’s play R.U.R. It comes from a Czech word for forced labour; being coined by a person does not make it that person’s name.",
+    "sourceTitle": "Online Etymology Dictionary — Robot",
+    "sourceUrl": "https://www.etymonline.com/word/robot"
+  },
+  {
+    "id": "pagerank",
+    "name": "PageRank",
+    "context": "Google’s ranking algorithm",
+    "difficulty": 4,
+    "selected": true,
+    "shortRound": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Larry Page",
+      "description": "The Google co-founder’s surname became the name of the ranking algorithm.",
+      "image": "pagerank-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Ranking web pages",
+      "description": "The name simply describes what it does: ranking pages on the web.",
+      "image": "pagerank-other.svg"
+    },
+    "explanation": "The Page in PageRank refers to Google co-founder Larry Page. The name also happens to fit an algorithm that ranks web pages.",
+    "sourceTitle": "Stanford CS246 — PageRank",
+    "sourceUrl": "https://snap.stanford.edu/class/cs246-2019/slides/final_review.pdf"
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "context": "The programming language",
+    "difficulty": 5,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Pieter Pijton",
+      "description": "A Dutch mathematician at Amsterdam’s CWI; English speakers read the Dutch ij as a y, and Pijton became Python.",
+      "image": "python-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Monty Python’s Flying Circus",
+      "description": "Guido van Rossum, a fan of the comedy show, borrowed its name.",
+      "image": "python-other.svg"
+    },
+    "explanation": "Guido van Rossum chose the name as a fan of Monty Python’s Flying Circus. It refers to the comedy show, rather than to a real person called Python.",
+    "sourceTitle": "Guido van Rossum — Foreword for Programming Python",
+    "sourceUrl": "https://www.python.org/doc/essays/foreword/"
+  },
+  {
+    "id": "grog",
+    "name": "Grog",
+    "context": "The diluted-rum drink",
+    "difficulty": 5,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Admiral Edward Vernon",
+      "description": "His nickname, Old Grog, became the name for the diluted rum he ordered sailors to drink.",
+      "image": "grog-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A word for a coarse mixture",
+      "description": "A seafaring term for a rough blend of liquids became the name of the drink.",
+      "image": "grog-other.svg"
+    },
+    "explanation": "The name is traced to Admiral Edward Vernon’s nickname, Old Grog. He ordered sailors’ rum to be diluted with water.",
+    "sourceTitle": "US Naval Institute — Grog",
+    "sourceUrl": "https://www.usni.org/magazines/proceedings/1935/march/grog"
+  },
+  {
+    "id": "shrapnel",
+    "name": "Shrapnel",
+    "context": "The ammunition term",
+    "difficulty": 5,
+    "selected": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Henry Shrapnel",
+      "description": "A British artillery officer developed an exploding shell, and his surname became the ammunition’s name.",
+      "image": "shrapnel-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A French word for a cutting injury",
+      "description": "A term for a sharp, ragged wound became a word for the fragments that caused it.",
+      "image": "shrapnel-other.svg"
+    },
+    "explanation": "It is named after Henry Shrapnel, the artillery officer who developed an exploding shell containing shot. The word later broadened to include shell fragments.",
+    "sourceTitle": "Online Etymology Dictionary — Shrapnel",
+    "sourceUrl": "https://www.etymonline.com/word/shrapnel"
+  },
+  {
+    "id": "derrick",
+    "name": "Derrick",
+    "context": "The lifting crane",
+    "difficulty": 5,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Thomas Derrick",
+      "description": "An Elizabethan hangman at Tyburn whose surname came to mean the gallows, then lifting gear like it.",
+      "image": "derrick-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A Dutch timber beam",
+      "description": "From Middle Dutch dierik, the long beam shipwrights used to hoist cargo.",
+      "image": "derrick-other.svg"
+    },
+    "explanation": "It comes from Derrick, a hangman at Tyburn around 1600. His name was used for the gallows and later for cranes with a similar frame.",
+    "sourceTitle": "Online Etymology Dictionary — Derrick",
+    "sourceUrl": "https://www.etymonline.com/word/derrick"
+  },
+  {
+    "id": "snowflake-arizona",
+    "name": "Snowflake, Arizona",
+    "context": "The town",
+    "difficulty": 5,
+    "selected": true,
+    "shortRound": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Erastus Snow and William Flake",
+      "description": "The Arizona town’s name combines two men’s surnames.",
+      "image": "snowflake-arizona-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Snow in the surrounding mountains",
+      "description": "The town was named for the snowflakes settlers saw on the nearby high ground.",
+      "image": "snowflake-arizona-other.svg"
+    },
+    "explanation": "The town’s name combines two surnames: Erastus Snow and William Flake.",
+    "sourceTitle": "Arizona Commerce Authority — Snowflake",
+    "sourceUrl": "https://apps.azcommerce.com/profiles/114/Snowflake"
+  },
+  {
+    "id": "show-low-arizona",
+    "name": "Show Low, Arizona",
+    "context": "The town",
+    "difficulty": 5,
+    "shortRound": true,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Samuel Show and Nathaniel Low",
+      "description": "The town’s name combines the surnames of two ranchers who established the settlement.",
+      "image": "show-low-arizona-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Showing the lowest card",
+      "description": "A card-game challenge, show low, became the name of the settlement after a ranch changed hands.",
+      "image": "show-low-arizona-other.svg"
+    },
+    "explanation": "The city’s account traces the name to a card game between settlers: one challenged the other to show a lower card. The deuce of clubs won, and the phrase Show Low became the town’s name.",
+    "note": "The city presents the card-game account as a local story, rather than a fully established historical record.",
+    "sourceTitle": "City of Show Low — History",
+    "sourceUrl": "https://www.showlowaz.gov/page/history"
+  },
+  {
+    "id": "salmonella",
+    "name": "Salmonella",
+    "context": "The bacterium",
+    "difficulty": 5,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Daniel Salmon",
+      "description": "An American veterinary pathologist led the research programme whose work identified the bacterium.",
+      "image": "salmonella-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Spoiled salmon",
+      "description": "The bacterium was first isolated from tins of contaminated smoked salmon.",
+      "image": "salmonella-other.svg"
+    },
+    "explanation": "The genus is named after Daniel Elmer Salmon, an American veterinary pathologist. His colleague Theobald Smith first isolated the bacterium, from pigs.",
+    "sourceTitle": "Online Etymology Dictionary — Salmonella",
+    "sourceUrl": "https://www.etymonline.com/word/salmonella"
+  },
+  {
+    "id": "coach",
+    "name": "Coach",
+    "context": "The carriage, later the bus",
+    "difficulty": 5,
+    "isEponym": false,
+    "personOrigin": {
+      "title": "Josiah Coche",
+      "description": "An English carriage maker whose sprung passenger wagons were hired out under his family name.",
+      "image": "coach-person.svg"
+    },
+    "otherOrigin": {
+      "title": "The village of Kocs",
+      "description": "A Hungarian village was known for its light, fast carriages, called kocsi szekér, a wagon of Kocs.",
+      "image": "coach-other.svg"
+    },
+    "explanation": "It comes from Kocs, a village in Hungary where a type of carriage was made. The name travelled through German and French into English.",
+    "sourceTitle": "Online Etymology Dictionary — Coach",
+    "sourceUrl": "https://www.etymonline.com/word/coach"
+  },
+  {
+    "id": "mewing",
+    "name": "Mewing",
+    "context": "The tongue-posture trend",
+    "difficulty": 5,
+    "selected": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "John and Mike Mew",
+      "description": "The orthodontist and his son gave their surname to a practice later popularised in online jawline discussions.",
+      "image": "mewing-person.svg"
+    },
+    "otherOrigin": {
+      "title": "A catgirl psyop",
+      "description": "Imageboard anons claimed holding a silent anime-cat “mew” face would mog your mutuals; looksmaxxers adopted the ritual and the name.",
+      "image": "mewing-other.svg"
+    },
+    "explanation": "The name comes from the Mew surname: John Mew developed the ideas behind the practice, and his son Mike Mew helped popularise them. The imageboard catgirl origin is an invented decoy.",
+    "sourceTitle": "American Association of Orthodontists — Mewing",
+    "sourceUrl": "https://aaoinfo.org/wp-content/uploads/2025/01/Risks-of-Mewing.pdf"
+  },
+  {
+    "id": "a-logging",
+    "name": "A-logging",
+    "context": "The internet slang term",
+    "difficulty": 5,
+    "selected": true,
+    "shortRound": true,
+    "isEponym": true,
+    "personOrigin": {
+      "title": "Anthony LoGatto",
+      "description": "His online alias, A-Log, became a slang term for excessive hostility towards an internet personality.",
+      "image": "a-logging-person.svg"
+    },
+    "otherOrigin": {
+      "title": "Keeping an activity log",
+      "description": "The term began as shorthand for recording someone’s online activity in detail.",
+      "image": "a-logging-other.svg"
+    },
+    "explanation": "Community accounts trace the term to Anthony LoGatto, known online as A-Log. It describes excessive hostility towards an internet personality.",
+    "note": "This niche origin is documented in community sources; the wording and inclusion are still for review.",
+    "sourceTitle": "Wiktionary — A-Log (community source)",
+    "sourceUrl": "https://en.wiktionary.org/wiki/A-Log"
+  }
+]

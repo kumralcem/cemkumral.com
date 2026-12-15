@@ -1,0 +1,35 @@
+---
+interface Props {
+  artwork: string;
+  thumbnail?: boolean;
+}
+
+const { artwork, thumbnail = false } = Astro.props;
+const illustrations = import.meta.glob<string>('../assets/book-art/*.svg', {
+  eager: true,
+  query: '?raw',
+  import: 'default',
+});
+const svg = illustrations[`../assets/book-art/${artwork}.svg`];
+if (!svg) throw new Error(`Unknown book artwork: ${artwork}`);
+---
+
+<div class:list={['book-art', { 'book-art-thumbnail': thumbnail, 'book-art-review': !thumbnail }]}
+     aria-hidden={thumbnail ? 'true' : undefined} set:html={svg} />
+
+<style>
+  .book-art > :global(svg) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .book-art-thumbnail {
+    align-self: center;
+    flex: 0 0 clamp(76px, 17vw, 128px);
+  }
+
+  .book-art-review {
+    margin-block: 0 35px;
+  }
+</style>

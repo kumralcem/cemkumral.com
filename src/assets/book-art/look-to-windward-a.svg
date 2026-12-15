@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Two long-dead stars flare over the surface of a Culture orbital.">
+<title>Look to Windward — Late starlight</title>
+<rect fill="#1d2841" style="fill:var(--book-art-background,#1d2841)" x="0" y="0" width="320" height="200"/>
+<path fill="none" stroke="#735b99" style="stroke:var(--book-art-secondary,#735b99)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 109c52-21 91-30 153-30 49 0 111 8 167 29M0 97c46-15 101-22 150-20m58 0c47 5 78 10 112 20"/>
+<path fill="#735b99" style="fill:var(--book-art-secondary,#735b99)" d="M0 172c91-116 244-117 320-6v34c-84-86-229-85-320 0Z"/>
+<path fill="none" stroke="#fce8bd" style="stroke:var(--book-art-foreground,#fce8bd)" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" d="M0 172c91-116 244-117 320-6m-314 21c89-105 231-104 308 0"/>
+<path fill="none" stroke="#ff8774" style="stroke:var(--book-art-accent,#ff8774)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M27 151q45-37 90-50m90-4q52 16 88 47m-242 26q47-30 99-35m29-1q45 4 91 32"/>
+<path fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" d="M111 153c14-17 25-20 37-12-11-1-23 4-37 12Zm48-12q14-17 28 2-16-7-28-2Zm28 2q16-9 30 4l-23-3Z"/>
+<path fill="none" stroke="#735b99" style="stroke:var(--book-art-secondary,#735b99)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M0 199c96-75 222-73 320 0m-294 0c81-58 183-61 263 0"/>
+<ellipse fill="none" stroke="#735b99" style="stroke:var(--book-art-secondary,#735b99)" stroke-width="1" cx="102" cy="62" rx="37" ry="37"/>
+<ellipse fill="none" stroke="#735b99" style="stroke:var(--book-art-secondary,#735b99)" stroke-width="1" cx="195" cy="50" rx="31" ry="31"/>
+<ellipse fill="none" stroke="#fce8bd" style="stroke:var(--book-art-foreground,#fce8bd)" stroke-width="1.05" cx="102" cy="62" rx="29" ry="29"/>
+<ellipse fill="none" stroke="#ff8774" style="stroke:var(--book-art-accent,#ff8774)" stroke-width="1.1" cx="195" cy="50" rx="23" ry="23"/>
+<path fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" d="M102 38l6 18 18 6-18 6-6 18-6-18-18-6 18-6Z"/>
+<path fill="#ff8774" style="fill:var(--book-art-accent,#ff8774)" d="M195 30l5 15 15 5-15 5-5 15-5-15-15-5 15-5Z"/>
+<circle fill="#ff8774" style="fill:var(--book-art-accent,#ff8774)" cx="102" cy="62" r="3"/>
+<circle fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" cx="195" cy="50" r="2.6"/>
+<path fill="none" stroke="#fce8bd" style="stroke:var(--book-art-foreground,#fce8bd)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M102 19v10m-41 33h10m63 0h8m-40 34v10m93-87v5m-35 26h7m57 0h7"/>
+<circle fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" cx="22" cy="52" r="1"/>
+<circle fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" cx="39" cy="74" r="1.35"/>
+<circle fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" cx="64" cy="32" r="1.2"/>
+<circle fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" cx="146" cy="39" r="1.5"/>
+<circle fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" cx="238" cy="77" r="1.25"/>
+<circle fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" cx="257" cy="40" r="1.3"/>
+<circle fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" cx="283" cy="73" r="1.35"/>
+<circle fill="#fce8bd" style="fill:var(--book-art-foreground,#fce8bd)" cx="302" cy="119" r="1.35"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A highway cuts across furrows and approaches a seventeenth-century walled town.">
+<title>1632 — Two centuries</title>
+<rect fill="#efe0b9" style="fill:var(--book-art-background,#efe0b9)" x="0" y="0" width="320" height="200"/>
+<path fill="#a2a082" style="fill:var(--book-art-secondary,#a2a082)" d="M0 82c37-18 53-34 83-29 23 4 32 14 54 6 31-11 54-25 83-25 36-1 63 15 100 14v152H0Z"/>
+<circle fill="#b54834" style="fill:var(--book-art-accent,#b54834)" cx="60" cy="43" r="17"/>
+<path fill="#efe0b9" style="fill:var(--book-art-background,#efe0b9)" d="M0 102c51-19 78-28 111-13 46 21 71 25 104 11 37-16 59-24 105-26v126H0Z"/>
+<path fill="#28384a" style="fill:var(--book-art-foreground,#28384a)" d="M111 85v-9h10V61l13-15 13 15v12h12V62h13V53l12-19 12 19v11h15V51l14-12 14 12v24h13v19H111Z"/>
+<path fill="#b54834" style="fill:var(--book-art-accent,#b54834)" d="M111 85h141v4H111Z"/>
+<path fill="none" stroke="#efe0b9" style="stroke:var(--book-art-background,#efe0b9)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M132 64v8m6-8v8m43-14v9m7-9v9m33-11v13m7-13v13m-60 12h32"/>
+<path fill="#a2a082" style="fill:var(--book-art-secondary,#a2a082)" d="M0 107c54 0 87 15 127 19 47 5 81-12 109-26 26-13 53-17 84-15v115H0Z"/>
+<path fill="none" stroke="#28384a" style="stroke:var(--book-art-foreground,#28384a)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M0 126c50 0 84 15 123 17m-123 0c43-1 77 12 107 16m-107 3c36-2 61 9 91 15m-92 5c32-3 50 5 63 8m258-86c-32-1-61 8-88 22m88-5c-29-1-53 9-72 19m72-2c-23 1-41 7-55 15m55 5c-17 1-28 4-40 9"/>
+<path fill="#efe0b9" style="fill:var(--book-art-background,#efe0b9)" d="M69 200c46-17 91-41 100-69 4-13-4-21 2-33 1-4 4-8 10-12h13c-8 7-12 14-10 20 4 11 21 22 17 37-5 21-14 37-27 57Z"/>
+<path fill="#28384a" style="fill:var(--book-art-foreground,#28384a)" d="M89 200c39-18 83-42 91-68 4-13-8-23-4-32 2-5 5-10 9-14h5c-7 7-9 14-7 20 4 11 16 22 12 37-4 18-16 38-29 57Z"/>
+<path fill="none" stroke="#b54834" style="stroke:var(--book-art-accent,#b54834)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M126 196l17-11m10-7 12-9m8-8 8-10m3-7 2-9m0-6-4-7m-2-5-1-6m1-7 3-6"/>
+<path fill="none" stroke="#28384a" style="stroke:var(--book-art-foreground,#28384a)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M16 113l4 -2.6 M27 114.5l4 -2.6 M38 116l4 -2.6 M49 117.5l4 -2.6 M60 119l4 -2.6 M71 120.5l4 -2.6 M82 122l4 -2.6"/>
+<path fill="none" stroke="#28384a" style="stroke:var(--book-art-foreground,#28384a)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M255 110l4 -2.6 M264 107l4 -2.6 M273 104l4 -2.6 M282 101l4 -2.6 M291 98l4 -2.6 M300 95l4 -2.6"/>
+</svg>

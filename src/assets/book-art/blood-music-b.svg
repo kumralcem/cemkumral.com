@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A street grid dissolves into interlocking cell membranes.">
+<title>Blood Music — A city turns cellular</title>
+<rect fill="#f4d9b7" style="fill:var(--book-art-background,#f4d9b7)" x="0" y="0" width="320" height="200"/>
+<path fill="#b86691" style="fill:var(--book-art-secondary,#b86691)" d="M0 143l56-30 58-11 64 13 51 26 91 3v56H0Z"/>
+<path fill="none" stroke="#542e50" style="stroke:var(--book-art-foreground,#542e50)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M0 166h320M0 183h320M55 200l25-82m10 82 23-91m12 91 12-91m20 91v-84m32 84-10-82m45 82-15-63m49 63-13-56"/>
+<ellipse fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="122" cy="64" rx="23" ry="17"/>
+<ellipse fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="123" cy="64" rx="12.65" ry="8.5"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="125" cy="64" r="3"/>
+<ellipse fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="152" cy="47" rx="22" ry="14"/>
+<ellipse fill="#f4d9b7" style="fill:var(--book-art-background,#f4d9b7)" cx="153" cy="47" rx="12.100000000000001" ry="7"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="155" cy="47" r="3"/>
+<ellipse fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="182" cy="64" rx="25" ry="18"/>
+<ellipse fill="#f4d9b7" style="fill:var(--book-art-background,#f4d9b7)" cx="183" cy="64" rx="13.750000000000002" ry="9"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="185" cy="64" r="3"/>
+<ellipse fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="147" cy="87" rx="27" ry="18"/>
+<ellipse fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="148" cy="87" rx="14.850000000000001" ry="9"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="150" cy="87" r="3"/>
+<ellipse fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="183" cy="100" rx="25" ry="17"/>
+<ellipse fill="#f4d9b7" style="fill:var(--book-art-background,#f4d9b7)" cx="184" cy="100" rx="13.750000000000002" ry="8.5"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="186" cy="100" r="3"/>
+<ellipse fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="215" cy="82" rx="19" ry="14"/>
+<ellipse fill="#f4d9b7" style="fill:var(--book-art-background,#f4d9b7)" cx="216" cy="82" rx="10.450000000000001" ry="7"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="218" cy="82" r="3"/>
+<ellipse fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="110" cy="119" rx="18" ry="12"/>
+<ellipse fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="111" cy="119" rx="9.9" ry="6"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="113" cy="119" r="3"/>
+<ellipse fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="147" cy="128" rx="23" ry="15"/>
+<ellipse fill="#f4d9b7" style="fill:var(--book-art-background,#f4d9b7)" cx="148" cy="128" rx="12.65" ry="7.5"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="150" cy="128" r="3"/>
+<ellipse fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="217" cy="119" rx="21" ry="17"/>
+<ellipse fill="#f4d9b7" style="fill:var(--book-art-background,#f4d9b7)" cx="218" cy="119" rx="11.55" ry="8.5"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="220" cy="119" r="3"/>
+<circle fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="82" cy="65" r="5"/>
+<circle fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="96" cy="43" r="4"/>
+<circle fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="211" cy="49" r="5"/>
+<circle fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="240" cy="64" r="5"/>
+<circle fill="#df5559" style="fill:var(--book-art-accent,#df5559)" cx="247" cy="105" r="4"/>
+<path fill="none" stroke="#b86691" style="stroke:var(--book-art-secondary,#b86691)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M66 35c9 11 16 15 31 18m-45-4c10 12 23 19 38 20m-39 20c12 4 24 4 40 1m142-44q12-11 31-14m-23 24q12-8 27-8m-23 52q22 5 41-2"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="95" cy="54" r="1"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="83" cy="70" r="1.5"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="95" cy="89" r="1.2"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="242" cy="58" r="1.3"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="262" cy="33" r="1.4"/>
+<circle fill="#542e50" style="fill:var(--book-art-foreground,#542e50)" cx="274" cy="98" r="1.4"/>
+<path fill="none" stroke="#f4d9b7" style="stroke:var(--book-art-background,#f4d9b7)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M5 171h63m-68 18h67m25-18h22m21 0h17m42 0h20m27 0h75M98 188h22m7 0h24m46 0h22m20 0h73"/>
+<path fill="none" stroke="#f4d9b7" style="stroke:var(--book-art-background,#f4d9b7)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M118 57q7-7 14-6m22-12q7-1 13 5m18 10q11 1 14 8m-59 16q9-3 14 1m28 10q9 0 16 5m14-21q6-1 11 5m-75 40q9 0 14 5m58-12q8 0 10 6"/>
+</svg>

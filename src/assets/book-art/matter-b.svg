@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A bright waterfall passes through three stacked levels and below an inhabited cavern.">
+<title>Matter — The falls of Sursamen</title>
+<rect fill="#e9d7b0" style="fill:var(--book-art-background,#e9d7b0)" x="0" y="0" width="320" height="200"/>
+<path fill="#245663" style="fill:var(--book-art-foreground,#245663)" d="M0 32c48-19 107-22 159-8s106 12 161-9v45c-49 23-108 25-160 11S48 63 0 84Zm0 73c54-22 112-18 165-7 54 11 104-3 155-20v34c-51 24-107 31-160 21C108 123 53 124 0 144Zm0 65c49-27 107-30 160-24 63 7 105 4 160-16v70H0Z"/>
+<path fill="none" stroke="#92aaa5" style="stroke:var(--book-art-secondary,#92aaa5)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M0 39c57-18 113-18 157-7s110 9 163-10M0 47c54-19 111-16 149-8m-149 73c50-16 101-19 152-9m42 7c47 3 87-7 126-22m-320 91c43-21 93-29 135-27m-135 36c43-20 94-26 131-26m66 3c44 0 88-9 123-23"/>
+<path fill="#92aaa5" style="fill:var(--book-art-secondary,#92aaa5)" d="M109 55c13 25 22 27 22 46 0 16-6 29-1 43 3 9 14 18 16 32 1 9-1 17-4 24h43c6-21-3-33-10-47-7-15-1-23 3-40 6-20-10-28-17-40l-8-25Z"/>
+<path fill="none" stroke="#e9d7b0" style="stroke:var(--book-art-background,#e9d7b0)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M119 53c15 24 24 26 25 43 3 18-9 26-2 43 6 14 18 21 18 37l-4 24m-17-146c8 25 22 28 22 42-1 9-4 22-5 30-2 12 7 24 10 33m-39-88q11 11 12 18m24 27q-4 14 1 26"/>
+<path fill="#dc7856" style="fill:var(--book-art-accent,#dc7856)" d="M201 126v-12l8-7 8 7v8l11-4v-10l8-8 9 6v11l10-3v-10l8-8 9 6v11l14-5v10q-46 20-85 17Z"/>
+<path fill="none" stroke="#e9d7b0" style="stroke:var(--book-art-background,#e9d7b0)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M206 117v6m8-7v4m20-10v6m6-8v7m21-10v6m6-8v6"/>
+<path fill="none" stroke="#dc7856" style="stroke:var(--book-art-accent,#dc7856)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M33 156c32-10 58-14 82-15m-62 20 46-10m107 6c25 0 52-3 78-9"/>
+<circle fill="#dc7856" style="fill:var(--book-art-accent,#dc7856)" cx="45" cy="165" r="2"/>
+<circle fill="#dc7856" style="fill:var(--book-art-accent,#dc7856)" cx="60" cy="161" r="2"/>
+<circle fill="#dc7856" style="fill:var(--book-art-accent,#dc7856)" cx="76" cy="157" r="2"/>
+<circle fill="#dc7856" style="fill:var(--book-art-accent,#dc7856)" cx="94" cy="154" r="2"/>
+<circle fill="#dc7856" style="fill:var(--book-art-accent,#dc7856)" cx="273" cy="66" r="2"/>
+<circle fill="#dc7856" style="fill:var(--book-art-accent,#dc7856)" cx="292" cy="61" r="2"/>
+<circle fill="#dc7856" style="fill:var(--book-art-accent,#dc7856)" cx="307" cy="55" r="2"/>
+</svg>

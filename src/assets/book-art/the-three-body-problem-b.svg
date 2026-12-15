@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A tiny point sits at the center of a folded plane that spans a square field.">
+<title>The Three-Body Problem — The unfolded sophon</title>
+<rect fill="#eae2c5" style="fill:var(--book-art-background,#eae2c5)" x="0" y="0" width="320" height="200"/>
+<path fill="#91a0a9" style="fill:var(--book-art-secondary,#91a0a9)" d="M34 29h252v142H34Z"/>
+<path fill="none" stroke="#eae2c5" style="stroke:var(--book-art-background,#eae2c5)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M34 47h252m-252 30h252m-252 30h252m-252 30h252m-252 18h252M56 29v142m32-142v142m36-142v142m36-142v142m36-142v142m36-142v142m32-142v142"/>
+<path fill="#304158" style="fill:var(--book-art-foreground,#304158)" d="M52 150c16-21 23-64 45-106 21 8 40 20 63 32 21-13 42-23 65-32 22 44 29 83 43 107-51-8-74-27-107-28-38 0-63 23-109 27Z"/>
+<path fill="#eae2c5" style="fill:var(--book-art-background,#eae2c5)" d="M97 52c20 11 42 22 61 29l1 29c-39 4-56 25-97 34 17-30 25-64 35-92Z"/>
+<path fill="#cc674b" style="fill:var(--book-art-accent,#cc674b)" d="M225 52c-20 11-45 22-62 29l-1 29c40 5 54 24 97 34-17-30-24-64-34-92Z"/>
+<path fill="none" stroke="#304158" style="stroke:var(--book-art-foreground,#304158)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M77 127c30-12 44-25 65-26m-55 15q22-11 41-22m-35 7 25-14m-16-6 12-4"/>
+<path fill="none" stroke="#eae2c5" style="stroke:var(--book-art-background,#eae2c5)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M242 127c-30-12-44-25-65-26m55 15q-22-11-41-22m35 7-25-14m16-6-12-4"/>
+<circle fill="#304158" style="fill:var(--book-art-foreground,#304158)" cx="160" cy="108" r="9"/>
+<circle fill="#cc674b" style="fill:var(--book-art-accent,#cc674b)" cx="160" cy="108" r="3.6"/>
+<ellipse fill="none" stroke="#eae2c5" style="stroke:var(--book-art-background,#eae2c5)" stroke-width="1.1" cx="160" cy="108" rx="14" ry="14"/>
+<path fill="none" stroke="#cc674b" style="stroke:var(--book-art-accent,#cc674b)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M160 85v9m0 29v11"/>
+<circle fill="#304158" style="fill:var(--book-art-foreground,#304158)" cx="53" cy="47" r="1.9"/>
+<circle fill="#304158" style="fill:var(--book-art-foreground,#304158)" cx="269" cy="47" r="1.9"/>
+<circle fill="#304158" style="fill:var(--book-art-foreground,#304158)" cx="53" cy="158" r="1.9"/>
+<circle fill="#304158" style="fill:var(--book-art-foreground,#304158)" cx="269" cy="158" r="1.9"/>
+</svg>

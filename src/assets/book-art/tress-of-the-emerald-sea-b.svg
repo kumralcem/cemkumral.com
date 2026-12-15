@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A porcelain cup holds green spores and a curling vine.">
+<title>Tress of the Emerald Sea — A cup of green sea</title>
+<rect fill="#f4deb3" style="fill:var(--book-art-background,#f4deb3)" x="0" y="0" width="320" height="200"/>
+<path fill="#73a987" style="fill:var(--book-art-secondary,#73a987)" d="M0 139c46-17 104-9 148-5 66 7 108-12 172-5v71H0Z"/>
+<path fill="none" stroke="#245f54" style="stroke:var(--book-art-foreground,#245f54)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 161q27-11 58-9m195-3q41-11 67-9m-320 43q59-14 107-8m144 8q35-10 69-6"/>
+<ellipse fill="#245f54" style="fill:var(--book-art-foreground,#245f54)" cx="157" cy="160" rx="113" ry="19"/>
+<ellipse fill="#73a987" style="fill:var(--book-art-secondary,#73a987)" cx="157" cy="157" rx="108" ry="14"/>
+<ellipse fill="none" stroke="#f4deb3" style="stroke:var(--book-art-background,#f4deb3)" stroke-width="1.15" cx="157" cy="156" rx="96" ry="11"/>
+<path fill="none" stroke="#245f54" style="stroke:var(--book-art-foreground,#245f54)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M208 109c21-12 47-20 52-3 6 18-20 31-47 31"/>
+<path fill="none" stroke="#d78165" style="stroke:var(--book-art-accent,#d78165)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M208 109c21-12 47-20 52-3 6 18-20 31-47 31"/>
+<path fill="#245f54" style="fill:var(--book-art-foreground,#245f54)" d="M80 86h147c-3 32-11 59-33 69-25 7-52 7-82 0-20-10-30-36-32-69Z"/>
+<path fill="#73a987" style="fill:var(--book-art-secondary,#73a987)" d="M88 103c28 20 77 26 124 5-8 26-17 37-29 42-19 5-43 3-61-2-16-8-29-27-34-45Z"/>
+<ellipse fill="#f4deb3" style="fill:var(--book-art-background,#f4deb3)" cx="153" cy="88" rx="74" ry="15"/>
+<ellipse fill="#73a987" style="fill:var(--book-art-secondary,#73a987)" cx="153" cy="90" rx="66" ry="10"/>
+<path fill="none" stroke="#245f54" style="stroke:var(--book-art-foreground,#245f54)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M92 92q59-10 121 1M105 112c26 19 58 24 87 9m-75 5q29 18 69 9m-63 4q31 12 60 7"/>
+<path fill="none" stroke="#245f54" style="stroke:var(--book-art-foreground,#245f54)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M156 115c15-28 13-42 0-59-10-14-2-27 14-29 12-2 21 3 20 13-1 8-10 11-15 5"/>
+<path fill="#d78165" style="fill:var(--book-art-accent,#d78165)" d="M159 72c-8-16-20-24-38-22 6 15 19 21 38 22Zm6 9c6-16 21-23 40-21-10 15-28 22-40 21Z"/>
+<path fill="none" stroke="#245f54" style="stroke:var(--book-art-foreground,#245f54)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M146 64l-17-10m46 20q9-7 21-10"/>
+<circle fill="#d78165" style="fill:var(--book-art-accent,#d78165)" cx="124" cy="33" r="2.2"/>
+<circle fill="#d78165" style="fill:var(--book-art-accent,#d78165)" cx="138" cy="25" r="1.7"/>
+<circle fill="#d78165" style="fill:var(--book-art-accent,#d78165)" cx="209" cy="42" r="2.6"/>
+<circle fill="#d78165" style="fill:var(--book-art-accent,#d78165)" cx="223" cy="52" r="2.2"/>
+<circle fill="#d78165" style="fill:var(--book-art-accent,#d78165)" cx="108" cy="64" r="1.6"/>
+<circle fill="#d78165" style="fill:var(--book-art-accent,#d78165)" cx="191" cy="85" r="1.5"/>
+<circle fill="#245f54" style="fill:var(--book-art-foreground,#245f54)" cx="130" cy="94" r="1.55"/>
+<circle fill="#245f54" style="fill:var(--book-art-foreground,#245f54)" cx="141" cy="93" r="1.1"/>
+<circle fill="#245f54" style="fill:var(--book-art-foreground,#245f54)" cx="174" cy="94" r="1.6"/>
+<circle fill="#245f54" style="fill:var(--book-art-foreground,#245f54)" cx="187" cy="95" r="1.2"/>
+<circle fill="#245f54" style="fill:var(--book-art-foreground,#245f54)" cx="195" cy="29" r="1.5"/>
+<circle fill="#245f54" style="fill:var(--book-art-foreground,#245f54)" cx="213" cy="27" r="1.2"/>
+</svg>

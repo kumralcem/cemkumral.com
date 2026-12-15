@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A small star brightens in the eye-shaped filament of a nebula.">
+<title>The Mote in God's Eye — Light from the Mote</title>
+<rect fill="#182941" style="fill:var(--book-art-background,#182941)" x="0" y="0" width="320" height="200"/>
+<path fill="#5f73a0" style="fill:var(--book-art-secondary,#5f73a0)" d="M0 101c51-62 100-81 160-81 67 0 121 26 160 81-46 58-102 79-160 79-66 0-119-27-160-79Z"/>
+<path fill="#182941" style="fill:var(--book-art-background,#182941)" d="M31 101c38-32 79-55 129-55 51 0 95 23 129 55-42 32-80 54-129 54-51 0-92-22-129-54Z"/>
+<path fill="none" stroke="#e9e1bd" style="stroke:var(--book-art-foreground,#e9e1bd)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M9 100c45-51 95-72 150-72m16 0q79 4 136 72M12 111c43 45 95 62 142 62m16 0q71-5 112-39M31 92c43-35 78-49 131-50m-108 53q28-22 54-27m104-1q29 8 52 23m-40 46q20-8 39-22m-203 8q26 20 61 25"/>
+<path fill="none" stroke="#ff9470" style="stroke:var(--book-art-accent,#ff9470)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M26 85q43-34 91-47m156 41q25 11 36 27M17 115q32 26 58 35m142 10q43-10 70-31"/>
+<circle fill="#5f73a0" style="fill:var(--book-art-secondary,#5f73a0)" cx="160" cy="100" r="45"/>
+<circle fill="#182941" style="fill:var(--book-art-background,#182941)" cx="160" cy="100" r="37"/>
+<ellipse fill="none" stroke="#ff9470" style="stroke:var(--book-art-accent,#ff9470)" stroke-width="1.4" cx="160" cy="100" rx="34" ry="34"/>
+<ellipse fill="none" stroke="#e9e1bd" style="stroke:var(--book-art-foreground,#e9e1bd)" stroke-width="1.05" cx="160" cy="100" rx="42" ry="42"/>
+<path fill="none" stroke="#e9e1bd" style="stroke:var(--book-art-foreground,#e9e1bd)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M160 61v9m-39 30h9m60 0h9m-39 30v9m-28-67 5 5m46 46 5 5m-56 0 5-5m46-46 5-5"/>
+<circle fill="#ff9470" style="fill:var(--book-art-accent,#ff9470)" cx="160" cy="100" r="17"/>
+<path fill="#e9e1bd" style="fill:var(--book-art-foreground,#e9e1bd)" d="M160 88l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/>
+<circle fill="#182941" style="fill:var(--book-art-background,#182941)" cx="160" cy="100" r="3"/>
+<circle fill="#e9e1bd" style="fill:var(--book-art-foreground,#e9e1bd)" cx="184" cy="75" r="4"/>
+<circle fill="#ff9470" style="fill:var(--book-art-accent,#ff9470)" cx="60" cy="56" r="1.7"/>
+<circle fill="#ff9470" style="fill:var(--book-art-accent,#ff9470)" cx="86" cy="42" r="1.2"/>
+<circle fill="#ff9470" style="fill:var(--book-art-accent,#ff9470)" cx="223" cy="60" r="1.4"/>
+<circle fill="#ff9470" style="fill:var(--book-art-accent,#ff9470)" cx="272" cy="124" r="1.6"/>
+<circle fill="#ff9470" style="fill:var(--book-art-accent,#ff9470)" cx="78" cy="140" r="1.4"/>
+<circle fill="#ff9470" style="fill:var(--book-art-accent,#ff9470)" cx="244" cy="154" r="1.2"/>
+</svg>

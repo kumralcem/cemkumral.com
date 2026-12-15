@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="An open primer contains a small figure and a diamond-shaped world.">
+<title>The Diamond Age — The Primer</title>
+<rect fill="#24374d" style="fill:var(--book-art-background,#24374d)" x="0" y="0" width="320" height="200"/>
+<path fill="#697f8e" style="fill:var(--book-art-secondary,#697f8e)" d="M31 75c41-14 89-1 129 18 40-19 88-32 129-18v76c-44-10-92-1-129 25-37-26-85-35-129-25Z"/>
+<path fill="#ffe3ac" style="fill:var(--book-art-foreground,#ffe3ac)" d="M39 67c39-14 85 0 121 22 37-22 83-36 121-22v76c-51-9-95 7-121 26-26-19-70-35-121-26Z"/>
+<path fill="#24374d" style="fill:var(--book-art-background,#24374d)" d="M48 72c38-9 76 2 111 25v59c-33-17-69-25-111-21Z"/>
+<path fill="#24374d" style="fill:var(--book-art-background,#24374d)" d="M272 72c-38-9-76 2-111 25v59c33-17 69-25 111-21Z"/>
+<path fill="none" stroke="#697f8e" style="stroke:var(--book-art-secondary,#697f8e)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M52 82q48-7 88 19m-87-10q39-6 78 16m-78-6q39-4 69 13m-69-4q44 0 77 20m-77-10q54 0 90 25m125-63q-48-7-88 19m87-10q-39-6-78 16m78-6q-39-4-69 13m69-4q-44 0-77 20m77-10q-54 0-90 25"/>
+<path fill="#e8865d" style="fill:var(--book-art-accent,#e8865d)" d="M160 19l46 42-46 59-46-59Z"/>
+<path fill="#ffe3ac" style="fill:var(--book-art-foreground,#ffe3ac)" d="M160 19l17 42-17 59-17-59Z"/>
+<path fill="none" stroke="#24374d" style="stroke:var(--book-art-background,#24374d)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M115 61h90m-45-41-17 41 17 58 17-58-17-41m-38 42 38 38 38-38"/>
+<path fill="none" stroke="#ffe3ac" style="stroke:var(--book-art-foreground,#ffe3ac)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M160 10v6m-51 22 7 6m88 0 7-6m12 23h11m-148 0h11"/>
+<path fill="#ffe3ac" style="fill:var(--book-art-foreground,#ffe3ac)" d="M148 156q2-15 8-25l-1-8q5-5 10 1l-2 9q5 10 9 23Z"/>
+<path fill="none" stroke="#e8865d" style="stroke:var(--book-art-accent,#e8865d)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M144 160h33m-14-25 12-8"/>
+<path fill="#e8865d" style="fill:var(--book-art-accent,#e8865d)" d="M223 35l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+<path fill="#e8865d" style="fill:var(--book-art-accent,#e8865d)" d="M91 41l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<circle fill="#ffe3ac" style="fill:var(--book-art-foreground,#ffe3ac)" cx="60" cy="44" r="1.3"/>
+<circle fill="#ffe3ac" style="fill:var(--book-art-foreground,#ffe3ac)" cx="252" cy="49" r="1.4"/>
+<circle fill="#ffe3ac" style="fill:var(--book-art-foreground,#ffe3ac)" cx="229" cy="26" r="1.3"/>
+<circle fill="#ffe3ac" style="fill:var(--book-art-foreground,#ffe3ac)" cx="76" cy="53" r="1.1"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="An asymmetric stack of game pieces occupies a tilted board.">
+<title>The Player of Games — Azad</title>
+<rect fill="#282b43" style="fill:var(--book-art-background,#282b43)" x="0" y="0" width="320" height="200"/>
+<path fill="#f8dfad" style="fill:var(--book-art-foreground,#f8dfad)" d="M30 114l130-59 130 59-130 66Z"/>
+<path fill="#7062a0" style="fill:var(--book-art-secondary,#7062a0)" d="M30 114v12l130 66 130-66v-12l-130 66Z"/>
+<path fill="none" stroke="#282b43" style="stroke:var(--book-art-background,#282b43)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M56 126l130-59M82 140l130-60M108 153l130-60m-104 73 130-59M56 102l130 65M82 90l130 64M108 78l130 64M134 67l130 63"/>
+<path fill="#282b43" style="fill:var(--book-art-background,#282b43)" d="M133 119h54l-8 20h-38Z"/>
+<path fill="#f39162" style="fill:var(--book-art-accent,#f39162)" d="M132 114l28-59 29 59-29 16Z"/>
+<path fill="#7062a0" style="fill:var(--book-art-secondary,#7062a0)" d="M160 55l29 59-29 16Z"/>
+<path fill="#f8dfad" style="fill:var(--book-art-foreground,#f8dfad)" d="M207 81l11-28 11 28-11 9Z"/>
+<path fill="#282b43" style="fill:var(--book-art-background,#282b43)" d="M82 111v-14l10-13 10 13v14l-10 5Z"/>
+<circle fill="#f39162" style="fill:var(--book-art-accent,#f39162)" cx="160" cy="45" r="5"/>
+<path fill="none" stroke="#f39162" style="stroke:var(--book-art-accent,#f39162)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M33 129l126 63 127-63m-243 4 116 53 118-53"/>
+<path fill="none" stroke="#282b43" style="stroke:var(--book-art-background,#282b43)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M136 113l23 13m-16-18 15-42m4 63 23-13m-25 18v5m-73-30 6 3m120-30 7 4"/>
+<path fill="none" stroke="#f8dfad" style="stroke:var(--book-art-foreground,#f8dfad)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M47 99l16-8m173 7 15 6m-190 43 19 9m162-2 17-8"/>
+<ellipse fill="none" stroke="#f39162" style="stroke:var(--book-art-accent,#f39162)" stroke-width="1.1" cx="160" cy="45" rx="9" ry="9"/>
+<path fill="none" stroke="#7062a0" style="stroke:var(--book-art-secondary,#7062a0)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M41 165h28m182 0h27m-206 6h15m141 0h18"/>
+<path fill="#f8dfad" style="fill:var(--book-art-foreground,#f8dfad)" d="M63 60l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<path fill="#f8dfad" style="fill:var(--book-art-foreground,#f8dfad)" d="M260 48l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+</svg>

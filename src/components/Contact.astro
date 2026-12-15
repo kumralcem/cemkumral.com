@@ -1,0 +1,7 @@
+---
+import site from '../data/site.json';
+interface Props { kind: 'personal' | 'company' | 'support'; }
+const { kind } = Astro.props;
+const email = site.contacts[kind];
+---
+<div class="contact-block"><a class="text-link" href={`mailto:${email}`}>{email}</a>{!site.launchChecklist.contactAddressesVerified && <p class="contact-note">Proposed address · delivery has not been verified.</p>}</div>

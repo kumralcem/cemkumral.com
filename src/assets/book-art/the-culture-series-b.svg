@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A multifaceted Mind links three star systems through long looping orbits.">
+<title>The Culture Series — A Mind among worlds</title>
+<rect fill="#e7e5cb" style="fill:var(--book-art-background,#e7e5cb)" x="0" y="0" width="320" height="200"/>
+<g transform="rotate(25 160 100)">
+<ellipse fill="none" stroke="#909ab3" style="stroke:var(--book-art-secondary,#909ab3)" stroke-width="3" cx="160" cy="100" rx="119" ry="56"/>
+</g>
+<g transform="rotate(-25 160 100)">
+<ellipse fill="none" stroke="#909ab3" style="stroke:var(--book-art-secondary,#909ab3)" stroke-width="3" cx="160" cy="100" rx="119" ry="56"/>
+</g>
+<ellipse fill="none" stroke="#909ab3" style="stroke:var(--book-art-secondary,#909ab3)" stroke-width="2" cx="160" cy="100" rx="96" ry="66"/>
+<path fill="#314664" style="fill:var(--book-art-foreground,#314664)" d="M160 49l44 25v52l-44 26-44-26V74Z"/>
+<path fill="#909ab3" style="fill:var(--book-art-secondary,#909ab3)" d="M160 50v47l-43-23Zm44 24v52l-44-29Z"/>
+<path fill="#cc625a" style="fill:var(--book-art-accent,#cc625a)" d="M160 97v55l-44-26Z"/>
+<path fill="none" stroke="#e7e5cb" style="stroke:var(--book-art-background,#e7e5cb)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M160 50v103m-43-79 87 52m0-52-87 52"/>
+<circle fill="#cc625a" style="fill:var(--book-art-accent,#cc625a)" cx="65" cy="107" r="11"/>
+<circle fill="#314664" style="fill:var(--book-art-foreground,#314664)" cx="241" cy="64" r="10"/>
+<circle fill="#314664" style="fill:var(--book-art-foreground,#314664)" cx="258" cy="129" r="10"/>
+<circle fill="#cc625a" style="fill:var(--book-art-accent,#cc625a)" cx="215" cy="148" r="2"/>
+<circle fill="#cc625a" style="fill:var(--book-art-accent,#cc625a)" cx="88" cy="55" r="2"/>
+<circle fill="#cc625a" style="fill:var(--book-art-accent,#cc625a)" cx="94" cy="150" r="2"/>
+<path fill="none" stroke="#314664" style="stroke:var(--book-art-foreground,#314664)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M57 79q29-37 79-42m61 5q40 11 56 33m-206 51q19 24 51 28m119-8q33-13 49-37"/>
+<path fill="none" stroke="#e7e5cb" style="stroke:var(--book-art-background,#e7e5cb)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M128 78l26 16m12 8 26 16m-25 26v-34m3 44 23-11M165 57l30 18m-59-5 18-11"/>
+<path fill="none" stroke="#cc625a" style="stroke:var(--book-art-accent,#cc625a)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M46 107h8m21 0h8m-18-19v8m0 22v8m168-71 8-6m25 81 11 1"/>
+<ellipse fill="none" stroke="#314664" style="stroke:var(--book-art-foreground,#314664)" stroke-width="1" cx="65" cy="107" rx="16" ry="16"/>
+<ellipse fill="none" stroke="#cc625a" style="stroke:var(--book-art-accent,#cc625a)" stroke-width="1" cx="241" cy="64" rx="14" ry="14"/>
+<ellipse fill="none" stroke="#cc625a" style="stroke:var(--book-art-accent,#cc625a)" stroke-width="1" cx="258" cy="129" rx="14" ry="14"/>
+<circle fill="#314664" style="fill:var(--book-art-foreground,#314664)" cx="43" cy="49" r="1.25"/>
+<circle fill="#314664" style="fill:var(--book-art-foreground,#314664)" cx="53" cy="58" r="1.25"/>
+<circle fill="#314664" style="fill:var(--book-art-foreground,#314664)" cx="268" cy="46" r="1.4"/>
+<circle fill="#314664" style="fill:var(--book-art-foreground,#314664)" cx="275" cy="58" r="1.25"/>
+<circle fill="#314664" style="fill:var(--book-art-foreground,#314664)" cx="235" cy="156" r="1.45"/>
+<circle fill="#314664" style="fill:var(--book-art-foreground,#314664)" cx="93" cy="174" r="1.2"/>
+</svg>

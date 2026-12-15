@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A whale’s raised fluke breaks the horizon beside a small copper-colored moon.">
+<title>Moby-Dick — The white fluke</title>
+<rect fill="#e9dbc0" style="fill:var(--book-art-background,#e9dbc0)" x="0" y="0" width="320" height="200"/>
+<circle fill="#c97851" style="fill:var(--book-art-accent,#c97851)" cx="247" cy="60" r="31"/>
+<path fill="none" stroke="#e9dbc0" style="stroke:var(--book-art-background,#e9dbc0)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M224 48h27m-32 7h57m-55 7h45m-37 7h46m-37 8h28"/>
+<path fill="#759aa0" style="fill:var(--book-art-secondary,#759aa0)" d="M0 102c43-11 69 3 101 4 37 1 58-10 92-11 45-2 72 10 127-2v107H0Z"/>
+<path fill="none" stroke="#e9dbc0" style="stroke:var(--book-art-background,#e9dbc0)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M0 114c43-11 69 1 101 2 37 1 58-10 92-11 45-2 72 11 127-2m-320 31q40-10 83 0m145-12q26 6 65-2m27 12q-40 12-78 5m-242 12q30-7 62 0m181 6q39 7 77-2"/>
+<path fill="#284a60" style="fill:var(--book-art-foreground,#284a60)" d="M159 170c-5-23-5-43-24-52-20 3-44-1-62-16-27-20-36-42-42-60 33 21 48 26 75 24 25-1 39 9 55 27 15-18 31-28 57-28 28 0 48-5 73-22-7 25-18 43-44 60-23 15-43 18-64 15-17 10-18 30-24 52Z"/>
+<path fill="#759aa0" style="fill:var(--book-art-secondary,#759aa0)" d="M41 54c30 16 45 18 65 18 25 0 35 9 55 28 16-15 34-27 56-29 27-1 44-6 64-17-12 16-34 24-55 27-34 5-43 15-65 24-20-9-35-19-58-21-21-1-45-15-62-30Z"/>
+<path fill="none" stroke="#e9dbc0" style="stroke:var(--book-art-background,#e9dbc0)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M60 79q40 32 82 31m119-31q-40 32-82 31m-30 9q9 6 11 27m13-27q-7 7-9 15"/>
+<path fill="none" stroke="#c97851" style="stroke:var(--book-art-accent,#c97851)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M110 165q23-5 48 0m3 3q15-2 30-4m-71 14h81m-68 8h51"/>
+<path fill="none" stroke="#e9dbc0" style="stroke:var(--book-art-background,#e9dbc0)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M13 167c26-6 56-2 75 1m129 2q45 3 86-5m-293 24q58-10 97-4m108 5q52-9 102-5"/>
+<circle fill="#284a60" style="fill:var(--book-art-foreground,#284a60)" cx="112" cy="124" r="1.4"/>
+<circle fill="#284a60" style="fill:var(--book-art-foreground,#284a60)" cx="99" cy="129" r="1.2"/>
+<circle fill="#284a60" style="fill:var(--book-art-foreground,#284a60)" cx="214" cy="124" r="1.4"/>
+<circle fill="#284a60" style="fill:var(--book-art-foreground,#284a60)" cx="225" cy="127" r="1.2"/>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "name": "Cem Kumral",
+  "description": "Stories, book reviews, projects, and small curiosities by Cem Kumral.",
+  "biography": "[A short introduction from Cem will go here.]",
+  "company": {
+    "name": "Kumral & Sons LLC",
+    "description": "Kumral & Sons LLC is a Wyoming company owned by Cem Kumral. The company will publish Cem’s apps."
+  },
+  "contacts": {
+    "personal": "cem@cemkumral.com",
+    "company": "company@cemkumral.com",
+    "support": "support@cemkumral.com"
+  },
+  "launchChecklist": {
+    "biographyApproved": false,
+    "companyContentApproved": false,
+    "contactAddressesVerified": false
+  }
+}

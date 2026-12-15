@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Two opposing voices make one word as their waveforms meet.">
+<title>Embassytown — Two voices</title>
+<rect fill="#252940" style="fill:var(--book-art-background,#252940)" x="0" y="0" width="320" height="200"/>
+<path fill="#847199" style="fill:var(--book-art-secondary,#847199)" d="M0 13c44 3 80 6 111 29 15 12 19 25 19 34 0 5 3 9 8 12l11 11q4 6-2 10l-13 4c-8 5 1 15-6 17-1 3 4 9 0 14-3 5-13 7-30 5 1 15 7 28 15 40H0Z"/>
+<path fill="#847199" style="fill:var(--book-art-secondary,#847199)" d="M320 13c-44 3-80 6-111 29-15 12-19 25-19 34 0 5-3 9-8 12l-11 11q-4 6 2 10l13 4c8 5-1 15 6 17 1 3-4 9 0 14 3 5 13 7 30 5-1 15-7 28-15 40h113Z"/>
+<path fill="none" stroke="#252940" style="stroke:var(--book-art-background,#252940)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M10 26c52 3 77 15 101 36m-86-25c38 3 61 13 76 25m-79-11c31 1 52 7 65 15m-35 68c14 19 25 26 44 29m-57-17c13 16 23 23 42 28M310 26c-52 3-77 15-101 36m86-25c-38 3-61 13-76 25m79-11c-31 1-52 7-65 15m35 68c-14 19-25 26-44 29m57-17c-13 16-23 23-42 28"/>
+<path fill="none" stroke="#f9d9ad" style="stroke:var(--book-art-foreground,#f9d9ad)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M70 82q19-10 34-4m-17 8 11 1m152-5q-19-10-34-4m17 8-11 1M111 145q10 3 15-1m83 1q-10 3-15-1"/>
+<path fill="none" stroke="#f9d9ad" style="stroke:var(--book-art-foreground,#f9d9ad)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M19 107h37c8 0 12-10 16-17 5-8 11 34 15 34 4 0 8-17 13-17h35m166 0h-37c-8 0-12-10-16-17-5-8-11 34-15 34-4 0-8-17-13-17h-35"/>
+<path fill="none" stroke="#63d2c3" style="stroke:var(--book-art-accent,#63d2c3)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M120 117c12 3 22 7 30 16m20 0c8-9 18-13 30-16M122 97c16 4 29-5 38-14 10 10 21 18 38 14"/>
+<path fill="#63d2c3" style="fill:var(--book-art-accent,#63d2c3)" d="M160 82c7 10 17 18 27 24-10 6-20 14-27 24-8-10-17-18-27-24 10-6 19-14 27-24Z"/>
+<path fill="#252940" style="fill:var(--book-art-background,#252940)" d="M160 93q7 9 16 13-9 4-16 13-7-9-16-13 9-4 16-13Z"/>
+<circle fill="#f9d9ad" style="fill:var(--book-art-foreground,#f9d9ad)" cx="160" cy="106" r="3"/>
+<circle fill="#63d2c3" style="fill:var(--book-art-accent,#63d2c3)" cx="30" cy="66" r="2"/>
+<circle fill="#63d2c3" style="fill:var(--book-art-accent,#63d2c3)" cx="40" cy="66" r="1.5"/>
+<circle fill="#63d2c3" style="fill:var(--book-art-accent,#63d2c3)" cx="50" cy="66" r="1"/>
+<circle fill="#63d2c3" style="fill:var(--book-art-accent,#63d2c3)" cx="270" cy="66" r="2"/>
+<circle fill="#63d2c3" style="fill:var(--book-art-accent,#63d2c3)" cx="280" cy="66" r="1.5"/>
+<circle fill="#63d2c3" style="fill:var(--book-art-accent,#63d2c3)" cx="290" cy="66" r="1"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A pencil, an eraser and several manuscript pages rest in an open toolbox.">
+<title>On Writing: A Memoir of the Craft — The writer’s toolbox</title>
+<rect fill="#283844" style="fill:var(--book-art-background,#283844)" x="0" y="0" width="320" height="200"/>
+<path fill="none" stroke="#f7deaa" style="stroke:var(--book-art-foreground,#f7deaa)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M132 60V42h56v18"/>
+<rect fill="#7d8975" style="fill:var(--book-art-secondary,#7d8975)" x="52" y="57" width="216" height="105" rx="14"/>
+<rect fill="#283844" style="fill:var(--book-art-background,#283844)" x="63" y="68" width="194" height="74" rx="8"/>
+<g transform="rotate(-10 130 101)">
+<rect fill="#f7deaa" style="fill:var(--book-art-foreground,#f7deaa)" x="85" y="78" width="92" height="55" rx="2"/>
+<path fill="none" stroke="#7d8975" style="stroke:var(--book-art-secondary,#7d8975)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M96 92h62m-62 10h69m-69 10h47"/>
+<path fill="none" stroke="#e17a4b" style="stroke:var(--book-art-accent,#e17a4b)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M126 111l29-10"/>
+</g>
+<g transform="rotate(-26 188 107)">
+<rect fill="#e17a4b" style="fill:var(--book-art-accent,#e17a4b)" x="147" y="103" width="77" height="9" rx="2"/>
+<path fill="#f7deaa" style="fill:var(--book-art-foreground,#f7deaa)" d="M224 103l15 4-15 5Z"/>
+<circle fill="#283844" style="fill:var(--book-art-background,#283844)" cx="236" cy="107" r="1.5"/>
+</g>
+<g transform="rotate(12 222 120)">
+<rect fill="#f7deaa" style="fill:var(--book-art-foreground,#f7deaa)" x="211" y="112" width="29" height="16" rx="3"/>
+<rect fill="#e17a4b" style="fill:var(--book-art-accent,#e17a4b)" x="227" y="112" width="13" height="16" rx="2"/>
+</g>
+<rect fill="#f7deaa" style="fill:var(--book-art-foreground,#f7deaa)" x="140" y="150" width="40" height="14" rx="4"/>
+<rect fill="#283844" style="fill:var(--book-art-background,#283844)" x="151" y="153" width="18" height="4" rx="2"/>
+<path fill="none" stroke="#e17a4b" style="stroke:var(--book-art-accent,#e17a4b)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M70 177h180"/>
+<path fill="none" stroke="#7d8975" style="stroke:var(--book-art-secondary,#7d8975)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M42 174h70m91 0h69m-199 15h175"/>
+<path fill="none" stroke="#283844" style="stroke:var(--book-art-background,#283844)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M58 133v13q2 10 13 10m190-20v9q-2 9-11 9m-170-91h46m69 0h45"/>
+<g transform="rotate(-10 130 101)">
+<path fill="none" stroke="#283844" style="stroke:var(--book-art-background,#283844)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M91 84h79m-79 38h75m-75 4h63"/>
+<path fill="none" stroke="#e17a4b" style="stroke:var(--book-art-accent,#e17a4b)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M107 106l4 5 11-7m37-13 4 6 4-4"/>
+</g>
+<g transform="rotate(-26 188 107)">
+<path fill="none" stroke="#f7deaa" style="stroke:var(--book-art-foreground,#f7deaa)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M153 106h66m-55-2v7m58-5v4"/>
+</g>
+<path fill="none" stroke="#7d8975" style="stroke:var(--book-art-secondary,#7d8975)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M73 118q13 10 28 5m115-39 32-11"/>
+<circle fill="#e17a4b" style="fill:var(--book-art-accent,#e17a4b)" cx="43" cy="54" r="1.5"/>
+<circle fill="#e17a4b" style="fill:var(--book-art-accent,#e17a4b)" cx="39" cy="66" r="1.2"/>
+<circle fill="#e17a4b" style="fill:var(--book-art-accent,#e17a4b)" cx="279" cy="83" r="1.5"/>
+<circle fill="#e17a4b" style="fill:var(--book-art-accent,#e17a4b)" cx="285" cy="107" r="1.2"/>
+</svg>

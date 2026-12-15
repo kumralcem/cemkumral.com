@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A battered mining craft closes on a fractured asteroid under thrust.">
+<title>Theft of Fire — The mining ship</title>
+<rect fill="#202c41" style="fill:var(--book-art-background,#202c41)" x="0" y="0" width="320" height="200"/>
+<path fill="#737b99" style="fill:var(--book-art-secondary,#737b99)" d="M201 40c14-9 22-12 39-12 12 0 20 6 34 9 10 3 14 16 20 23 8 9 6 21 2 31-4 13-3 26-13 34-10 9-24 12-37 10-17-2-27 2-39-8-8-7-14-17-22-25-8-9-2-25 1-34 4-12 5-22 15-28Z"/>
+<path fill="#ebd49e" style="fill:var(--book-art-foreground,#ebd49e)" d="M201 42c15-11 30-14 40-12 5 7 7 14 3 22-6 11-23 12-28 21-7 9-16 19-30 22-2-11-1-18 4-26 5-12 3-20 11-27Z"/>
+<path fill="#202c41" style="fill:var(--book-art-background,#202c41)" d="M243 52c11-8 22-11 35-14 5 5 7 15 15 23l1 10c-9-7-20-11-28-6-9 5-12 15-23 22-7 4-17 5-22 11l-12 3c2-10 5-23 10-28 9-8 18-9 24-21Z"/>
+<path fill="none" stroke="#f88561" style="stroke:var(--book-art-accent,#f88561)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M236 33q11 14 7 21c-4 7-20 10-25 18-7 11 2 22 10 28l13 10q10 8 14 21"/>
+<path fill="none" stroke="#202c41" style="stroke:var(--book-art-background,#202c41)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M201 49q10-9 24-11m-27 19q10-7 20-9m-27 23 11-7m80 24q7 3 10 10m-10 13q-5 8-18 10m-47-11 5 10"/>
+<path fill="none" stroke="#ebd49e" style="stroke:var(--book-art-foreground,#ebd49e)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M260 80q8-6 17-3m-26 10q11-8 21-7m-24 25 10-5m-28 16 7 6"/>
+<g transform="rotate(-27 119 135)">
+<path fill="#ebd49e" style="fill:var(--book-art-foreground,#ebd49e)" d="M80 118h58q17 5 26 17-11 12-26 17H80q-5-17 0-34Z"/>
+<rect fill="#737b99" style="fill:var(--book-art-secondary,#737b99)" x="104" y="118" width="32" height="34" rx="4"/>
+<path fill="#202c41" style="fill:var(--book-art-background,#202c41)" d="M141 125q9 4 15 10l-15 10q-8-12 0-20Z"/>
+<path fill="none" stroke="#202c41" style="stroke:var(--book-art-background,#202c41)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M85 124h15m-16 22h16m15-22h16m-16 22h16m-18-11h17"/>
+<path fill="#f88561" style="fill:var(--book-art-accent,#f88561)" d="M80 125c-11 6-23 6-38 10 16 4 26 4 38 10Z"/>
+<path fill="none" stroke="#ebd49e" style="stroke:var(--book-art-foreground,#ebd49e)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M34 135h-9m21-8 13-2m-13 18 13 2"/>
+</g>
+<path fill="none" stroke="#737b99" style="stroke:var(--book-art-secondary,#737b99)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M7 175q42-9 77-25m164 14q34-15 59-39"/>
+<path fill="#ebd49e" style="fill:var(--book-art-foreground,#ebd49e)" d="M84 42l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+<path fill="#f88561" style="fill:var(--book-art-accent,#f88561)" d="M268 148l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<circle fill="#ebd49e" style="fill:var(--book-art-foreground,#ebd49e)" cx="33" cy="52" r="1.35"/>
+<circle fill="#ebd49e" style="fill:var(--book-art-foreground,#ebd49e)" cx="59" cy="75" r="1.25"/>
+<circle fill="#ebd49e" style="fill:var(--book-art-foreground,#ebd49e)" cx="103" cy="43" r="1.2"/>
+<circle fill="#ebd49e" style="fill:var(--book-art-foreground,#ebd49e)" cx="250" cy="168" r="1.2"/>
+<circle fill="#ebd49e" style="fill:var(--book-art-foreground,#ebd49e)" cx="285" cy="151" r="1.45"/>
+<circle fill="#ebd49e" style="fill:var(--book-art-foreground,#ebd49e)" cx="180" cy="174" r="1.25"/>
+</svg>

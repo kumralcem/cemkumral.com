@@ -1,0 +1,18 @@
+---
+const username = import.meta.env.PUBLIC_BUTTONDOWN_USERNAME?.trim();
+if (username && !/^[\w-]+$/.test(username)) throw new Error('Expected a Buttondown username, without the URL.');
+---
+{username && <section class="newsletter">
+  <label for="email">Email me new stories, articles and book reviews.</label>
+  <form action={`https://buttondown.com/api/emails/embed-subscribe/${username}`} method="post">
+    <input id="email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+    <input type="hidden" name="embed" value="1" />
+    <button class="button-primary" type="submit">Subscribe</button>
+  </form>
+</section>}
+<style>
+  .newsletter { margin-top: 64px; padding-top: 40px; border-top: 1px solid var(--line); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; }
+  label { font: 1.4rem/1.35 var(--serif); }
+  form { display:flex; gap:8px; max-width:100%; }
+  input { font: inherit; background: transparent; color: inherit; border: 1px solid var(--muted); border-radius: 4px; padding: 10px 12px; min-width: 0; width: 240px; }
+</style>

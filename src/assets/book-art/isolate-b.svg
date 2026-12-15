@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A single lit chair faces a semicircle of parliamentary seats.">
+<title>Isolate — A seat apart</title>
+<rect fill="#ead7aa" style="fill:var(--book-art-background,#ead7aa)" x="0" y="0" width="320" height="200"/>
+<path fill="#9a9690" style="fill:var(--book-art-secondary,#9a9690)" d="M32 41h256v120H32Z"/>
+<path fill="none" stroke="#ead7aa" style="stroke:var(--book-art-background,#ead7aa)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M45 49h230v104H45Z"/>
+<g transform="rotate(-70 160 130)">
+<rect fill="#283f52" style="fill:var(--book-art-foreground,#283f52)" x="153" y="56" width="14" height="21" rx="4"/>
+<rect fill="#ead7aa" style="fill:var(--book-art-background,#ead7aa)" x="155" y="68" width="10" height="4" rx="1"/>
+</g>
+<g transform="rotate(-46 160 130)">
+<rect fill="#283f52" style="fill:var(--book-art-foreground,#283f52)" x="153" y="56" width="14" height="21" rx="4"/>
+<rect fill="#ead7aa" style="fill:var(--book-art-background,#ead7aa)" x="155" y="68" width="10" height="4" rx="1"/>
+</g>
+<g transform="rotate(-23 160 130)">
+<rect fill="#283f52" style="fill:var(--book-art-foreground,#283f52)" x="153" y="56" width="14" height="21" rx="4"/>
+<rect fill="#ead7aa" style="fill:var(--book-art-background,#ead7aa)" x="155" y="68" width="10" height="4" rx="1"/>
+</g>
+<g transform="rotate(0 160 130)">
+<rect fill="#283f52" style="fill:var(--book-art-foreground,#283f52)" x="153" y="56" width="14" height="21" rx="4"/>
+<rect fill="#ead7aa" style="fill:var(--book-art-background,#ead7aa)" x="155" y="68" width="10" height="4" rx="1"/>
+</g>
+<g transform="rotate(23 160 130)">
+<rect fill="#283f52" style="fill:var(--book-art-foreground,#283f52)" x="153" y="56" width="14" height="21" rx="4"/>
+<rect fill="#ead7aa" style="fill:var(--book-art-background,#ead7aa)" x="155" y="68" width="10" height="4" rx="1"/>
+</g>
+<g transform="rotate(46 160 130)">
+<rect fill="#283f52" style="fill:var(--book-art-foreground,#283f52)" x="153" y="56" width="14" height="21" rx="4"/>
+<rect fill="#ead7aa" style="fill:var(--book-art-background,#ead7aa)" x="155" y="68" width="10" height="4" rx="1"/>
+</g>
+<g transform="rotate(70 160 130)">
+<rect fill="#283f52" style="fill:var(--book-art-foreground,#283f52)" x="153" y="56" width="14" height="21" rx="4"/>
+<rect fill="#ead7aa" style="fill:var(--book-art-background,#ead7aa)" x="155" y="68" width="10" height="4" rx="1"/>
+</g>
+<ellipse fill="none" stroke="#283f52" style="stroke:var(--book-art-foreground,#283f52)" stroke-width="2" cx="160" cy="130" rx="49" ry="21"/>
+<rect fill="#ca6845" style="fill:var(--book-art-accent,#ca6845)" x="150" y="112" width="20" height="15" rx="4"/>
+<rect fill="#ca6845" style="fill:var(--book-art-accent,#ca6845)" x="147" y="126" width="26" height="9" rx="3"/>
+<path fill="none" stroke="#283f52" style="stroke:var(--book-art-foreground,#283f52)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M151 134v11m18-11v11"/>
+<circle fill="#ead7aa" style="fill:var(--book-art-background,#ead7aa)" cx="160" cy="119" r="2.5"/>
+<path fill="none" stroke="#ca6845" style="stroke:var(--book-art-accent,#ca6845)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M151 101h18"/>
+<path fill="none" stroke="#283f52" style="stroke:var(--book-art-foreground,#283f52)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M55 68q18-12 56-15m154 15q-18-12-56-15m-152 86q24 11 61 10m145-10q-24 11-61 10"/>
+<path fill="none" stroke="#ead7aa" style="stroke:var(--book-art-background,#ead7aa)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M59 75q17-12 33-14m169 14q-17-12-33-14m-154 71q12 4 29 6m143-6q-12 4-29 6"/>
+<path fill="none" stroke="#ca6845" style="stroke:var(--book-art-accent,#ca6845)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M110 129a50 27 0 0 1 100 0m-91 13a49 23 0 0 0 82 0"/>
+<path fill="none" stroke="#283f52" style="stroke:var(--book-art-foreground,#283f52)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M146 155h28m-27-19v6m27-6v6"/>
+<circle fill="#ca6845" style="fill:var(--book-art-accent,#ca6845)" cx="56" cy="98" r="2"/>
+<circle fill="#ca6845" style="fill:var(--book-art-accent,#ca6845)" cx="264" cy="98" r="2"/>
+<circle fill="#ca6845" style="fill:var(--book-art-accent,#ca6845)" cx="160" cy="44" r="2.2"/>
+</svg>

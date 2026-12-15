@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A many-sided board looks like a city encircled by smaller pieces.">
+<title>The Player of Games — An empire on the board</title>
+<rect fill="#ecd2a5" style="fill:var(--book-art-background,#ecd2a5)" x="0" y="0" width="320" height="200"/>
+<ellipse fill="none" stroke="#a88990" style="stroke:var(--book-art-secondary,#a88990)" stroke-width="2.5" cx="160" cy="102" rx="125" ry="73"/>
+<ellipse fill="none" stroke="#3e455f" style="stroke:var(--book-art-foreground,#3e455f)" stroke-width="1.05" cx="160" cy="102" rx="116" ry="67"/>
+<ellipse fill="none" stroke="#cc6d4d" style="stroke:var(--book-art-accent,#cc6d4d)" stroke-width="1.15" cx="160" cy="102" rx="133" ry="79"/>
+<path fill="#a88990" style="fill:var(--book-art-secondary,#a88990)" d="M85 69q17-7 35-28 39 6 80 0 13 16 35 28v66q-17 7-35 29-38-6-80 0-15-18-35-29Z"/>
+<path fill="none" stroke="#ecd2a5" style="stroke:var(--book-art-background,#ecd2a5)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M93 74q17-10 30-25 37 5 74 0 13 14 30 25v56q-17 10-30 26-37-5-74 0-13-15-30-26Z"/>
+<path fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" d="M104 83l18-14h76l18 14v38l-18 14h-76l-18-14Z"/>
+<path fill="none" stroke="#a88990" style="stroke:var(--book-art-secondary,#a88990)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M113 88h94m-94 14h94m-94 14h94m-78-41v54m15-58v62m16-62v62m16-62v62m15-58v54"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="74" cy="99" r="9"/>
+<ellipse fill="none" stroke="#cc6d4d" style="stroke:var(--book-art-accent,#cc6d4d)" stroke-width="1.15" cx="74" cy="99" rx="5.31" ry="5.31"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="246" cy="103" r="9"/>
+<ellipse fill="none" stroke="#cc6d4d" style="stroke:var(--book-art-accent,#cc6d4d)" stroke-width="1.15" cx="246" cy="103" rx="5.31" ry="5.31"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="160" cy="36" r="8"/>
+<ellipse fill="none" stroke="#cc6d4d" style="stroke:var(--book-art-accent,#cc6d4d)" stroke-width="1.15" cx="160" cy="36" rx="4.72" ry="4.72"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="160" cy="167" r="8"/>
+<ellipse fill="none" stroke="#cc6d4d" style="stroke:var(--book-art-accent,#cc6d4d)" stroke-width="1.15" cx="160" cy="167" rx="4.72" ry="4.72"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="106" cy="58" r="5"/>
+<ellipse fill="none" stroke="#ecd2a5" style="stroke:var(--book-art-background,#ecd2a5)" stroke-width="1.15" cx="106" cy="58" rx="2.9499999999999997" ry="2.9499999999999997"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="214" cy="58" r="5"/>
+<ellipse fill="none" stroke="#ecd2a5" style="stroke:var(--book-art-background,#ecd2a5)" stroke-width="1.15" cx="214" cy="58" rx="2.9499999999999997" ry="2.9499999999999997"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="106" cy="147" r="5"/>
+<ellipse fill="none" stroke="#ecd2a5" style="stroke:var(--book-art-background,#ecd2a5)" stroke-width="1.15" cx="106" cy="147" rx="2.9499999999999997" ry="2.9499999999999997"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="214" cy="147" r="5"/>
+<ellipse fill="none" stroke="#ecd2a5" style="stroke:var(--book-art-background,#ecd2a5)" stroke-width="1.15" cx="214" cy="147" rx="2.9499999999999997" ry="2.9499999999999997"/>
+<path fill="#cc6d4d" style="fill:var(--book-art-accent,#cc6d4d)" d="M150 117q3-12 6-19l-7-7 11-12 11 12-7 7q3 7 6 19Z"/>
+<path fill="none" stroke="#ecd2a5" style="stroke:var(--book-art-background,#ecd2a5)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M155 114h10m-8-22 3-4 3 4"/>
+<path fill="none" stroke="#cc6d4d" style="stroke:var(--book-art-accent,#cc6d4d)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M38 102h20m204 0h20M160 17v7m0 156v7"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="41" cy="78" r="1.3"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="279" cy="78" r="1.3"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="41" cy="125" r="1.3"/>
+<circle fill="#3e455f" style="fill:var(--book-art-foreground,#3e455f)" cx="279" cy="125" r="1.3"/>
+</svg>

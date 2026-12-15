@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A filmstrip crosses a set of hand-cut panels, turning shared material into new work.">
+<title>Textual Poachers — The borrowed frame</title>
+<rect fill="#f2deb9" style="fill:var(--book-art-background,#f2deb9)" x="0" y="0" width="320" height="200"/>
+<path fill="#8b83a8" style="fill:var(--book-art-secondary,#8b83a8)" d="M33 31q52 0 113 7l1 73-114-7Zm145 1 102-11 6 67-107 12ZM40 126l99-14 11 64-111 5Zm139-12 106 5-4 55-104 4Z"/>
+<path fill="#f2deb9" style="fill:var(--book-art-background,#f2deb9)" d="M41 40q53 0 98 6v58l-99-8Zm146 0 86-10 5 49-91 12ZM48 131l84-11 9 47-95 8Zm139-9 90 4-3 41-89 3Z"/>
+<path fill="#e67859" style="fill:var(--book-art-accent,#e67859)" d="M48 84c20-18 51-7 80-29-4 24-21 36-51 37Zm144-18c13-2 25-17 42-22 22-7 22 6 40 12-34 2-45 23-82 22ZM56 147c16 0 33-16 52-12 11 3 13 8 21 6-9 14-18 14-28 11-20-8-29 7-44 7Zm138 12q24-32 68-20-25 12-40 24Z"/>
+<path fill="none" stroke="#354d61" style="stroke:var(--book-art-foreground,#354d61)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M56 81q12-7 23-5m120-8q17-13 29-16m-164 97q19-9 32-8m106 15 25-11"/>
+<g transform="rotate(-22 160 105)">
+<rect fill="#354d61" style="fill:var(--book-art-foreground,#354d61)" x="12" y="86" width="296" height="36" rx="4"/>
+<path fill="none" stroke="#f2deb9" style="stroke:var(--book-art-background,#f2deb9)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M18 91h284m-284 26h284"/>
+<rect fill="#8b83a8" style="fill:var(--book-art-secondary,#8b83a8)" x="25" y="96" width="36" height="16" rx="2"/>
+<path fill="none" stroke="#f2deb9" style="stroke:var(--book-art-background,#f2deb9)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M29 107q9-12 25-5"/>
+<rect fill="#e67859" style="fill:var(--book-art-accent,#e67859)" x="71" y="96" width="36" height="16" rx="2"/>
+<path fill="none" stroke="#f2deb9" style="stroke:var(--book-art-background,#f2deb9)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M75 107q9-12 25-5"/>
+<rect fill="#8b83a8" style="fill:var(--book-art-secondary,#8b83a8)" x="117" y="96" width="36" height="16" rx="2"/>
+<path fill="none" stroke="#f2deb9" style="stroke:var(--book-art-background,#f2deb9)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M121 107q9-12 25-5"/>
+<rect fill="#e67859" style="fill:var(--book-art-accent,#e67859)" x="163" y="96" width="36" height="16" rx="2"/>
+<path fill="none" stroke="#f2deb9" style="stroke:var(--book-art-background,#f2deb9)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M167 107q9-12 25-5"/>
+<rect fill="#8b83a8" style="fill:var(--book-art-secondary,#8b83a8)" x="209" y="96" width="36" height="16" rx="2"/>
+<path fill="none" stroke="#f2deb9" style="stroke:var(--book-art-background,#f2deb9)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M213 107q9-12 25-5"/>
+<rect fill="#e67859" style="fill:var(--book-art-accent,#e67859)" x="255" y="96" width="36" height="16" rx="2"/>
+<path fill="none" stroke="#f2deb9" style="stroke:var(--book-art-background,#f2deb9)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M259 107q9-12 25-5"/>
+</g>
+<path fill="none" stroke="#354d61" style="stroke:var(--book-art-foreground,#354d61)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M26 14h55m155 175h59m-265 0h71m135-176h39"/>
+<circle fill="#e67859" style="fill:var(--book-art-accent,#e67859)" cx="105" cy="18" r="1.8"/>
+<circle fill="#e67859" style="fill:var(--book-art-accent,#e67859)" cx="215" cy="185" r="1.8"/>
+<circle fill="#e67859" style="fill:var(--book-art-accent,#e67859)" cx="27" cy="77" r="1.5"/>
+<circle fill="#e67859" style="fill:var(--book-art-accent,#e67859)" cx="290" cy="128" r="1.5"/>
+</svg>

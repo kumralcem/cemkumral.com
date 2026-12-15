@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="An open book grows an alien branch while two word balloons converge at the crown.">
+<title>Embassytown — The living simile</title>
+<rect fill="#f4d7ae" style="fill:var(--book-art-background,#f4d7ae)" x="0" y="0" width="320" height="200"/>
+<path fill="#9b76a0" style="fill:var(--book-art-secondary,#9b76a0)" d="M0 156l160 20 160-20v44H0Z"/>
+<path fill="#394657" style="fill:var(--book-art-foreground,#394657)" d="M64 132q53-16 96 16 43-32 96-16v31q-52-10-96 15-44-25-96-15Z"/>
+<path fill="none" stroke="#f4d7ae" style="stroke:var(--book-art-background,#f4d7ae)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M75 141q46-11 76 13m-76-5q46-7 76 14m94-22q-46-11-76 13m76-5q-46-7-76 14"/>
+<path fill="none" stroke="#d36550" style="stroke:var(--book-art-accent,#d36550)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M160 151v-35l-29-31m29 37 29-29m-29 22V69"/>
+<path fill="#9b76a0" style="fill:var(--book-art-secondary,#9b76a0)" d="M73 60q0-22 35-22t35 22q0 15-25 20l9 13-31-13Q73 77 73 60Zm174 0q0-22-35-22t-35 22q0 15 25 20l-9 13 31-13q23-3 23-20Z"/>
+<path fill="none" stroke="#f4d7ae" style="stroke:var(--book-art-background,#f4d7ae)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M93 60h28m78 0h28"/>
+<circle fill="#d36550" style="fill:var(--book-art-accent,#d36550)" cx="160" cy="66" r="10"/>
+<circle fill="#394657" style="fill:var(--book-art-foreground,#394657)" cx="160" cy="66" r="3"/>
+<path fill="none" stroke="#f4d7ae" style="stroke:var(--book-art-background,#f4d7ae)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M70 160q40-6 83 12m96-12q-40-6-83 12m-6-22v23"/>
+<path fill="none" stroke="#394657" style="stroke:var(--book-art-foreground,#394657)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M119 87q-12 16 8 33m12-19q-9 13 9 26m54-37q8 18-13 33m-17-24q9-14 22-17"/>
+<path fill="#d36550" style="fill:var(--book-art-accent,#d36550)" d="M132 112q-12-17-25-12 5 14 25 12Zm57 1q16-17 34-11-17 15-34 11Z"/>
+<path fill="none" stroke="#d36550" style="stroke:var(--book-art-accent,#d36550)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M119 31c13 2 24 10 28 18m27 0c4-8 15-16 28-18"/>
+<ellipse fill="none" stroke="#d36550" style="stroke:var(--book-art-accent,#d36550)" stroke-width="1.05" cx="160" cy="66" rx="15" ry="15"/>
+<circle fill="#394657" style="fill:var(--book-art-foreground,#394657)" cx="53" cy="75" r="1.3"/>
+<circle fill="#394657" style="fill:var(--book-art-foreground,#394657)" cx="267" cy="75" r="1.3"/>
+<circle fill="#394657" style="fill:var(--book-art-foreground,#394657)" cx="92" cy="104" r="1.8"/>
+<circle fill="#394657" style="fill:var(--book-art-foreground,#394657)" cx="232" cy="108" r="1.7"/>
+<circle fill="#394657" style="fill:var(--book-art-foreground,#394657)" cx="132" cy="34" r="1.2"/>
+<circle fill="#394657" style="fill:var(--book-art-foreground,#394657)" cx="190" cy="34" r="1.2"/>
+</svg>

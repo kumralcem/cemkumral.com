@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Two discs hold an impossible gap between them on a survey grid.">
+<title>Roadside Picnic — The Empty</title>
+<rect fill="#e2d9b5" style="fill:var(--book-art-background,#e2d9b5)" x="0" y="0" width="320" height="200"/>
+<rect fill="#94a47b" style="fill:var(--book-art-secondary,#94a47b)" x="36" y="32" width="248" height="136"/>
+<path fill="none" stroke="#e2d9b5" style="stroke:var(--book-art-background,#e2d9b5)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M36 66h248M36 100h248M36 134h248M77 32v136m42-136v136m41-136v136m41-136v136m42-136v136"/>
+<g transform="rotate(-20 160 100)">
+<path fill="#3b5144" style="fill:var(--book-art-foreground,#3b5144)" d="M102 119q58 23 116 0v15q-58 24-116 0Z"/>
+<ellipse fill="#cb7044" style="fill:var(--book-art-accent,#cb7044)" cx="160" cy="119" rx="58" ry="17"/>
+<ellipse fill="#3b5144" style="fill:var(--book-art-foreground,#3b5144)" cx="160" cy="119" rx="45" ry="9"/>
+<path fill="#3b5144" style="fill:var(--book-art-foreground,#3b5144)" d="M102 63q58-23 116 0v17q-58 23-116 0Z"/>
+<ellipse fill="#e2d9b5" style="fill:var(--book-art-background,#e2d9b5)" cx="160" cy="64" rx="58" ry="17"/>
+<ellipse fill="#3b5144" style="fill:var(--book-art-foreground,#3b5144)" cx="160" cy="64" rx="39" ry="8"/>
+<path fill="none" stroke="#cb7044" style="stroke:var(--book-art-accent,#cb7044)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M122 88v18m38-16v17m38-20v17"/>
+</g>
+<path fill="none" stroke="#3b5144" style="stroke:var(--book-art-foreground,#3b5144)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M52 55V44h14m202 11V44h-14M52 146v11h14m202-11v11h-14"/>
+<g transform="rotate(-20 160 100)">
+<path fill="none" stroke="#e2d9b5" style="stroke:var(--book-art-background,#e2d9b5)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M108 126q51 20 104 1m-102 3q49 16 100 0m-99-54q49 17 98 0"/>
+<path fill="none" stroke="#3b5144" style="stroke:var(--book-art-foreground,#3b5144)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M108 69c12-9 25-14 46-15m18 0q25 4 42 12m-93 58q40 8 76-2"/>
+<path fill="none" stroke="#cb7044" style="stroke:var(--book-art-accent,#cb7044)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M111 83v18m100-18v18m-75-14v14m48-14v14"/>
+</g>
+<path fill="none" stroke="#3b5144" style="stroke:var(--book-art-foreground,#3b5144)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M46 29h36m157 0h36M46 172h36m157 0h36"/>
+<circle fill="#cb7044" style="fill:var(--book-art-accent,#cb7044)" cx="83" cy="46" r="1.8"/>
+<circle fill="#cb7044" style="fill:var(--book-art-accent,#cb7044)" cx="241" cy="48" r="1.8"/>
+<circle fill="#cb7044" style="fill:var(--book-art-accent,#cb7044)" cx="86" cy="153" r="1.7"/>
+<circle fill="#cb7044" style="fill:var(--book-art-accent,#cb7044)" cx="239" cy="152" r="1.6"/>
+</svg>

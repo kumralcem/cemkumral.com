@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="The profile of a young apprentice sits inside the silhouette of a watchful hound.">
+<title>Assassin's Apprentice — Fitz and the hound</title>
+<rect fill="#202c3e" style="fill:var(--book-art-background,#202c3e)" x="0" y="0" width="320" height="200"/>
+<circle fill="#836185" style="fill:var(--book-art-secondary,#836185)" cx="149" cy="95" r="70"/>
+<ellipse fill="none" stroke="#df755a" style="stroke:var(--book-art-accent,#df755a)" stroke-width="1.05" cx="149" cy="95" rx="76" ry="76"/>
+<path fill="none" stroke="#f4d5ab" style="stroke:var(--book-art-foreground,#f4d5ab)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M52 111a100 100 0 0 1 83-88m63 7a81 81 0 0 1 15 13"/>
+<path fill="#f4d5ab" style="fill:var(--book-art-foreground,#f4d5ab)" d="M52 187c8-30 22-55 42-77 11-11 14-32 20-46 4-11 14-22 21-28 6 12 15 20 24 26 22 2 39 11 48 22 16 13 33 13 51 23-2 11-8 21-17 27-12 8-27 8-41 5-4 22-12 36-24 48Z"/>
+<path fill="#836185" style="fill:var(--book-art-secondary,#836185)" d="M133 44c-13 17-14 35-10 51 5-13 12-20 26-29-7-6-13-14-16-22Zm61 76c24 10 46 6 62-8-3 13-10 21-18 24-15 8-27 5-38 3-2 12-7 25-10 30-11-8-13-32 4-49Z"/>
+<path fill="#202c3e" style="fill:var(--book-art-background,#202c3e)" d="M72 187c9-17 26-31 51-40 14-4 23-16 18-25-5-7-9-11-10-22-2-12 4-24 14-29 11-6 23 0 28 8 5 7 3 13 6 19l8 10c2 4-3 6-10 7l-1 10c-1 8-8 10-16 10l2 9c19 10 42 25 55 43Z"/>
+<path fill="#836185" style="fill:var(--book-art-secondary,#836185)" d="M74 187c12-16 36-28 56-36 8-3 15-9 17-15l9 8c-9 14-25 30-43 43Z"/>
+<path fill="none" stroke="#df755a" style="stroke:var(--book-art-accent,#df755a)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M142 101c-2-14 4-23 14-26m19 25 3 2m-17 33c-5 0-9-1-11-4m-13 20c-10 8-32 16-43 26"/>
+<path fill="none" stroke="#202c3e" style="stroke:var(--book-art-background,#202c3e)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M192 100q10-6 21 0m26 14 14-5"/>
+<circle fill="#df755a" style="fill:var(--book-art-accent,#df755a)" cx="205" cy="100" r="2.5"/>
+<path fill="none" stroke="#836185" style="stroke:var(--book-art-secondary,#836185)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M218 110l18 3m-19 1 12 4m-18-1 14 5m-33-33c-13-12-22-17-34-18"/>
+<path fill="none" stroke="#df755a" style="stroke:var(--book-art-accent,#df755a)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M38 187h237"/>
+<circle fill="#f4d5ab" style="fill:var(--book-art-foreground,#f4d5ab)" cx="32" cy="70" r="1.5"/>
+<circle fill="#f4d5ab" style="fill:var(--book-art-foreground,#f4d5ab)" cx="51" cy="51" r="1"/>
+<circle fill="#f4d5ab" style="fill:var(--book-art-foreground,#f4d5ab)" cx="270" cy="63" r="1.4"/>
+<circle fill="#f4d5ab" style="fill:var(--book-art-foreground,#f4d5ab)" cx="282" cy="105" r="1"/>
+</svg>

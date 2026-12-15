@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A serpent coils around a seven-spoked wheel.">
+<title>The Wheel of Time — The turning wheel</title>
+<rect fill="#25344c" style="fill:var(--book-art-background,#25344c)" x="0" y="0" width="320" height="200"/>
+<ellipse fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.4" cx="160" cy="100" rx="132" ry="73"/>
+<ellipse fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.05" cx="160" cy="100" rx="123" ry="65"/>
+<ellipse fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.1" cx="160" cy="100" rx="108" ry="52"/>
+<circle fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" cx="160" cy="100" r="57"/>
+<circle fill="#25344c" style="fill:var(--book-art-background,#25344c)" cx="160" cy="100" r="49"/>
+<ellipse fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.3" cx="160" cy="100" rx="53" ry="53"/>
+<g transform="rotate(0 160 100)">
+<path fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" d="M153 100c2-18 4-30 1-51h12c-3 21-1 33 1 51Z"/>
+<path fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M160 55v34"/>
+</g>
+<g transform="rotate(51.4 160 100)">
+<path fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" d="M153 100c2-18 4-30 1-51h12c-3 21-1 33 1 51Z"/>
+<path fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M160 55v34"/>
+</g>
+<g transform="rotate(102.9 160 100)">
+<path fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" d="M153 100c2-18 4-30 1-51h12c-3 21-1 33 1 51Z"/>
+<path fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M160 55v34"/>
+</g>
+<g transform="rotate(154.3 160 100)">
+<path fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" d="M153 100c2-18 4-30 1-51h12c-3 21-1 33 1 51Z"/>
+<path fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M160 55v34"/>
+</g>
+<g transform="rotate(205.7 160 100)">
+<path fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" d="M153 100c2-18 4-30 1-51h12c-3 21-1 33 1 51Z"/>
+<path fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M160 55v34"/>
+</g>
+<g transform="rotate(257.1 160 100)">
+<path fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" d="M153 100c2-18 4-30 1-51h12c-3 21-1 33 1 51Z"/>
+<path fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M160 55v34"/>
+</g>
+<g transform="rotate(308.6 160 100)">
+<path fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" d="M153 100c2-18 4-30 1-51h12c-3 21-1 33 1 51Z"/>
+<path fill="none" stroke="#707897" style="stroke:var(--book-art-secondary,#707897)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M160 55v34"/>
+</g>
+<circle fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" cx="160" cy="100" r="14"/>
+<circle fill="#707897" style="fill:var(--book-art-secondary,#707897)" cx="160" cy="100" r="8"/>
+<circle fill="#25344c" style="fill:var(--book-art-background,#25344c)" cx="160" cy="100" r="3"/>
+<path fill="none" stroke="#de855c" style="stroke:var(--book-art-accent,#de855c)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M168 24a76 76 0 1 0 37 13"/>
+<path fill="none" stroke="#f7e1b3" style="stroke:var(--book-art-foreground,#f7e1b3)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M169 23a75 75 0 0 0-79 44m1 63a75 75 0 0 0 63 46m50-14a75 75 0 0 0 28-39"/>
+<path fill="#de855c" style="fill:var(--book-art-accent,#de855c)" d="M178 20c15-6 26 6 35 13l-11 9-7-7-12-4Z"/>
+<path fill="#25344c" style="fill:var(--book-art-background,#25344c)" d="M202 35l11-2-7 5Z"/>
+<circle fill="#25344c" style="fill:var(--book-art-background,#25344c)" cx="201" cy="30" r="1.75"/>
+<path fill="none" stroke="#25344c" style="stroke:var(--book-art-background,#25344c)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M104 48l5 3m-13 8 6 3m-13 10 7 2m-11 11 7 1m-9 14h7m-5 16 7-1m-1 14 6-3m1 14 6-4m3 14 5-5m5 14 4-6m5 12 4-6m8 12 2-7m12 10 1-7m13 7v-7m13 5-1-7m15 2-3-6m15-1-4-5m14-4-5-5m14-7-6-4m14-9-7-2m10-12-7-1m9-14h-7m5-14-8 2m3-16-6 4m0-16-6 4"/>
+<path fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" d="M43 94l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+<path fill="#f7e1b3" style="fill:var(--book-art-foreground,#f7e1b3)" d="M277 94l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+<circle fill="#de855c" style="fill:var(--book-art-accent,#de855c)" cx="61" cy="63" r="1.3"/>
+<circle fill="#de855c" style="fill:var(--book-art-accent,#de855c)" cx="260" cy="64" r="1.3"/>
+<circle fill="#de855c" style="fill:var(--book-art-accent,#de855c)" cx="64" cy="141" r="1.2"/>
+<circle fill="#de855c" style="fill:var(--book-art-accent,#de855c)" cx="254" cy="143" r="1.2"/>
+</svg>

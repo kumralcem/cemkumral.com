@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A tennis ball interrupts the hub of a film reel above a court stripe.">
+<title>Infinite Jest — The Entertainment</title>
+<rect fill="#252a4b" style="fill:var(--book-art-background,#252a4b)" x="0" y="0" width="320" height="200"/>
+<path fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" d="M0 140h320v60H0Z"/>
+<path fill="none" stroke="#f5ebb2" style="stroke:var(--book-art-foreground,#f5ebb2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M0 172h320m-160-33v61M68 140l-31 60m215-60 31 60"/>
+<circle fill="#f5ebb2" style="fill:var(--book-art-foreground,#f5ebb2)" cx="160" cy="91" r="62"/>
+<circle fill="#252a4b" style="fill:var(--book-art-background,#252a4b)" cx="160" cy="91" r="54"/>
+<g transform="rotate(0 160 91)">
+<ellipse fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" cx="160" cy="52" rx="12" ry="10"/>
+</g>
+<g transform="rotate(72 160 91)">
+<ellipse fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" cx="160" cy="52" rx="12" ry="10"/>
+</g>
+<g transform="rotate(144 160 91)">
+<ellipse fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" cx="160" cy="52" rx="12" ry="10"/>
+</g>
+<g transform="rotate(216 160 91)">
+<ellipse fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" cx="160" cy="52" rx="12" ry="10"/>
+</g>
+<g transform="rotate(288 160 91)">
+<ellipse fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" cx="160" cy="52" rx="12" ry="10"/>
+</g>
+<circle fill="#f59b58" style="fill:var(--book-art-accent,#f59b58)" cx="160" cy="91" r="22"/>
+<path fill="none" stroke="#252a4b" style="stroke:var(--book-art-background,#252a4b)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M145 107q36-14 19-37m-23 37q-9-22 13-36"/>
+<path fill="none" stroke="#f5ebb2" style="stroke:var(--book-art-foreground,#f5ebb2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M212 111q30 14 67-1v18q-37 15-79-3"/>
+<circle fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" cx="229" cy="119" r="2"/>
+<circle fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" cx="244" cy="121" r="2"/>
+<circle fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" cx="260" cy="120" r="2"/>
+<circle fill="#775ba1" style="fill:var(--book-art-secondary,#775ba1)" cx="272" cy="116" r="2"/>
+<ellipse fill="none" stroke="#f59b58" style="stroke:var(--book-art-accent,#f59b58)" stroke-width="1.1" cx="160" cy="91" rx="66" ry="66"/>
+<ellipse fill="none" stroke="#f5ebb2" style="stroke:var(--book-art-foreground,#f5ebb2)" stroke-width="1.05" cx="160" cy="91" rx="48" ry="48"/>
+<g transform="rotate(0 160 91)">
+<path fill="none" stroke="#f5ebb2" style="stroke:var(--book-art-foreground,#f5ebb2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M150 50q11-11 21 0m-20 8q8 4 14 1"/>
+</g>
+<g transform="rotate(72 160 91)">
+<path fill="none" stroke="#f5ebb2" style="stroke:var(--book-art-foreground,#f5ebb2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M150 50q11-11 21 0m-20 8q8 4 14 1"/>
+</g>
+<g transform="rotate(144 160 91)">
+<path fill="none" stroke="#f5ebb2" style="stroke:var(--book-art-foreground,#f5ebb2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M150 50q11-11 21 0m-20 8q8 4 14 1"/>
+</g>
+<g transform="rotate(216 160 91)">
+<path fill="none" stroke="#f5ebb2" style="stroke:var(--book-art-foreground,#f5ebb2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M150 50q11-11 21 0m-20 8q8 4 14 1"/>
+</g>
+<g transform="rotate(288 160 91)">
+<path fill="none" stroke="#f5ebb2" style="stroke:var(--book-art-foreground,#f5ebb2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M150 50q11-11 21 0m-20 8q8 4 14 1"/>
+</g>
+<path fill="none" stroke="#f5ebb2" style="stroke:var(--book-art-foreground,#f5ebb2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M217 117q30 10 57-1m-53 5q28 7 52 0M10 148h40m228 0h31"/>
+<path fill="none" stroke="#775ba1" style="stroke:var(--book-art-secondary,#775ba1)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M44 97c24-7 40-7 54-6m-45 9 32-4m142-51q22 4 33 18m-28-10 16 10"/>
+<circle fill="#f59b58" style="fill:var(--book-art-accent,#f59b58)" cx="54" cy="64" r="1.4"/>
+<circle fill="#f59b58" style="fill:var(--book-art-accent,#f59b58)" cx="75" cy="59" r="1.2"/>
+<circle fill="#f59b58" style="fill:var(--book-art-accent,#f59b58)" cx="244" cy="79" r="1.5"/>
+<circle fill="#f59b58" style="fill:var(--book-art-accent,#f59b58)" cx="261" cy="73" r="1.2"/>
+</svg>

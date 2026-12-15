@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import EntryList from '../components/EntryList.astro';
+import { writing } from '../lib/content';
+const posts = await writing();
+---
+<Base title="Writing" description="Stories, articles and book reviews by Cem Kumral.">
+  <header class="page-intro"><h1>Writing</h1></header>
+  {posts.length ? <EntryList entries={posts} /> : <p>No writing published yet. <a href="/rss.xml">Follow via RSS</a></p>}
+</Base>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A red transmission seems to travel down a succession of deserted corridors.">
+<title>Ship of Fools — The second signal</title>
+<rect fill="#28243f" style="fill:var(--book-art-background,#28243f)" x="0" y="0" width="320" height="200"/>
+<path fill="#775e81" style="fill:var(--book-art-secondary,#775e81)" d="M0 0l117 73h86L320 0v200l-117-73h-86L0 200Z"/>
+<path fill="#f0cdae" style="fill:var(--book-art-foreground,#f0cdae)" d="M28 23l89 50h86l89-50v154l-89-50h-86l-89 50Z"/>
+<path fill="#28243f" style="fill:var(--book-art-background,#28243f)" d="M43 45l76 36h82l76-36v110l-76-36h-82l-76 36Z"/>
+<path fill="none" stroke="#775e81" style="stroke:var(--book-art-secondary,#775e81)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M73 59v82m28-68v55m118-55v55m28-69v82M43 144l76-28h82l76 28M43 57l76 28h82l76-28"/>
+<rect fill="#d85f62" style="fill:var(--book-art-accent,#d85f62)" x="138" y="84" width="44" height="32" rx="2"/>
+<rect fill="#28243f" style="fill:var(--book-art-background,#28243f)" x="143" y="89" width="34" height="22"/>
+<path fill="none" stroke="#d85f62" style="stroke:var(--book-art-accent,#d85f62)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M124 102h20l8-8 7 14 10-11 6 5h21"/>
+<circle fill="#f0cdae" style="fill:var(--book-art-foreground,#f0cdae)" cx="160" cy="100" r="2"/>
+<path fill="none" stroke="#f0cdae" style="stroke:var(--book-art-foreground,#f0cdae)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M60 115V76q0-5 5-2l8 5m187 37V76q0-5-5-2l-8 5M82 119V85q0-4 5-2l14 6m137 30V85q0-4-5-2l-14 6"/>
+<path fill="none" stroke="#28243f" style="stroke:var(--book-art-background,#28243f)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M4 6l114 73m198-73-114 73M0 184l118-63m202 63-118-63"/>
+<path fill="none" stroke="#d85f62" style="stroke:var(--book-art-accent,#d85f62)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M17 52l20 10m246 0 20-10M17 142l20-10m246 0 20 10m-168-37h57m-50 6h43"/>
+<path fill="none" stroke="#f0cdae" style="stroke:var(--book-art-foreground,#f0cdae)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M156 128v12m8-12v12m-17 1h25"/>
+<circle fill="#d85f62" style="fill:var(--book-art-accent,#d85f62)" cx="107" cy="100" r="2"/>
+<circle fill="#d85f62" style="fill:var(--book-art-accent,#d85f62)" cx="213" cy="100" r="2"/>
+<circle fill="#d85f62" style="fill:var(--book-art-accent,#d85f62)" cx="53" cy="97" r="1.9"/>
+<circle fill="#d85f62" style="fill:var(--book-art-accent,#d85f62)" cx="267" cy="97" r="1.9"/>
+</svg>

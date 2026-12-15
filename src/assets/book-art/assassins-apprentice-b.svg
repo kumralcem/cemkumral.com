@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A wax seal bears a stag’s antlers beside a narrow hidden blade.">
+<title>Assassin's Apprentice — Buckkeep’s seal</title>
+<rect fill="#ecd3aa" style="fill:var(--book-art-background,#ecd3aa)" x="0" y="0" width="320" height="200"/>
+<path fill="#e6a86a" style="fill:var(--book-art-accent,#e6a86a)" d="M34 46q116-21 252 1v110q-125 23-252 0Z"/>
+<path fill="none" stroke="#40344a" style="stroke:var(--book-art-foreground,#40344a)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M44 54q113-19 232 1v94q-116 21-232 0Z"/>
+<path fill="none" stroke="#ecd3aa" style="stroke:var(--book-art-background,#ecd3aa)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M50 64l28-5m-28 12 30-5m167-7 23 4m-21 4 21 4m-220 70 26 4m-25 4 23 4m174-4 22-4m-19-3 19-4"/>
+<path fill="#ae555b" style="fill:var(--book-art-secondary,#ae555b)" d="M103 109c-1-13 9-21 21-27 12-6 24-6 30-8 5-2 7-6 15-5 5 0 11 5 20 6 13 2 24 9 29 24 5 14-4 21-8 30-5 12 2 17-10 25-10 7-20 3-30 7-11 5-22 3-28-1-7-4-12-1-21-7-12-8-10-18-13-27-2-8-7-10-5-17Z"/>
+<path fill="none" stroke="#e6a86a" style="stroke:var(--book-art-accent,#e6a86a)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M116 98q11-11 26-12m36-8q23 5 31 24m-90 44q12 10 26 10m29 0q15-4 25-8"/>
+<ellipse fill="none" stroke="#40344a" style="stroke:var(--book-art-foreground,#40344a)" stroke-width="1.6" cx="161" cy="116" rx="44" ry="35"/>
+<ellipse fill="none" stroke="#ecd3aa" style="stroke:var(--book-art-background,#ecd3aa)" stroke-width="1" cx="161" cy="116" rx="39" ry="30"/>
+<path fill="none" stroke="#ecd3aa" style="stroke:var(--book-art-background,#ecd3aa)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M146 114c-11-4-15-10-17-20m15 8q-12-1-18-7m27 23q-7-6-9-16m31 13c11-4 15-10 17-20m-15 8q12-1 18-7m-27 23q7-6 9-16m-26 22q-2 10 9 18 12-8 10-18l-10-7Z"/>
+<path fill="none" stroke="#40344a" style="stroke:var(--book-art-foreground,#40344a)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M156 131l4 4 4-4"/>
+<g transform="rotate(37 185 90)">
+<path fill="#40344a" style="fill:var(--book-art-foreground,#40344a)" d="M184 19c2 12 5 23 6 31l-2 55h-8l-2-55c2-10 4-22 6-31Z"/>
+<path fill="none" stroke="#ecd3aa" style="stroke:var(--book-art-background,#ecd3aa)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M184 39v65"/>
+<rect fill="#40344a" style="fill:var(--book-art-foreground,#40344a)" x="174" y="104" width="20" height="5" rx="2"/>
+<rect fill="#ae555b" style="fill:var(--book-art-secondary,#ae555b)" x="181" y="109" width="6" height="21" rx="2"/>
+<circle fill="#40344a" style="fill:var(--book-art-foreground,#40344a)" cx="184" cy="131" r="3.5"/>
+</g>
+<path fill="#40344a" style="fill:var(--book-art-foreground,#40344a)" d="M63 107l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<path fill="#40344a" style="fill:var(--book-art-foreground,#40344a)" d="M257 107l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<circle fill="#ecd3aa" style="fill:var(--book-art-background,#ecd3aa)" cx="56" cy="113" r="1.2"/>
+<circle fill="#ecd3aa" style="fill:var(--book-art-background,#ecd3aa)" cx="264" cy="113" r="1.2"/>
+</svg>

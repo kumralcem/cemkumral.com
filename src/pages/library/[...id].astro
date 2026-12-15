@@ -1,0 +1,37 @@
+---
+import { render } from 'astro:content';
+import Reading from '../../layouts/Reading.astro';
+import Base from '../../layouts/Base.astro';
+import Cover from '../../components/Cover.astro';
+import Postscript from '../../components/Postscript.astro';
+import { entries, isPrivateDraft, type Post } from '../../lib/content';
+import { books } from '../../data/sample-books.mjs';
+
+export async function getStaticPaths() {
+  const reviews=await entries('library');
+  const samples=isPrivateDraft ? books.filter(b=>!reviews.some(r=>r.id===b.id)) : [];
+  return [
+    ...reviews.map(entry=>({params:{id:entry.id},props:{entry}})),
+    ...samples.map(book=>({params:{id:book.id},props:{book}}))
+  ];
+}
+interface Props {entry?:Post;book?:typeof books[number]}
+const {entry,book}=Astro.props;
+const Content=entry ? (await render(entry)).Content : null;
+const next=books[((book?.number??0)+1)%books.length];
+---
+{entry && Content && <Reading entry={entry}><Content /></Reading>}
+{book && <Base title={book.title}>
+  <div class="wrap inside"><a class="back" data-back href="/library/">← Library</a>
+    <article class="note"><div class="jacket"><Cover book={book} large/></div>
+      <div><h1>{book.title}</h1>
+        <p class="deck">{book.author} · {book.published}</p>
+        <p class="sample"><a href="/">Cem Kumral</a> · Sample note and reading record</p>
+        <div class="note-body"><p>{book.note}</p></div>
+        <dl>{[['Read in',book.read],['Verdict',book.shelf],['Genre',book.genre],['Who might like it',book.audience]].map(([k,v])=><div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+        <a class="more" href={'/library/'+next.id+'/'}>Next book · {next.title} →</a>
+        <Postscript />
+      </div>
+    </article>
+  </div>
+</Base>}

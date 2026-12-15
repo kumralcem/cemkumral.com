@@ -1,0 +1,10 @@
+---
+import palettes from '../data/palettes.json';
+interface Props { book:{number:number;id:string;title:string;author:string}; large?:boolean }
+const {book,large}=Astro.props;
+const [paper,ink]=palettes[book.number];
+---
+<span class="cover" style={{'--cover':paper,'--type':ink}}>
+  <img width="400" height="580" alt="" loading="lazy" decoding="async" src={'/assets/generated/'+book.id+(large?'':'-small')+'.webp'} />
+  <span class="jacket-title">{book.title}</span><span class="jacket-author">{book.author}</span>
+</span>

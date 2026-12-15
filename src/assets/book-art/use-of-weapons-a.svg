@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A weapon and its reflection point in opposite directions on parallel paths.">
+<title>Use of Weapons — Two directions</title>
+<rect fill="#262e46" style="fill:var(--book-art-background,#262e46)" x="0" y="0" width="320" height="200"/>
+<path fill="#78678c" style="fill:var(--book-art-secondary,#78678c)" d="M30 52h260v96H30Z"/>
+<path fill="#262e46" style="fill:var(--book-art-background,#262e46)" d="M41 61h238v36H41Zm0 42h238v36H41Z"/>
+<path fill="none" stroke="#f8deb3" style="stroke:var(--book-art-foreground,#f8deb3)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M63 80h197m-197 40h197"/>
+<path fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" d="M95 73h122l20 7-20 7H95Z"/>
+<path fill="#e07864" style="fill:var(--book-art-accent,#e07864)" d="M88 68h9v24h-9Z"/>
+<path fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" d="M225 113H103l-20 7 20 7h122Z"/>
+<path fill="#e07864" style="fill:var(--book-art-accent,#e07864)" d="M232 108h-9v24h9Z"/>
+<path fill="#e07864" style="fill:var(--book-art-accent,#e07864)" d="M64 77l-13 3 13 3Zm192 40 13 3-13 3Z"/>
+<path fill="#262e46" style="fill:var(--book-art-background,#262e46)" d="M145 100l15-11 15 11-15 11Z"/>
+<path fill="none" stroke="#e07864" style="stroke:var(--book-art-accent,#e07864)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M140 100l20-14 20 14-20 14Z"/>
+<circle fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" cx="65" cy="49" r="2"/>
+<circle fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" cx="255" cy="49" r="2"/>
+<circle fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" cx="65" cy="151" r="2"/>
+<circle fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" cx="255" cy="151" r="2"/>
+<path fill="none" stroke="#f8deb3" style="stroke:var(--book-art-foreground,#f8deb3)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M28 44h264m-264 112h264M32 57v86m256-86v86"/>
+<path fill="none" stroke="#78678c" style="stroke:var(--book-art-secondary,#78678c)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M99 75h115m-115 10h114m8 30H106m115 10H107"/>
+<path fill="none" stroke="#262e46" style="stroke:var(--book-art-background,#262e46)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M103 79h117m-3 42H100m-8-49v15m137 26v14"/>
+<path fill="none" stroke="#e07864" style="stroke:var(--book-art-accent,#e07864)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M56 60h36m135 0h36M56 140h36m135 0h36"/>
+<ellipse fill="none" stroke="#e07864" style="stroke:var(--book-art-accent,#e07864)" stroke-width="1.1" cx="160" cy="100" rx="24" ry="15"/>
+<circle fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" cx="52" cy="50" r="1.3"/>
+<circle fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" cx="268" cy="50" r="1.3"/>
+<circle fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" cx="52" cy="150" r="1.3"/>
+<circle fill="#f8deb3" style="fill:var(--book-art-foreground,#f8deb3)" cx="268" cy="150" r="1.3"/>
+</svg>

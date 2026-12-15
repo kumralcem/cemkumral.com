@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A telegraph key and its wire sit beneath the silhouette of a medieval crown.">
+<title>A Connecticut Yankee in King Arthur’s Court — The wire and the crown</title>
+<rect fill="#253348" style="fill:var(--book-art-background,#253348)" x="0" y="0" width="320" height="200"/>
+<path fill="none" stroke="#596b9d" style="stroke:var(--book-art-secondary,#596b9d)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M0 60c78 0 111-30 175-30h145M0 69c75 0 110-29 175-29h145M0 79c79 0 113-28 166-29m58 0h96"/>
+<path fill="#596b9d" style="fill:var(--book-art-secondary,#596b9d)" d="M42 124 178 80l100 32v23l-137 38-99-33Z"/>
+<path fill="#f8e2b3" style="fill:var(--book-art-foreground,#f8e2b3)" d="M42 124 178 77l100 35-138 44Z"/>
+<path fill="#253348" style="fill:var(--book-art-background,#253348)" d="M55 125 178 84l86 28-124 38Z"/>
+<path fill="#596b9d" style="fill:var(--book-art-secondary,#596b9d)" d="M81 126l87-28 63 21-84 28Z"/>
+<path fill="none" stroke="#feaa5c" style="stroke:var(--book-art-accent,#feaa5c)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M80 132q-50 3-50 23 1 18 58 24 102 9 175-20 24-10 26-20"/>
+<path fill="none" stroke="#f8e2b3" style="stroke:var(--book-art-foreground,#f8e2b3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M85 134q-50 4-51 21-1 15 51 21m180-23q14-7 17-16"/>
+<path fill="#f8e2b3" style="fill:var(--book-art-foreground,#f8e2b3)" d="M127 127l14-22 26-9 24 10-7 21-24 11Z"/>
+<path fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" d="M135 124l13-19 19-6 15 6-7 18-16 7Z"/>
+<path fill="none" stroke="#253348" style="stroke:var(--book-art-background,#253348)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M157 112l54-19"/>
+<ellipse fill="#f8e2b3" style="fill:var(--book-art-foreground,#f8e2b3)" cx="213" cy="93" rx="14" ry="7"/>
+<ellipse fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" cx="213" cy="91" rx="10" ry="4"/>
+<circle fill="#253348" style="fill:var(--book-art-background,#253348)" cx="157" cy="113" r="6.5"/>
+<rect fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" x="64" y="132" width="10" height="5" rx="2"/>
+<rect fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" x="258" y="119" width="10" height="5" rx="2"/>
+<path fill="none" stroke="#253348" style="stroke:var(--book-art-background,#253348)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M106 147l22 8m105-26 20-6m-63 23 18-6"/>
+<g transform="rotate(13 225 47)">
+<path fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" d="M193 50l-8-24 20 8 20-20 19 20 19-8-7 24-7 10h-49Z"/>
+<rect fill="#f8e2b3" style="fill:var(--book-art-foreground,#f8e2b3)" x="200" y="54" width="49" height="6" rx="2"/>
+<circle fill="#253348" style="fill:var(--book-art-background,#253348)" cx="225" cy="40" r="4"/>
+</g>
+<circle fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" cx="43" cy="44" r="2"/>
+<circle fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" cx="59" cy="32" r="1.5"/>
+<circle fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" cx="177" cy="27" r="1.7"/>
+<circle fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" cx="284" cy="72" r="2"/>
+<circle fill="#feaa5c" style="fill:var(--book-art-accent,#feaa5c)" cx="294" cy="57" r="1.6"/>
+<path fill="#f8e2b3" style="fill:var(--book-art-foreground,#f8e2b3)" d="M159 47l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+</svg>

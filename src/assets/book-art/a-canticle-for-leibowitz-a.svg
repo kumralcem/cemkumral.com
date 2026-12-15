@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A circuit diagram rests on a torn sheet of illuminated parchment.">
+<title>A Canticle for Leibowitz — The preserved circuit</title>
+<rect fill="#22293a" style="fill:var(--book-art-background,#22293a)" x="0" y="0" width="320" height="200"/>
+<path fill="#79658e" style="fill:var(--book-art-secondary,#79658e)" d="M55 42c15-7 29-9 40-7l163 1 10 127-18 16-44-5-142 6Z"/>
+<path fill="#f9dba3" style="fill:var(--book-art-foreground,#f9dba3)" d="M61 31q12 7 25 1 20-8 39-1 14 5 29 0 29-9 51 0 18 7 51-2-7 15 0 33 5 12 0 26-7 15 0 30 4 11-1 24l1 17-13 2-7 9-20-3-22 7-23-6-19 5-17-5-18 7-15-5-20 4-17-9q7-18 1-34-6-16 1-31 4-12-2-23-6-17 0-31Z"/>
+<path fill="none" stroke="#de724f" style="stroke:var(--book-art-accent,#de724f)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M80 49h159v102H80Z"/>
+<path fill="none" stroke="#79658e" style="stroke:var(--book-art-secondary,#79658e)" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" d="M85 55h149v90H85Z"/>
+<g transform="rotate(0 159.5 100)">
+<path fill="#79658e" style="fill:var(--book-art-secondary,#79658e)" d="M88 56h43l-11 5-9 13-14 4-9 9Z"/>
+<path fill="none" stroke="#de724f" style="stroke:var(--book-art-accent,#de724f)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M89 80q9-20 32-22m-30 11q9 2 11-5t12-4m-20 16q2-9 13-8"/>
+<circle fill="#f9dba3" style="fill:var(--book-art-foreground,#f9dba3)" cx="101" cy="64" r="1.7"/>
+<circle fill="#f9dba3" style="fill:var(--book-art-foreground,#f9dba3)" cx="113" cy="59" r="1.45"/>
+<circle fill="#de724f" style="fill:var(--book-art-accent,#de724f)" cx="92" cy="81" r="2"/>
+<path fill="#79658e" style="fill:var(--book-art-secondary,#79658e)" d="M226 60l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
+</g>
+<g transform="rotate(180 159.5 100)">
+<path fill="#79658e" style="fill:var(--book-art-secondary,#79658e)" d="M88 56h43l-11 5-9 13-14 4-9 9Z"/>
+<path fill="none" stroke="#de724f" style="stroke:var(--book-art-accent,#de724f)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M89 80q9-20 32-22m-30 11q9 2 11-5t12-4m-20 16q2-9 13-8"/>
+<circle fill="#f9dba3" style="fill:var(--book-art-foreground,#f9dba3)" cx="101" cy="64" r="1.7"/>
+<circle fill="#f9dba3" style="fill:var(--book-art-foreground,#f9dba3)" cx="113" cy="59" r="1.45"/>
+<circle fill="#de724f" style="fill:var(--book-art-accent,#de724f)" cx="92" cy="81" r="2"/>
+<path fill="#79658e" style="fill:var(--book-art-secondary,#79658e)" d="M226 60l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
+</g>
+<path fill="none" stroke="#22293a" style="stroke:var(--book-art-background,#22293a)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M104 93h23l13 11v17h18m-43-9h16l11-16h16m23 10h22l13-15h9m-44 31h16l13 7h12m-32-23V79h15"/>
+<rect fill="#de724f" style="fill:var(--book-art-accent,#de724f)" x="157" y="96" width="25" height="31" rx="2"/>
+<rect fill="#22293a" style="fill:var(--book-art-background,#22293a)" x="162" y="101" width="15" height="21" rx="1"/>
+<path fill="none" stroke="#f9dba3" style="stroke:var(--book-art-foreground,#f9dba3)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M166 108h7m-7 4h7m-7 4h7m-20-11h4m-4 7h4m-4 7h4m25-14h4m-4 7h4m-4 7h4"/>
+<circle fill="#22293a" style="fill:var(--book-art-background,#22293a)" cx="104" cy="93" r="3"/>
+<circle fill="#22293a" style="fill:var(--book-art-background,#22293a)" cx="115" cy="112" r="3"/>
+<circle fill="#22293a" style="fill:var(--book-art-background,#22293a)" cx="225" cy="91" r="3"/>
+<circle fill="#22293a" style="fill:var(--book-art-background,#22293a)" cx="223" cy="129" r="3"/>
+<circle fill="#22293a" style="fill:var(--book-art-background,#22293a)" cx="206" cy="79" r="3"/>
+<path fill="none" stroke="#79658e" style="stroke:var(--book-art-secondary,#79658e)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M91 135h44m-42 4h21m73-71h24m-78 7h36m-26 4h26m-74-36c16-2 30-1 43 1m44-2h34M85 156l18 8 20-4m96 0 11 3 12-5"/>
+</svg>

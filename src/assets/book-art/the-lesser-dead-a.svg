@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A subway train with red lights approaches through a dark tunnel.">
+<title>The Lesser Dead — Last train</title>
+<rect fill="#212538" style="fill:var(--book-art-background,#212538)" x="0" y="0" width="320" height="200"/>
+<path fill="#685377" style="fill:var(--book-art-secondary,#685377)" d="M32 184V110a128 91 0 0 1 256 0v74Z"/>
+<path fill="#212538" style="fill:var(--book-art-background,#212538)" d="M53 184v-74a107 74 0 0 1 214 0v74Z"/>
+<path fill="none" stroke="#f2cf9d" style="stroke:var(--book-art-foreground,#f2cf9d)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M38 151v-42a122 85 0 0 1 244 0v41M49 153v-47a112 74 0 0 1 222 0v48"/>
+<path fill="none" stroke="#685377" style="stroke:var(--book-art-secondary,#685377)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M66 171v-66a94 61 0 0 1 188 0v66M79 166v-58a81 51 0 0 1 162 0v58M94 163v-52a66 41 0 0 1 132 0v52"/>
+<path fill="none" stroke="#685377" style="stroke:var(--book-art-secondary,#685377)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M55 118l52 22m-52 3 52 9m158-34-52 22m52 3-52 9"/>
+<path fill="none" stroke="#f2cf9d" style="stroke:var(--book-art-foreground,#f2cf9d)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M134 159l-44 41m96-41 44 41"/>
+<path fill="none" stroke="#685377" style="stroke:var(--book-art-secondary,#685377)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M130 170h61m-71 9h79m-90 10h101m-113 9h126"/>
+<path fill="#685377" style="fill:var(--book-art-secondary,#685377)" d="M112 155v-42c0-21 17-35 48-35 30 0 48 14 48 35v42c0 8-7 13-15 13h-66c-8 0-15-5-15-13Z"/>
+<path fill="none" stroke="#f2cf9d" style="stroke:var(--book-art-foreground,#f2cf9d)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M119 147v-33q0-28 41-29 40 1 41 29v33m-73 15h64"/>
+<rect fill="#f2cf9d" style="fill:var(--book-art-foreground,#f2cf9d)" x="126" y="103" width="68" height="32" rx="6"/>
+<rect fill="#212538" style="fill:var(--book-art-background,#212538)" x="130" y="108" width="60" height="23" rx="3"/>
+<path fill="none" stroke="#685377" style="stroke:var(--book-art-secondary,#685377)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M161 108v23m-26-18 9 8m24-8 11 8"/>
+<circle fill="#f85b60" style="fill:var(--book-art-accent,#f85b60)" cx="135" cy="145" r="7"/>
+<circle fill="#f85b60" style="fill:var(--book-art-accent,#f85b60)" cx="185" cy="145" r="7"/>
+<circle fill="#f2cf9d" style="fill:var(--book-art-foreground,#f2cf9d)" cx="136" cy="144" r="2"/>
+<circle fill="#f2cf9d" style="fill:var(--book-art-foreground,#f2cf9d)" cx="186" cy="144" r="2"/>
+<rect fill="#212538" style="fill:var(--book-art-background,#212538)" x="151" y="145" width="18" height="4" rx="2"/>
+<circle fill="#f85b60" style="fill:var(--book-art-accent,#f85b60)" cx="160" cy="66" r="3"/>
+<path fill="none" stroke="#f85b60" style="stroke:var(--book-art-accent,#f85b60)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M123 171l-12 12m87-12 12 12m-92-10-7 6m94-6 7 6"/>
+</svg>

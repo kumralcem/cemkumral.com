@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A filing sheet has a human-shaped gap where an entire record should be.">
+<title>There Is No Antimemetics Division — The gap in the file</title>
+<rect fill="#e1dcc0" style="fill:var(--book-art-background,#e1dcc0)" x="0" y="0" width="320" height="200"/>
+<path fill="#9597a0" style="fill:var(--book-art-secondary,#9597a0)" d="M64 48l166-10 26 25 5 101-172 12Z"/>
+<path fill="#9597a0" style="fill:var(--book-art-secondary,#9597a0)" d="M75 36l151-3 24 20 3 112H89Z"/>
+<path fill="#e1dcc0" style="fill:var(--book-art-background,#e1dcc0)" d="M84 26h132l29 27v119H84Z"/>
+<path fill="#383345" style="fill:var(--book-art-foreground,#383345)" d="M216 26v27h29Z"/>
+<path fill="none" stroke="#383345" style="stroke:var(--book-art-foreground,#383345)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M91 35h115m30 25v103H92V52m124 8h12"/>
+<path fill="#383345" style="fill:var(--book-art-foreground,#383345)" d="M100 46h86v12h-86Zm0 22h126v5H100Zm0 15h126v5H100Zm0 15h126v5H100Zm0 15h126v5H100Zm0 15h126v5H100Zm0 15h126v5H100Z"/>
+<path fill="#e1dcc0" style="fill:var(--book-art-background,#e1dcc0)" d="M119 166c11-24 24-35 32-47-9-10-13-22-13-35 0-16 12-31 30-31 20 0 34 18 32 35-1 12-8 22-17 27 5 16 18 24 32 51Z"/>
+<path fill="none" stroke="#9597a0" style="stroke:var(--book-art-secondary,#9597a0)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M133 153q9-18 21-26m31 5q6 12 15 23m-49-75q-4 14 3 25m39-32q4 12-2 25"/>
+<path fill="none" stroke="#c65b53" style="stroke:var(--book-art-accent,#c65b53)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M62 62V45h14m172 0h13v17M62 145v16h14m172 0h13v-16"/>
+<path fill="none" stroke="#c65b53" style="stroke:var(--book-art-accent,#c65b53)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M48 103h15m198 0h15m-103 79h34m-93 0h23"/>
+<rect fill="#c65b53" style="fill:var(--book-art-accent,#c65b53)" x="152" y="146" width="30" height="4" rx="1"/>
+<circle fill="#383345" style="fill:var(--book-art-foreground,#383345)" cx="55" cy="73" r="1.7"/>
+<circle fill="#383345" style="fill:var(--book-art-foreground,#383345)" cx="267" cy="76" r="1.7"/>
+<circle fill="#383345" style="fill:var(--book-art-foreground,#383345)" cx="55" cy="128" r="1.6"/>
+<circle fill="#383345" style="fill:var(--book-art-foreground,#383345)" cx="267" cy="128" r="1.6"/>
+</svg>

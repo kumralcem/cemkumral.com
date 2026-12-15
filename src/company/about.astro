@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import Contact from '../components/Contact.astro';
+import site from '../data/site.json';
+---
+<Base title="About"><header class="page-intro"><p class="eyebrow">Hello</p><h1>About Cem<span class="accent-dot">.</span></h1><p class="lede">Stories, books,<br />and things made along the way.</p></header><div class="prose narrow"><p class="draft-notice">Biography placeholder</p><p>{site.biography}</p><p>I own <a href="/kumral-and-sons/">Kumral & Sons LLC</a>, a Wyoming company that will publish my apps.</p><h2>Get in touch</h2><Contact kind="personal" /></div></Base>

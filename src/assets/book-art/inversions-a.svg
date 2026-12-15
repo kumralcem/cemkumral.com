@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A scalpel and a sword face one another across an inverted pair of towers.">
+<title>Inversions — The doctor and the bodyguard</title>
+<rect fill="#273746" style="fill:var(--book-art-background,#273746)" x="0" y="0" width="320" height="200"/>
+<path fill="#788895" style="fill:var(--book-art-secondary,#788895)" d="M32 29h127v142H32Zm130 0h126v142H162Z"/>
+<path fill="#273746" style="fill:var(--book-art-background,#273746)" d="M32 171v-33h12v-31l12-17 12 17v13h26v-41l14-13 15 13v59h36v33Z"/>
+<path fill="#273746" style="fill:var(--book-art-background,#273746)" d="M288 29v33h-12v31l-12 17-12-17V80h-26v41l-14 13-15-13V62h-35V29Z"/>
+<path fill="none" stroke="#fbe4b7" style="stroke:var(--book-art-foreground,#fbe4b7)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M160 30v140"/>
+<path fill="#fbe4b7" style="fill:var(--book-art-foreground,#fbe4b7)" d="M70 102l53-52 6 6-28 36-22 19Z"/>
+<path fill="#ec9260" style="fill:var(--book-art-accent,#ec9260)" d="M73 99l10 10-19 18-9-8Z"/>
+<path fill="#fbe4b7" style="fill:var(--book-art-foreground,#fbe4b7)" d="M193 145l32-40 27-23-17 35-37 35Z"/>
+<path fill="none" stroke="#ec9260" style="stroke:var(--book-art-accent,#ec9260)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M191 134l17 16m-7-6-17 15"/>
+<path fill="none" stroke="#273746" style="stroke:var(--book-art-background,#273746)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M41 38h111m15 124h111m-235-118h35m163 112h34"/>
+<path fill="none" stroke="#788895" style="stroke:var(--book-art-secondary,#788895)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M50 141v-25l6-8 6 8v21m36-14V95l10-11 11 11v28m-69 28h70m151-92v25l-6 8-6-8V63m-36 14v28l-10 11-11-11V77m69-28h-70"/>
+<path fill="none" stroke="#273746" style="stroke:var(--book-art-background,#273746)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M83 100l42-45m73 87 42-49"/>
+<path fill="none" stroke="#fbe4b7" style="stroke:var(--book-art-foreground,#fbe4b7)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M67 112l6 7m115 35 4 4"/>
+<path fill="#ec9260" style="fill:var(--book-art-accent,#ec9260)" d="M145 127l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<path fill="#ec9260" style="fill:var(--book-art-accent,#ec9260)" d="M175 63l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+</svg>

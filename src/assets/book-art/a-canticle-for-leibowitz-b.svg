@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A lit abbey rises above a desert scattered with remnants of a former world.">
+<title>A Canticle for Leibowitz — The abbey</title>
+<rect fill="#36293e" style="fill:var(--book-art-background,#36293e)" x="0" y="0" width="320" height="200"/>
+<circle fill="#e99b53" style="fill:var(--book-art-accent,#e99b53)" cx="160" cy="83" r="58"/>
+<path fill="#9a636c" style="fill:var(--book-art-secondary,#9a636c)" d="M0 144l48-26 39 10 32-13 81 6 32 14 37-13 51 24v54H0Z"/>
+<path fill="#36293e" style="fill:var(--book-art-background,#36293e)" d="M87 155v-23l20-15 16 5v-21l25-22V68l12-18 12 18v11l22 19v24l14-8 24 16v25l-29 12h-89Z"/>
+<path fill="#ffeaaf" style="fill:var(--book-art-foreground,#ffeaaf)" d="M156 79h8v17h-8Zm-17 30q5-10 10 0v19h-10Zm34 0q5-10 10 0v19h-10Zm-19 44v-17q6-11 12 0v17Z"/>
+<path fill="none" stroke="#ffeaaf" style="stroke:var(--book-art-foreground,#ffeaaf)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M160 49V39m-5 4h10"/>
+<path fill="none" stroke="#e99b53" style="stroke:var(--book-art-accent,#e99b53)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M0 171l68-14 42 14 43 1 50 7 45-18 72 11"/>
+<path fill="#ffeaaf" style="fill:var(--book-art-foreground,#ffeaaf)" d="M26 142l13-5 21 4-21 6Zm234 16 19-10 13 5-17 9Z"/>
+<path fill="none" stroke="#36293e" style="stroke:var(--book-art-background,#36293e)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M26 191h33m-24 0 4-8m207 6h34"/>
+<path fill="none" stroke="#ffeaaf" style="stroke:var(--book-art-foreground,#ffeaaf)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M116 96l32-26m24 0 32 26m-109 53v-14l11-8 11 4m85 0 8-6 14 9v14M128 121v30m61-29v29"/>
+<path fill="none" stroke="#9a636c" style="stroke:var(--book-art-secondary,#9a636c)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M134 112h10m-10 8h10m-10 8h10m31-16h10m-10 8h10m-10 8h10m-33 22h16"/>
+<path fill="none" stroke="#e99b53" style="stroke:var(--book-art-accent,#e99b53)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M36 173l33-8 23 6m-81 12 34-7m179-1 22-7 47 6m-98 15 50-8 36 5m-166-2 22 2"/>
+<path fill="none" stroke="#36293e" style="stroke:var(--book-art-background,#36293e)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M108 79a53 53 0 0 1 34-43m36 0a53 53 0 0 1 34 43"/>
+<path fill="none" stroke="#ffeaaf" style="stroke:var(--book-art-foreground,#ffeaaf)" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" d="M144 33l-4-6m40 6 4-6m43 21 5-3m-139 3-6-3"/>
+<circle fill="#ffeaaf" style="fill:var(--book-art-foreground,#ffeaaf)" cx="40" cy="70" r="1.5"/>
+<circle fill="#ffeaaf" style="fill:var(--book-art-foreground,#ffeaaf)" cx="67" cy="92" r="1"/>
+<circle fill="#ffeaaf" style="fill:var(--book-art-foreground,#ffeaaf)" cx="254" cy="75" r="1.5"/>
+<circle fill="#ffeaaf" style="fill:var(--book-art-foreground,#ffeaaf)" cx="280" cy="101" r="1"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A perfect dark disc removes a round section from an otherwise rigid cosmic grid.">
+<title>Excession — A hole in the grid</title>
+<rect fill="#eae0bf" style="fill:var(--book-art-background,#eae0bf)" x="0" y="0" width="320" height="200"/>
+<path fill="#8985aa" style="fill:var(--book-art-secondary,#8985aa)" d="M0 22h320v156H0Z"/>
+<path fill="none" stroke="#eae0bf" style="stroke:var(--book-art-background,#eae0bf)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M0 27c62 0 102 18 160 19s103 -19 160 -19 M0 45c62 0 102 18 160 19s103 -19 160 -19 M0 63c62 0 102 18 160 19s103 -19 160 -19 M0 81c62 0 102 18 160 19s103 -19 160 -19 M0 99c62 0 102 -18 160 -19s103 19 160 19 M0 117c62 0 102 -18 160 -19s103 19 160 19 M0 135c62 0 102 -18 160 -19s103 19 160 19 M0 153c62 0 102 -18 160 -19s103 19 160 19 M0 171c62 0 102 -18 160 -19s103 19 160 19"/>
+<path fill="none" stroke="#eae0bf" style="stroke:var(--book-art-background,#eae0bf)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 22c24 37 30 112 0 156 M30 22c24 37 30 112 0 156 M56 22c24 37 30 112 0 156 M82 22c24 37 30 112 0 156 M108 22c24 37 30 112 0 156 M134 22c24 37 30 112 0 156 M160 22c-24 37 -30 112 0 156 M186 22c-24 37 -30 112 0 156 M212 22c-24 37 -30 112 0 156 M238 22c-24 37 -30 112 0 156 M264 22c-24 37 -30 112 0 156 M290 22c-24 37 -30 112 0 156 M316 22c-24 37 -30 112 0 156"/>
+<circle fill="#292643" style="fill:var(--book-art-foreground,#292643)" cx="160" cy="100" r="57"/>
+<ellipse fill="none" stroke="#e66854" style="stroke:var(--book-art-accent,#e66854)" stroke-width="2.35" cx="160" cy="100" rx="66.5" ry="66.5"/>
+<ellipse fill="none" stroke="#292643" style="stroke:var(--book-art-foreground,#292643)" stroke-width="1.05" cx="160" cy="100" rx="72.5" ry="72.5"/>
+<path fill="none" stroke="#eae0bf" style="stroke:var(--book-art-background,#eae0bf)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M129 63a48 48 0 0 1 58-3m16 21a49 49 0 0 1-5 46"/>
+<path fill="none" stroke="#e66854" style="stroke:var(--book-art-accent,#e66854)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M159 75v15m0 20v15m-25-25h15m23 0h14"/>
+<ellipse fill="none" stroke="#e66854" style="stroke:var(--book-art-accent,#e66854)" stroke-width="1.2" cx="160" cy="100" rx="5" ry="5"/>
+<path fill="none" stroke="#e66854" style="stroke:var(--book-art-accent,#e66854)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M7 161l87-25m132-71 87-25"/>
+<path fill="none" stroke="#292643" style="stroke:var(--book-art-foreground,#292643)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M8 169l32-9m239-111 33-9"/>
+<circle fill="#292643" style="fill:var(--book-art-foreground,#292643)" cx="27" cy="37" r="2"/>
+<circle fill="#292643" style="fill:var(--book-art-foreground,#292643)" cx="291" cy="153" r="2"/>
+<circle fill="#292643" style="fill:var(--book-art-foreground,#292643)" cx="72" cy="47" r="1.9"/>
+<circle fill="#292643" style="fill:var(--book-art-foreground,#292643)" cx="253" cy="158" r="1.6"/>
+<circle fill="#e66854" style="fill:var(--book-art-accent,#e66854)" cx="56" cy="147" r="3"/>
+<circle fill="#e66854" style="fill:var(--book-art-accent,#e66854)" cx="268" cy="53" r="3"/>
+</svg>

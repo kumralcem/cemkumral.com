@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="An ivory arc and a threaded river press against the edges of a dark field.">
+<title>Heart of Darkness — The ivory tusk</title>
+<rect fill="#2b3233" style="fill:var(--book-art-background,#2b3233)" x="0" y="0" width="320" height="200"/>
+<path fill="#6d8268" style="fill:var(--book-art-secondary,#6d8268)" d="M0 0h320v200H0Z"/>
+<path fill="#2b3233" style="fill:var(--book-art-background,#2b3233)" d="M0 40C41 20 78 19 118 32c35 11 72 5 105-4 34-8 66-8 97 6v137c-46 14-76 14-123 1-37-10-73-12-112 0-26 8-57 7-85-6Z"/>
+<path fill="none" stroke="#6d8268" style="stroke:var(--book-art-secondary,#6d8268)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M0 49c46-15 79-19 108-7m-108 18q46-18 80-16m240-1c-35-10-56-11-86-3m86 13c-21-9-43-8-68-5M0 151c34 14 65 15 105 5m215 7c-23 9-56 11-97 2"/>
+<path fill="#f0d6a9" style="fill:var(--book-art-foreground,#f0d6a9)" d="M238 37C171 25 108 41 76 86c-27 39-4 87 49 90 45 3 86-24 106-63-25 29-66 47-98 35-22-9-31-28-21-47 14-28 52-54 126-64Z"/>
+<path fill="none" stroke="#6d8268" style="stroke:var(--book-art-secondary,#6d8268)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M216 40c-61-1-108 23-121 57-13 33 10 59 41 65m-39-30c8 17 20 20 38 23m27 8c20-4 37-14 51-27M82 126c-7-24 16-52 37-65m-14 18c-10 11-14 22-16 33"/>
+<path fill="none" stroke="#2b3233" style="stroke:var(--book-art-background,#2b3233)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M117 95q10-20 32-34m-1 91q33-2 60-19"/>
+<path fill="none" stroke="#c4694c" style="stroke:var(--book-art-accent,#c4694c)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M253 63c-52 0-96 10-101 40-3 21 41 28 44 55 2 13-9 27-26 37"/>
+<path fill="none" stroke="#c4694c" style="stroke:var(--book-art-accent,#c4694c)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M274 62c-27-3-49 2-68 5m-36 17q-13 7-16 18m36 43q7 7 8 14"/>
+<circle fill="#c4694c" style="fill:var(--book-art-accent,#c4694c)" cx="251" cy="63" r="4.5"/>
+<circle fill="#f0d6a9" style="fill:var(--book-art-foreground,#f0d6a9)" cx="251" cy="63" r="1.6"/>
+<path fill="none" stroke="#f0d6a9" style="stroke:var(--book-art-foreground,#f0d6a9)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M18 76q16-8 38-8m-36 14 20-6m225 15q10-4 30-1m-17 6h18m-64 52q24 10 45 8"/>
+</svg>

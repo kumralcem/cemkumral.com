@@ -1,0 +1,15 @@
+---
+import About from '../company/about.astro';
+import Apps from '../company/apps.astro';
+import Company from '../company/kumral-and-sons.astro';
+import Projects from '../company/projects.astro';
+import { includeCompany } from '../lib/content';
+
+export function getStaticPaths() {
+  if (!includeCompany) return [];
+  return ['about', 'apps', 'kumral-and-sons', 'projects'].map(info => ({ params: { info } }));
+}
+const pages = { about: About, apps: Apps, 'kumral-and-sons': Company, projects: Projects };
+const Page = pages[Astro.params.info as keyof typeof pages];
+---
+<Page />

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A dense star and a ribbon of magnetic field lines dwarf a tiny observation ship.">
+<title>Dragon’s Egg — A neutron star</title>
+<rect fill="#1d2141" style="fill:var(--book-art-background,#1d2141)" x="0" y="0" width="320" height="200"/>
+<g transform="rotate(-21 151 101)">
+<ellipse fill="none" stroke="#696eb2" style="stroke:var(--book-art-secondary,#696eb2)" stroke-width="1.3" cx="151" cy="101" rx="129" ry="30"/>
+<ellipse fill="none" stroke="#696eb2" style="stroke:var(--book-art-secondary,#696eb2)" stroke-width="1.35" cx="151" cy="101" rx="115" ry="43"/>
+<ellipse fill="none" stroke="#696eb2" style="stroke:var(--book-art-secondary,#696eb2)" stroke-width="1.5" cx="151" cy="101" rx="96" ry="58"/>
+<ellipse fill="none" stroke="#696eb2" style="stroke:var(--book-art-secondary,#696eb2)" stroke-width="1.1" cx="151" cy="101" rx="73" ry="67"/>
+<path fill="none" stroke="#ffdaa5" style="stroke:var(--book-art-foreground,#ffdaa5)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M33 88a129 30 0 0 1 98-17m107 55a129 30 0 0 0 38-12M82 70q24-27 61-28"/>
+</g>
+<circle fill="#fc7865" style="fill:var(--book-art-accent,#fc7865)" cx="151" cy="101" r="51"/>
+<path fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" d="M108 73c23-15 59-17 81-5l7 12c-25-14-68-9-95 10Zm-8 31c27-20 62-26 102-13l1 12c-32-16-70-5-99 14Zm11 27q39-29 90-17l-4 10q-45-8-79 16Zm17 15q32-19 60-14-8 10-16 13-18 0-31 4Z"/>
+<path fill="none" stroke="#696eb2" style="stroke:var(--book-art-secondary,#696eb2)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M113 79q42-20 78-5m-88 36c22-14 60-22 87-13m-67 39q34-21 68-19"/>
+<path fill="none" stroke="#fc7865" style="stroke:var(--book-art-accent,#fc7865)" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M214 52l20 5 24-13m-13 21 16-8"/>
+<path fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" d="M234 55l9-7 13 6-2 11-18 2Z"/>
+<path fill="none" stroke="#1d2141" style="stroke:var(--book-art-background,#1d2141)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M243 53l7 3-1 5"/>
+<rect fill="#696eb2" style="fill:var(--book-art-secondary,#696eb2)" x="241" y="63" width="7" height="8" rx="1"/>
+<path fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" d="M71 40l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+<path fill="#fc7865" style="fill:var(--book-art-accent,#fc7865)" d="M265 141l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<circle fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" cx="34" cy="57" r="1.1"/>
+<circle fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" cx="59" cy="73" r="1.3"/>
+<circle fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" cx="65" cy="150" r="1.4"/>
+<circle fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" cx="194" cy="29" r="1.5"/>
+<circle fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" cx="281" cy="68" r="1.1"/>
+<circle fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" cx="284" cy="169" r="1.4"/>
+<circle fill="#ffdaa5" style="fill:var(--book-art-foreground,#ffdaa5)" cx="235" cy="170" r="1.1"/>
+</svg>

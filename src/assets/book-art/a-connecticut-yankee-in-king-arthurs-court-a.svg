@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A black eclipse above crenellated towers recalls the Yankee’s apparent miracle.">
+<title>A Connecticut Yankee in King Arthur’s Court — The eclipse</title>
+<rect fill="#f29d66" style="fill:var(--book-art-background,#f29d66)" x="0" y="0" width="320" height="200"/>
+<circle fill="#fff0bc" style="fill:var(--book-art-accent,#fff0bc)" cx="162" cy="89" r="65"/>
+<ellipse fill="none" stroke="#b44346" style="stroke:var(--book-art-secondary,#b44346)" stroke-width="2" cx="162" cy="89" rx="54" ry="54"/>
+<circle fill="#262740" style="fill:var(--book-art-foreground,#262740)" cx="160" cy="85" r="46"/>
+<path fill="none" stroke="#fff0bc" style="stroke:var(--book-art-accent,#fff0bc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M161 10v8m0 140v10M84 89h8m140 0h8m-24-55 6-6M102 29l6 6"/>
+<path fill="none" stroke="#b44346" style="stroke:var(--book-art-secondary,#b44346)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M87 89a75 75 0 0 1 150 0m-13-2a62 62 0 0 1-13 39m-93 12A65 65 0 0 1 99 91"/>
+<path fill="none" stroke="#fff0bc" style="stroke:var(--book-art-accent,#fff0bc)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M121 25l3 7m20-13 1 5m41-4-1 5m35 10-4 6m18 74 6 2m-148-7-8 4m132 45 6 6"/>
+<path fill="#b44346" style="fill:var(--book-art-secondary,#b44346)" d="M0 148l41-18 37 5 31 14 84-11 54-15 73 26v51H0Z"/>
+<path fill="#262740" style="fill:var(--book-art-foreground,#262740)" d="M0 181h38v-40h11v9h10v-9h11v9h10v-9h11v30h27v-7h17v7h17v-7h17v7h17v-7h17v7h30v-42h11v9h11v-9h11v9h11v-9h11v52h32v19H0Z"/>
+<rect fill="#fff0bc" style="fill:var(--book-art-accent,#fff0bc)" x="60" y="160" width="8" height="17"/>
+<rect fill="#fff0bc" style="fill:var(--book-art-accent,#fff0bc)" x="256" y="150" width="8" height="21"/>
+<path fill="none" stroke="#b44346" style="stroke:var(--book-art-secondary,#b44346)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M43 169h48m-48 10h72m-70 8h42m157-32h43m-47 19h46m-51 7h35m-81 5h44m-104-4h37"/>
+<rect fill="#b44346" style="fill:var(--book-art-secondary,#b44346)" x="110" y="184" width="6" height="16" rx="3"/>
+<rect fill="#b44346" style="fill:var(--book-art-secondary,#b44346)" x="195" y="184" width="6" height="16" rx="3"/>
+<path fill="none" stroke="#fff0bc" style="stroke:var(--book-art-accent,#fff0bc)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M61 165h6m189-10h7"/>
+</svg>

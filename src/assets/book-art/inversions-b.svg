@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Two opposing quills write over a page with a pale, pointed gap in its center.">
+<title>Inversions — The double chronicle</title>
+<rect fill="#edd9bb" style="fill:var(--book-art-background,#edd9bb)" x="0" y="0" width="320" height="200"/>
+<path fill="#b47e83" style="fill:var(--book-art-secondary,#b47e83)" d="M57 32q62-9 103 18 39-27 103-18v126q-64-8-103 19-41-27-103-19Z"/>
+<path fill="none" stroke="#edd9bb" style="stroke:var(--book-art-background,#edd9bb)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M65 43q57-7 95 18 38-25 95-18M65 151q57-7 95 18 38-25 95-18M160 61v106"/>
+<path fill="none" stroke="#edd9bb" style="stroke:var(--book-art-background,#edd9bb)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M69 56q46-6 78 12m-78-4q42-5 67 7m-67 1q35-4 52 3m131-19q-46-6-78 12m78-4q-42-5-67 7M69 143q38-4 61 7m123-16q-40-4-65 8m65 1q-49-5-76 12"/>
+<path fill="#38425c" style="fill:var(--book-art-foreground,#38425c)" d="M78 138c12-35 37-60 80-64-18 32-43 58-67 58l-13 6Z"/>
+<path fill="#38425c" style="fill:var(--book-art-foreground,#38425c)" d="M242 63c-12 35-37 60-80 64 18-32 43-58 67-58l13-6Z"/>
+<path fill="none" stroke="#c7694d" style="stroke:var(--book-art-accent,#c7694d)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M70 149c22-23 54-50 81-68m99-29c-22 23-54 50-81 68"/>
+<path fill="none" stroke="#edd9bb" style="stroke:var(--book-art-background,#edd9bb)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M100 125q2-8 6-16m3 10q8-5 18-8m-6-3 4-13m2 8 12-6m81-22q-2 8-6 16m-3-10q-8 5-18 8m6 3-4 13m-2-8-12 6"/>
+<ellipse fill="none" stroke="#c7694d" style="stroke:var(--book-art-accent,#c7694d)" stroke-width="1.25" cx="160" cy="101" rx="13" ry="13"/>
+<path fill="#c7694d" style="fill:var(--book-art-accent,#c7694d)" d="M160 94l1.75 5.25 5.25 1.75-5.25 1.75-1.75 5.25-1.75-5.25-5.25-1.75 5.25-1.75Z"/>
+<path fill="none" stroke="#38425c" style="stroke:var(--book-art-foreground,#38425c)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M44 29v117m232 0V29"/>
+<circle fill="#c7694d" style="fill:var(--book-art-accent,#c7694d)" cx="44" cy="22" r="2"/>
+<circle fill="#c7694d" style="fill:var(--book-art-accent,#c7694d)" cx="276" cy="22" r="2"/>
+<circle fill="#c7694d" style="fill:var(--book-art-accent,#c7694d)" cx="44" cy="154" r="2"/>
+<circle fill="#c7694d" style="fill:var(--book-art-accent,#c7694d)" cx="276" cy="154" r="2"/>
+</svg>

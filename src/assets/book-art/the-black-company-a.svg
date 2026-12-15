@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A ragged mercenary banner leans over a field of spears at dusk.">
+<title>The Black Company — The standard</title>
+<rect fill="#efc29a" style="fill:var(--book-art-background,#efc29a)" x="0" y="0" width="320" height="200"/>
+<circle fill="#c85e49" style="fill:var(--book-art-accent,#c85e49)" cx="216" cy="81" r="62"/>
+<path fill="none" stroke="#efc29a" style="stroke:var(--book-art-background,#efc29a)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M160 67h47m35 0h34m-116 8h117m-115 9h56m23 0h35m-102 10h91"/>
+<path fill="#947082" style="fill:var(--book-art-secondary,#947082)" d="M0 124c38-20 61-24 93-10 33 15 48 7 78-1 37-10 54 7 80 5 19-1 45-14 69-17v99H0Z"/>
+<path fill="#2a2b40" style="fill:var(--book-art-foreground,#2a2b40)" d="M0 169c39-15 58-16 84-9 34 9 60 1 85-2 33-4 60 6 91-3 20-6 38-8 60-6v51H0Z"/>
+<path fill="none" stroke="#2a2b40" style="stroke:var(--book-art-foreground,#2a2b40)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M108 174l17-135"/>
+<path fill="none" stroke="#efc29a" style="stroke:var(--book-art-background,#efc29a)" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M108 166l16-121"/>
+<path fill="#2a2b40" style="fill:var(--book-art-foreground,#2a2b40)" d="M123 48c27-15 48-13 71-3 24 10 46 10 65-2-11 14-17 17-26 23 5 6 12 10 22 12-15 1-23 3-35 5l12 16c-24 1-32-9-51-10-21-2-41 1-65 13Z"/>
+<path fill="none" stroke="#947082" style="stroke:var(--book-art-secondary,#947082)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M126 54c25-14 45-13 67-4 22 9 41 11 57 0m-129 43c17-9 42-13 60-12 21 2 29 12 48 12m-109-7q13-8 26-10"/>
+<path fill="#efc29a" style="fill:var(--book-art-background,#efc29a)" d="M166 61c1-8 11-13 21-11 7 1 13 7 13 15 0 7-7 9-10 11l-2 8h-13v-7c-4-2-10-7-9-16Z"/>
+<ellipse fill="#2a2b40" style="fill:var(--book-art-foreground,#2a2b40)" cx="176" cy="64" rx="3.4" ry="3"/>
+<ellipse fill="#2a2b40" style="fill:var(--book-art-foreground,#2a2b40)" cx="188" cy="65" rx="3.4" ry="3"/>
+<path fill="none" stroke="#c85e49" style="stroke:var(--book-art-accent,#c85e49)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M181 72l-2 3m-2 3v4m7-3v3"/>
+<path fill="none" stroke="#2a2b40" style="stroke:var(--book-art-foreground,#2a2b40)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M39 161l3-32m28 34 9-43m76 45-3-32m52 26 4-39m38 34 6-27m31 23-3-31"/>
+<path fill="#2a2b40" style="fill:var(--book-art-foreground,#2a2b40)" d="M41 123l-4 9h9Zm39-10-7 11 10 1Zm71 15-4 8 9-1Zm58-14-6 10 10 1Zm71-2-4 10 8-1Z"/>
+<path fill="none" stroke="#c85e49" style="stroke:var(--book-art-accent,#c85e49)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M0 181q37-14 73-11m-49 15q26-10 42-9m106-1q39-5 74 1m11-9q32-6 63-5"/>
+</svg>

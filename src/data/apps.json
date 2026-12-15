@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "app-template",
+    "name": "[App name]",
+    "summary": "[An approved description of the app will go here.]",
+    "details": "[What the app does, who it is for, and its current availability.]",
+    "status": "Draft template",
+    "placeholder": true,
+    "supportEmail": null,
+    "website": null
+  }
+]

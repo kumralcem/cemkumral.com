@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="A small docking arm reaches across a gap toward a bright artifact.">
+<title>Theft of Fire — Stolen fire</title>
+<rect fill="#ebd7bf" style="fill:var(--book-art-background,#ebd7bf)" x="0" y="0" width="320" height="200"/>
+<path fill="#8a91aa" style="fill:var(--book-art-secondary,#8a91aa)" d="M0 23c40 0 78 9 112 35l26 42-28 45c-37 20-66 27-110 28Zm320 0c-40 0-78 9-112 35l-26 42 28 45c37 20 66 27 110 28Z"/>
+<path fill="#364a64" style="fill:var(--book-art-foreground,#364a64)" d="M0 45c40 1 80 13 98 28l26 27-25 27c-32 17-65 29-99 30Zm320 0c-40 1-80 13-98 28l-26 27 25 27c32 17 65 29 99 30Z"/>
+<path fill="none" stroke="#ebd7bf" style="stroke:var(--book-art-background,#ebd7bf)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M0 59c46 2 75 12 92 26l16 15-16 14c-30 16-61 24-92 28m320-83c-46 2-75 12-92 26l-16 15 16 14c30 16 61 24 92 28"/>
+<path fill="none" stroke="#8a91aa" style="stroke:var(--book-art-secondary,#8a91aa)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M0 73c32 4 55 10 67 17m-67 27q42-7 64-18m256-26c-32 4-55 10-67 17m67 27q-42-7-64-18"/>
+<path fill="none" stroke="#da664b" style="stroke:var(--book-art-accent,#da664b)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M78 100h49m66 0h49"/>
+<ellipse fill="none" stroke="#da664b" style="stroke:var(--book-art-accent,#da664b)" stroke-width="1.35" cx="160" cy="100" rx="33" ry="55"/>
+<ellipse fill="none" stroke="#364a64" style="stroke:var(--book-art-foreground,#364a64)" stroke-width="1.15" cx="160" cy="100" rx="40" ry="64"/>
+<path fill="#da664b" style="fill:var(--book-art-accent,#da664b)" d="M160 62c6 18 14 30 24 38-12 9-19 22-24 38-5-16-12-29-24-38 10-8 18-20 24-38Z"/>
+<path fill="#ebd7bf" style="fill:var(--book-art-background,#ebd7bf)" d="M160 79q6 14 13 21-7 6-13 21-5-15-13-21 7-6 13-21Z"/>
+<path fill="none" stroke="#da664b" style="stroke:var(--book-art-accent,#da664b)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M160 29v12m0 118v12m-55-71h14m82 0h14M73 28l29 12m145-12-29 12m-145 129 29-12m145 12-29-12"/>
+<circle fill="#364a64" style="fill:var(--book-art-foreground,#364a64)" cx="42" cy="26" r="1.45"/>
+<circle fill="#364a64" style="fill:var(--book-art-foreground,#364a64)" cx="278" cy="26" r="1.45"/>
+<circle fill="#364a64" style="fill:var(--book-art-foreground,#364a64)" cx="44" cy="173" r="1.45"/>
+<circle fill="#364a64" style="fill:var(--book-art-foreground,#364a64)" cx="276" cy="173" r="1.45"/>
+</svg>
