@@ -1,0 +1,116 @@
+---
+import BookArt from './BookArt.astro';
+import '../styles/library.css';
+
+interface Book {
+  id: string;
+  title: string;
+  author: string;
+  artwork?: string;
+  genre?: string;
+  verdict?: string;
+  read?: number;
+  published?: number;
+  passages: string[];
+  href?: string;
+}
+interface Props { books: Book[]; sample?: string }
+const {books, sample} = Astro.props;
+const order = ['Favourites','Widely recommended','For the right reader','Finished','Didn’t finish'];
+const byTitle = new Intl.Collator('en', {sensitivity:'base', numeric:true});
+const sortTitle = (book: Book) => book.title.replace(/^(the|a|an) /i, '');
+const rank = (v: string) => order.includes(v) ? order.indexOf(v) : order.length;
+const sorted = books.map(b => ({
+  ...b, verdict: b.verdict === 'Favourite' ? 'Favourites' : b.verdict || 'Uncategorised',
+  href: b.href ?? '/library/' + b.id + '/',
+})).sort((a,b) => {
+  return rank(a.verdict)-rank(b.verdict) || byTitle.compare(sortTitle(a),sortTitle(b));
+});
+const fields = [
+  ['genre','Genre'], ['verdict','Verdict'], ['published','First published'], ['read','Year read']
+] as const;
+const values = (field: typeof fields[number][0]) => {
+  const options = [...new Set(sorted.map(book => String(book[field] ?? 'Unknown')))];
+  return field === 'verdict' ? options : options.sort(byTitle.compare);
+};
+// A few books can share one row without a heading for each individual book.
+const grouped = books.length > 8 && values('verdict').length > 1;
+const shelves = grouped ? values('verdict') : [''];
+---
+<div class="lib wrap">
+  <div class="bar">
+    <div class="library-title">
+      <h1>Library</h1>
+      {books.length > 0 && <span id="count" role="status">{books.length} {books.length === 1 ? 'book' : 'books'}</span>}
+    </div>
+    {books.length > 0 && <>
+      <div class="modes" role="group" aria-label="Library view" hidden>
+        <button data-mode="shelf" aria-pressed="true">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h6v6H1zm8 0h6v6H9zM1 9h6v6H1zm8 0h6v6H9z"/></svg>Shelf
+        </button>
+        <button data-mode="passages" aria-pressed="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 2C3 3 1 6 1 10v4h6V8H4c0-2 1-3 3-4zm8 0C11 3 9 6 9 10v4h6V8h-3c0-2 1-3 3-4z"/></svg>Passages
+        </button>
+        <button data-mode="index" aria-pressed="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 2h2v2H1zm4 0h10v2H5zM1 7h2v2H1zm4 0h10v2H5zM1 12h2v2H1zm4 0h10v2H5z"/></svg>Index
+        </button>
+      </div>
+      <div class="toolbar" hidden>
+        {grouped && <select id="jump" aria-label="Jump to a shelf"><option value="">Jump to…</option></select>}
+        <button id="filtersBtn" aria-controls="facets" aria-label="Find and filter" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>
+          <span>Find &amp; filter</span>
+        </button>
+        <button id="clear" hidden>Clear</button>
+        <button id="random" aria-label="Surprise me" title="Surprise me">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 5C9 5 9 15 16 15H18M1 15Q4 15 7 12M12 8Q14 5 18 5M15 2L18 5L15 8M15 12L18 15L15 18"/></svg>
+          <span>Surprise me</span>
+        </button>
+      </div>
+      <form id="facets" role="search" hidden>
+        <label class="look">Title, author or passage<input type="search" name="q" placeholder="Search" autocomplete="off" /></label>
+        {fields.map(([name,label]) => <label>{label}
+          <select name={name}>
+            <option value="">All</option>
+            {values(name).map(value => <option>{value}</option>)}
+          </select>
+        </label>)}
+      </form>
+    </>}
+  </div>
+  {books.length ? <>
+    <div id="collection" data-view="passages">
+      {shelves.map((label,i) => {
+        const items = label ? sorted.filter(b => b.verdict === label) : sorted;
+        return <section id={'g'+i} data-label={label}>
+          {label && <h2>{label} <small>{items.length}</small></h2>}
+          <div class="books">
+            {items.map(b => <div class="book-entry" data-id={b.id} data-genre={b.genre} data-verdict={b.verdict} data-published={b.published} data-read={b.read}>
+              <button class="volume" aria-controls={'note-'+b.id} aria-expanded="false">
+                {b.artwork && <BookArt artwork={b.artwork} thumbnail />}
+                <span class="book-title">{b.title}{!grouped && b.verdict==='Favourites' && <i role="img" aria-label="Favourite">✦</i>}</span>
+                <small>{b.author}</small>
+                <span class="year">{b.read ? 'Read '+b.read : '—'}</span>
+              </button>
+              <div class="credit"><h3><a href={b.href}>{b.title}</a></h3><small>{b.author}</small></div>
+              <div class="excerpt" id={'note-'+b.id}>
+                {b.passages.map((line,n) => <a class="sentence" href={b.href+'#:~:text='+encodeURIComponent(line).replaceAll('-', '%2D')} hidden={n>0}>“{line}”</a>)}
+                <div class="note-links">
+                  <a href={b.href}>Read review <span aria-hidden="true">→</span></a>
+                  {b.passages.length>1 && <button class="another" hidden>Another passage ↻</button>}
+                </div>
+              </div>
+            </div>)}
+          </div>
+        </section>
+      })}
+    </div>
+    <p id="empty" hidden>No books match. <button data-clear>Clear filters</button></p>
+    {sample && <p class="sample">{sample}</p>}
+  </> : <p>No reading notes published yet.</p>}
+</div>
+<script>
+  import {initLibrary} from '../scripts/library.js';
+  const library = document.querySelector('.lib');
+  if (library?.querySelector('#collection')) initLibrary(library);
+</script>

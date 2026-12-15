@@ -29,3 +29,7 @@ The development server listens on 127.0.0.1 port 4321. For the built site, run `
 Run `npm run check` and `npm test`. With a default preview running, `node scripts/site.test.mjs` checks the sky, typography, navigation, library and games. The browser test and print generator use Playwright Core with Chromium. Set `PLAYWRIGHT_PATH` to an external installation of playwright-core if needed. The test accepts an alternate `PORT`.
 
 See the [quiz guide](docs/NAMES-QUIZ.md) for the question bank and answer logic.
+
+## Library
+
+Library entries can include `genre`, `verdict`, `published` (publication year), `read` (year read) and `passages` (a list of short excerpts from the review). Years are integers. When passages are omitted the description doubles as the preview. Add an illustration with the existing `artwork` field. Shelf, Passages and Index all use these same entries. The default development library uses sample records only when there are no reviews. Release builds exclude sample records.

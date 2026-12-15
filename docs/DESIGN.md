@@ -36,3 +36,9 @@ Cem selected this style for stories and book illustrations. Start with the [five
 | [Orbit](../public/favicon.svg) | A crescent C and a vermilion disc connect the name to the night sky. Preserve the gap between them on light and dark tabs at 16 and 32 pixels. |
 
 For new work, add one sentence recording the intended first impression, a cut or alternative, and why the final choice survived. Group related series under one note. Keep draft material and unpublished details in local notes.
+
+## Library and navigation
+
+Cem liked the grouped shelf without a separately maintained featured row, wanted a text index and asked to keep Shelf and Passages as visible display options. Spread and Wall are retired. Keep one collection, one filter state and the reader’s place across all three views. Favourites come first. A small collection shares one grid so a verdict with one book doesn’t take up an entire row.
+
+The current implementation uses Orbit as the home link and groups the section links together. Removing the library heading left the controls floating without a title. The italic Newsreader heading now shares the controls’ row on wide screens. The grouped buttons distinguish changes of view from links to other pages. These layout details are proposals for Cem to judge. Check the four-book and large collections, including a return from a passage, before revisiting them.

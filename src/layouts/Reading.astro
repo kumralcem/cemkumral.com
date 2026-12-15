@@ -16,7 +16,7 @@ const minutes=Math.max(1,Math.ceil((entry.body?.split(/\s+/).length||0)/210));
     <div class="flight" aria-hidden="true"><i></i></div>
     <article class="read">
       <div class="tools">
-        <a class="back" href={'/'+collection+'/'}>← {section}</a>
+        <a class="back" data-back={collection==='library' ? '' : undefined} href={'/'+collection+'/'}>← {section}</a>
         <div><button aria-label="Smaller text" data-size="-1">A−</button><button aria-label="Larger text" data-size="1">A+</button></div>
       </div>
       <header class="opening"><div>

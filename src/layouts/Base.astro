@@ -31,14 +31,14 @@ const nav = ['Stories','Articles','Library','Curiosities'];
   <a class="skip" href="#main">Skip to content</a>
   {!immersive && <header class="mast wrap">
     <a href="/" aria-label="Cem Kumral home" class="signature">
-      <svg viewBox="0 0 48 48" width="36" height="36" aria-hidden="true"><path d="M1 37L24 5l23 32H1Z" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="M13 37L26 19l11 18H13Z" fill="currentColor"/><circle cx="36" cy="10" r="5" fill="var(--a)"/></svg>
-      <span>Cem Kumral</span>
+      <img src="/favicon.svg" width="32" height="32" alt="" />
+      {!home && <span>Cem Kumral</span>}
     </a>
     <nav aria-label="Sections">{nav.map(label=>{
       const href='/'+label.toLowerCase()+'/';
       return <a href={href} aria-current={path.startsWith(href)?'page':undefined}>{label}</a>
     })}</nav>
-    <div class="actions"><a href="/follow/" aria-current={path==='/follow/'?'page':undefined}>Follow</a></div>
+    <a class="follow-link" href="/follow/" aria-current={path==='/follow/'?'page':undefined}>Follow</a>
   </header>}
   <main id="main" class:list={{interior:!home}}><slot /></main>
   {home && isPrivateDraft && <p class="wrap sample specimen">Private preview with sample writing and reading records.</p>}

@@ -1,19 +1,16 @@
 /* Interior sizes and measures for Night Exposure only */
-body[data-type] .mast{font-weight:570;letter-spacing:.012em}
-body[data-type] .signature{letter-spacing:-.026em;word-spacing:.04em}
 body[data-type] .index,body[data-type] .parlour{max-width:820px;margin-inline:auto}
-body[data-type] .inside :is(.opening,.libhead) h1,
+body[data-type] .inside .opening h1,
 body[data-type] .inside:is(.parlour,.index) h1,
 body[data-type] .inside :is(.note,.follow) h1,
 body[data-type] .single-game h1{
  font:460 clamp(40px,5.6vw,74px)/1.04 var(--serif);
  font-variation-settings:"opsz" 60;letter-spacing:-.017em;text-wrap:balance
 }
-body[data-type] .shelves h2,body[data-type] .entry strong,body[data-type] .postscript h2{
+body[data-type] .entry strong,body[data-type] .postscript h2{
  font:480 clamp(26px,2.55vw,36px)/1.13 var(--serif);font-variation-settings:"opsz" 32;
  letter-spacing:-.008em;text-wrap:pretty
 }
-body[data-type] .shelves h2{font-size:clamp(24px,2.3vw,34px)}
 body[data-type] .index .entry>span>span,body[data-type] .parlour .entry>span>span,body[data-type] .deck{
  font:410 clamp(18px,1.62vw,21px)/1.46 var(--serif);letter-spacing:.003em;text-wrap:pretty
 }

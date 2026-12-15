@@ -23,6 +23,11 @@ const library = defineCollection({
   schema: z.object({
     ...common,
     bookAuthor: z.string(),
+    genre: z.string().optional(),
+    verdict: z.string().optional(),
+    published: z.number().int().optional(),
+    read: z.number().int().optional(),
+    passages: z.array(z.string().min(1)).min(1).optional(),
     spoilers: z.boolean().default(false),
   }),
 });

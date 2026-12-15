@@ -73,12 +73,51 @@ try{
   assert.notEqual(await canvas.evaluate(c=>c.toDataURL()),before,'Stars should respond to a brush');
   await page.locator('#shuffle').click();
   await page.goto(base+'/library/');
-  await page.locator('.refine').click();
-  await page.selectOption('select[name=genre]','Horror');
-  assert.equal(await page.locator('.book:visible').count(),1);
-  await page.locator('.book:visible').click();
-  await page.locator('[data-back]').click();
-  assert.equal(await page.locator('.book:visible').count(),1);
+  assert.equal(await page.locator('.signature img').getAttribute('src'),'/favicon.svg');
+  assert.deepEqual(await page.locator('[data-mode]').evaluateAll(nodes=>nodes.map(n=>n.dataset.mode)),['shelf','passages','index']);
+  for(const width of [1200,851,710,390,320]){
+    await page.setViewportSize({width,height:840});
+    await page.locator('#filtersBtn').click();
+    const fields=page.locator('#facets :is(input,select)');
+    await fields.first().focus();
+    for(let i=0;i<5;i++){
+      if(i)await page.keyboard.press('Tab');
+      assert.ok(await fields.nth(i).evaluate(el=>{
+        const s=getComputedStyle(el);
+        return el.matches(':focus-visible') && parseFloat(s.outlineWidth)>0 &&
+          parseFloat(s.outlineWidth)+parseFloat(s.outlineOffset)<=0;
+      }), 'Filter focus ring at '+width);
+    }
+    await page.selectOption('select[name=genre]','Horror');
+    await page.locator('#filtersBtn').click();
+    const result=page.locator('.book-entry:not([hidden])');
+    assert.equal(await result.count(),1);
+    await result.locator('.volume').click();
+    for(const mode of ['passages','index','shelf']){
+      await page.locator('[data-mode='+mode+']').click();
+      assert.equal(await result.count(),1);
+      assert.equal(await page.locator('.sentence:visible').count(),1);
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    }
+    await result.locator('.note-links a').click();
+    await page.locator('[data-back]').click();
+    await page.waitForSelector('.volume[aria-expanded=true]');
+    assert.equal(await result.count(),1);
+    await page.locator('#clear').click();
+    await page.locator('[data-mode=passages]').click();
+    await page.goto(base+'/library/');
+    await page.waitForSelector('[data-mode=passages][aria-pressed=true]');
+    const row=page.locator('.book-entry').first();
+    const next=page.locator('.book-entry').nth(1);
+    assert.ok((await next.boundingBox()).y>(await row.boundingBox()).y);
+    await page.locator('[data-mode=shelf]').click();
+  }
+  await page.setViewportSize({width:1200,height:840});
+  const plain=await browser.newPage({javaScriptEnabled:false});
+  await plain.goto(base+'/library/');
+  assert.ok(await plain.locator('.sentence:visible').count()>0);
+  assert.equal(await plain.locator('.lib button:visible').count(),0);
+  await plain.close();
   await page.goto(base+'/curiosities/names/');
   await page.locator('[data-choice]').first().click();
   await page.locator('#quiz-next').click();
